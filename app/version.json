@@ -31,8 +31,8 @@
       }
     },
     "windows": {
-      "version": "1.0.1",
-      "build": 2,
+      "version": "1.0.2",
+      "build": 3,
       "minBuild": 0,
       "url": "https://redevrx.github.io/livex-game-translate/",
       "notes": {
