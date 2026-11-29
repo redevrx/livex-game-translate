@@ -11,8 +11,8 @@
       }
     },
     "android": {
-      "version": "1.0.1",
-      "build": 2,
+      "version": "1.0.2",
+      "build": 3,
       "minBuild": 0,
       "url": "https://redevrx.github.io/livex-game-translate/",
       "notes": {
@@ -21,8 +21,8 @@
       }
     },
     "macos": {
-      "version": "1.0.1",
-      "build": 2,
+      "version": "1.0.2",
+      "build": 3,
       "minBuild": 0,
       "url": "https://redevrx.github.io/livex-game-translate/",
       "notes": {
@@ -41,18 +41,18 @@
       }
     },
     "androidtv": {
-      "version": "1.0.1",
-      "build": 2,
+      "version": "1.0.2",
+      "build": 3,
       "minBuild": 0
     },
     "webos": {
-      "version": "1.0.1",
-      "build": 2,
+      "version": "1.0.2",
+      "build": 3,
       "minBuild": 0
     },
     "tizen": {
-      "version": "1.0.1",
-      "build": 2,
+      "version": "1.0.2",
+      "build": 3,
       "minBuild": 0
     }
   }
