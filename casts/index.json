@@ -1,0 +1,18 @@
+{
+  "format": "livex-cast-index",
+  "version": 1,
+  "casts": [
+    {
+      "game": "Grand Theft Auto VI",
+      "file": "Grand-Theft-Auto-VI.livex-cast.json",
+      "characters": 181,
+      "updated": "2026-12-07"
+    },
+    {
+      "game": "Red Dead Redemption 2",
+      "file": "Red-Dead-Redemption-2.livex-cast.json",
+      "characters": 209,
+      "updated": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,1502 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Red Dead Redemption 2",
+  "members": [
+    {
+      "name": "Abe",
+      "local": "เอ๊บ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Abigail Roberts",
+      "local": "อบิเกล",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Abigail",
+        "Abigail Marston",
+        "Mrs. Milton"
+      ]
+    },
+    {
+      "name": "Acrisius",
+      "local": "อคริเซียส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Agnes Dowd",
+      "local": "แอกเนส ดาวด์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Albert Mason",
+      "local": "อัลเบิร์ต เมสัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Alberto Fussar",
+      "local": "ฟุสซาร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Colonel Fussar",
+        "Fussar"
+      ]
+    },
+    {
+      "name": "Alden Carruthers",
+      "local": "อัลเดน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Alden"
+      ]
+    },
+    {
+      "name": "Aldridge T. Abbington",
+      "local": "อัลดริดจ์ ที. แอบบิงตัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Alfredo Montez",
+      "local": "อัลเฟรโด มอนเตซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Algernon Davidson",
+      "local": "อัลเจอร์นอน เดวิดสัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Algernon Wasp",
+      "local": "อัลเจอร์นอน วอสป์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Algie Davison",
+      "local": "อัลจี เดวิสัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Catfish Jackson"
+      ]
+    },
+    {
+      "name": "Alphonse Renaud",
+      "local": "ดร. อัลฟองส์ เรอโนด์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dr. Alphonse Renaud"
+      ]
+    },
+    {
+      "name": "Amos",
+      "local": "เอมอส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Anders Helgerson",
+      "local": "แอนเดอร์ส เฮลเกอร์สัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Andrew Bell III",
+      "local": "แอนดรูว์ เบลล์ ที่ 3",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Andrew Milton",
+      "local": "มิลตัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Agent Milton"
+      ]
+    },
+    {
+      "name": "Angelo Bronte",
+      "local": "บรอนเต้",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Bronte"
+      ]
+    },
+    {
+      "name": "Angus",
+      "local": "แองกัส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Angus Geddes",
+      "local": "แองกัส เกดเดส",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Ansel Atherton",
+      "local": "แอนเซล แอเธอร์ตัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Anthony Foreman",
+      "local": "แอนโธนี โฟร์แมน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Antoinette Sanseverino",
+      "local": "อองตัวแนตต์ ซานเซเวริโน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Archer Fordham",
+      "local": "อาร์เชอร์ ฟอร์ดแฮม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Fordham"
+      ]
+    },
+    {
+      "name": "Archibald MacGregor",
+      "local": "อาร์ชิบัลด์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Deputy Archibald"
+      ]
+    },
+    {
+      "name": "Archie Downes",
+      "local": "อาร์ชี ดาวน์ส",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Arthur Londonderry",
+      "local": "อาร์เธอร์ ลอนดอนเดอร์รี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Arthur Morgan",
+      "local": "อาร์เธอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Arthur",
+        "Tacitus Kilgore",
+        "Arthur Callahan",
+        "Fenton"
+      ]
+    },
+    {
+      "name": "Arturo Bullard",
+      "local": "อาร์ตูโร บูลลาร์ด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Baptiste",
+      "local": "บัปติสต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bart Cavanaugh",
+      "local": "บาร์ท คาวานอห์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bartholomew Braithwaite",
+      "local": "บาร์โธโลมิว เบรธเวต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Beau Gray",
+      "local": "โบ เกรย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Beau"
+      ]
+    },
+    {
+      "name": "Benedict Allbright",
+      "local": "เบเนดิกต์ ออลไบรท์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Benjamin Lazarus",
+      "local": "เบนจามิน ลาซารัส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bertram",
+      "local": "เบอร์แทรม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bill Williamson",
+      "local": "บิล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Bill",
+        "Marion Williamson"
+      ]
+    },
+    {
+      "name": "Billy Midnight",
+      "local": "บิลลี่ มิดไนท์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Black Belle",
+      "local": "แบล็ก เบลล์",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Maybelle Elizabeth Colter"
+      ]
+    },
+    {
+      "name": "Blind Man Cassidy",
+      "local": "ชายตาบอดแคสซิดี",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Old Man Cassidy"
+      ]
+    },
+    {
+      "name": "Bob Crawford",
+      "local": "บ็อบ ครอว์ฟอร์ด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bob Crawford Jr.",
+      "local": "บ็อบ ครอว์ฟอร์ด จูเนียร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bray Aberdeen",
+      "local": "เบรย์ อเบอร์ดีน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Brother Dorkins",
+      "local": "บราเดอร์ ดอร์กินส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Camille de Millemont",
+      "local": "คามิลล์ เดอ มิลล์มงต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Catherine Braithwaite",
+      "local": "แคทเธอรีน เบรธเวต",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Mrs. Braithwaite"
+      ]
+    },
+    {
+      "name": "Charles Châtenay",
+      "local": "ชาร์ลส์ ชาเตอเนย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Charles Chatenay"
+      ]
+    },
+    {
+      "name": "Charles Smith",
+      "local": "ชาร์ลส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Charles"
+      ]
+    },
+    {
+      "name": "Charlotte Balfour",
+      "local": "ชาร์ล็อตต์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Charlotte"
+      ]
+    },
+    {
+      "name": "Chick Matthews",
+      "local": "ชิก แมทธิวส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Chief Lambert",
+      "local": "สารวัตรแลมเบิร์ต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Police Chief Lambert"
+      ]
+    },
+    {
+      "name": "Clay Davies",
+      "local": "เคลย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Clay"
+      ]
+    },
+    {
+      "name": "Cleet",
+      "local": "คลีต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Clive Davies",
+      "local": "ไคลฟ์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Clive"
+      ]
+    },
+    {
+      "name": "Colm O'Driscoll",
+      "local": "โคล์ม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Colm"
+      ]
+    },
+    {
+      "name": "Cooper",
+      "local": "คูเปอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Curtis Malloy",
+      "local": "นายอำเภอมัลลอย",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sheriff Malloy"
+      ]
+    },
+    {
+      "name": "Danny-Lee Caton",
+      "local": "แดนนี่-ลี เคตัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Davey Callander",
+      "local": "เดวีย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Davey"
+      ]
+    },
+    {
+      "name": "David Geddes",
+      "local": "เดวิด เกดเดส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mr. Geddes"
+      ]
+    },
+    {
+      "name": "Deborah MacGuiness",
+      "local": "เดโบราห์ แมคกินเนสส์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Dorothea Wicklow",
+      "local": "โดโรเธีย วิคโลว์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Dr. H.T. MacIntosh",
+      "local": "ดร. แมคอินทอช",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Dr. Joseph Barnes",
+      "local": "ดร. โจเซฟ บาร์นส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Duncan Geddes",
+      "local": "ดันแคน เกดเดส",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Dutch van der Linde",
+      "local": "ดัตช์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dutch",
+        "Aiden O'Malley"
+      ]
+    },
+    {
+      "name": "Eagle Flies",
+      "local": "อีเกิล ฟลายส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Edgar Ross",
+      "local": "รอสส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Agent Ross"
+      ]
+    },
+    {
+      "name": "Edith Downes",
+      "local": "อีดิธ ดาวน์ส",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Mrs. Downes"
+      ]
+    },
+    {
+      "name": "Edmund Lowry Jr.",
+      "local": "เอ็ดมันด์ โลว์รี จูเนียร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Elias Green",
+      "local": "อีไลอัส กรีน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ellie Anne Swan",
+      "local": "เอลลี แอนน์ สวอน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Emmet Granger",
+      "local": "เอ็มเม็ต เกรนเจอร์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Esteban Cortez",
+      "local": "เอสเตบัน คอร์เตซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Eugene Wegner",
+      "local": "ยูจีน เวกเนอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Eugène",
+      "local": "ยูจีน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Eugene"
+      ]
+    },
+    {
+      "name": "Evelyn Miller",
+      "local": "เอเวอลิน มิลเลอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Flaco Hernández",
+      "local": "ฟลาโก เอร์นันเดซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Flaco Hernandez"
+      ]
+    },
+    {
+      "name": "Francis Sinclair",
+      "local": "ฟรานซิส ซินแคลร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Gareth Braithwaite",
+      "local": "กาเร็ธ เบรธเวต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Gavin",
+      "local": "กวิน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Gerald Braithwaite",
+      "local": "เจอรัลด์ เบรธเวต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Gertrude Braithwaite",
+      "local": "เกอร์ทรูด เบรธเวต",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Gloria",
+      "local": "กลอเรีย",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Guido Martelli",
+      "local": "กุยโด มาร์เตลลี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Guy Monto",
+      "local": "กาย มอนโต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Gwyn Hughes",
+      "local": "กวิน ฮิวจ์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hamish Sinclair",
+      "local": "แฮมิช",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Hamish"
+      ]
+    },
+    {
+      "name": "Harold MacDougal",
+      "local": "แฮโรลด์ แมคดูกัล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Professor MacDougal"
+      ]
+    },
+    {
+      "name": "Hector",
+      "local": "เฮกเตอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hector Barlow",
+      "local": "เฮกเตอร์ บาร์โลว์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hector Fellowes",
+      "local": "เฮกเตอร์ เฟลโลว์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Helen",
+      "local": "เฮเลน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Henri",
+      "local": "อองรี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Henri Lemieux",
+      "local": "นายกเทศมนตรีเลอมิเยอซ์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mayor Lemieux"
+      ]
+    },
+    {
+      "name": "Henry Favours",
+      "local": "ผู้พันเฟเวอร์ส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Colonel Favours"
+      ]
+    },
+    {
+      "name": "Herbert Moon",
+      "local": "เฮอร์เบิร์ต มูน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hercule Fontaine",
+      "local": "แอร์กูล ฟงแตน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hercule"
+      ]
+    },
+    {
+      "name": "Hortensia",
+      "local": "ฮอร์เทนเซีย",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Hosea Matthews",
+      "local": "โฮเซีย",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Hosea",
+        "Melvin"
+      ]
+    },
+    {
+      "name": "J. John Weathers",
+      "local": "เจ. จอห์น เวเธอร์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jack Marston",
+      "local": "แจ็ก",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Jack",
+        "Lancelot Milton"
+      ]
+    },
+    {
+      "name": "Jake Adler",
+      "local": "เจค แอดเลอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Jake"
+      ]
+    },
+    {
+      "name": "James Langton",
+      "local": "เจมส์ แลงตัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jamie Gillis",
+      "local": "เจมี",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Jamie"
+      ]
+    },
+    {
+      "name": "Javier Escuella",
+      "local": "ฮาเวียร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Javier"
+      ]
+    },
+    {
+      "name": "Jean Marc Mercier",
+      "local": "ฌอง มาร์ก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Jean Marc"
+      ]
+    },
+    {
+      "name": "Jenny Kirk",
+      "local": "เจนนี่",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Jenny"
+      ]
+    },
+    {
+      "name": "Jeremiah Compson",
+      "local": "เจเรไมอาห์ คอมป์สัน",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Jeremy Gill",
+      "local": "เจเรมี กิลล์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jim \"Boy\" Calloway",
+      "local": "จิม บอย แคลโลเวย์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Jim Calloway"
+      ]
+    },
+    {
+      "name": "Jimmy Brooks",
+      "local": "จิมมี่ บรู๊คส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Joaquin Arroyo",
+      "local": "ฮวาคิน อาร์โรโย",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Joe",
+      "local": "โจ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Joe Butler",
+      "local": "โจ บัตเลอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "John Marston",
+      "local": "จอห์น",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "John",
+        "Jim Milton",
+        "Rip Van Winkle"
+      ]
+    },
+    {
+      "name": "Jonah",
+      "local": "โจนาห์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jorge Montez",
+      "local": "ฮอร์เก มอนเตซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Joshua Brown",
+      "local": "โจชัว บราวน์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Josiah Trelawny",
+      "local": "เทรลอว์นีย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Trelawny"
+      ]
+    },
+    {
+      "name": "Judge Bailey",
+      "local": "ผู้พิพากษาเบลีย์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Jules",
+      "local": "จูลส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Karen Jones",
+      "local": "คาเรน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Karen"
+      ]
+    },
+    {
+      "name": "Kieran Duffy",
+      "local": "เคียแรน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kieran"
+      ]
+    },
+    {
+      "name": "Lee",
+      "local": "ลี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Leigh Gray",
+      "local": "ลีห์ เกรย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sheriff Gray"
+      ]
+    },
+    {
+      "name": "Lenny Summers",
+      "local": "เลนนี่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Lenny"
+      ]
+    },
+    {
+      "name": "Leopold Strauss",
+      "local": "สเตราส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Strauss",
+        "Herr Strauss"
+      ]
+    },
+    {
+      "name": "Levi Simon",
+      "local": "ลีวาย ไซมอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Leviticus Cornwall",
+      "local": "คอร์นวอลล์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Cornwall"
+      ]
+    },
+    {
+      "name": "Lillian Powell",
+      "local": "ลิเลียน พาวเวลล์",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "Lilly Millet",
+      "local": "ลิลลี่ มิลเล็ต",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Lindsey Wofford",
+      "local": "ลินด์ซีย์ วอฟฟอร์ด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Lyndon Monroe",
+      "local": "ร้อยเอกมอนโร",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Captain Monroe"
+      ]
+    },
+    {
+      "name": "Léon",
+      "local": "เลออน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Leon"
+      ]
+    },
+    {
+      "name": "Mac Callander",
+      "local": "แม็ก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mac"
+      ]
+    },
+    {
+      "name": "Maddox",
+      "local": "แมดด็อกซ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Magnifico",
+      "local": "แม็กนิฟิโค",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Margaret",
+      "local": "มาร์กาเร็ต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mistress of Danger"
+      ]
+    },
+    {
+      "name": "Marjorie",
+      "local": "มาร์จอรี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Miss Marjorie"
+      ]
+    },
+    {
+      "name": "Mark Johnson",
+      "local": "มาร์ค จอห์นสัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Marko Dragic",
+      "local": "มาร์โก ดรากิช",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Professor Dragic"
+      ]
+    },
+    {
+      "name": "Marshall Thurwell",
+      "local": "มาร์แชล เธอร์เวลล์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mary Linton",
+      "local": "แมรี ลินตัน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Mary",
+        "Mary Gillis"
+      ]
+    },
+    {
+      "name": "Mary-Beth Gaskill",
+      "local": "แมรี-เบธ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Mary-Beth"
+      ]
+    },
+    {
+      "name": "Meredith",
+      "local": "เมเรดิธ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Micah Bell",
+      "local": "ไมคาห์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Micah"
+      ]
+    },
+    {
+      "name": "Mickey",
+      "local": "มิกกี้",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Millicent",
+      "local": "มิลลิเซนต์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Milliken",
+      "local": "มิลลิเคน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Molly O'Shea",
+      "local": "มอลลี่",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Molly"
+      ]
+    },
+    {
+      "name": "Mr. Black",
+      "local": "มิสเตอร์แบล็ก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mr. Gillis",
+      "local": "คุณกิลลิส",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Mr. White",
+      "local": "มิสเตอร์ไวท์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mrs. Geddes",
+      "local": "คุณนายเกดเดส",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mrs. Hobbs",
+      "local": "คุณนายฮอบส์",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "L. Hobbs"
+      ]
+    },
+    {
+      "name": "Mrs. Johnson",
+      "local": "คุณนายจอห์นสัน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mrs. Londonderry",
+      "local": "คุณนายลอนดอนเดอร์รี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mrs. Sinclair",
+      "local": "คุณนายซินแคลร์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mrs. Weathers",
+      "local": "คุณนายเวเธอร์ส",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Nate Davison",
+      "local": "เนต เดวิสัน",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Nicholas Timmins",
+      "local": "นายกเทศมนตรีทิมมินส์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Mayor Timmins"
+      ]
+    },
+    {
+      "name": "Nigel",
+      "local": "ไนเจล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Obediah Hinton",
+      "local": "โอเบไดอาห์ ฮินตัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Orville Swanson",
+      "local": "สแวนสัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Reverend Swanson",
+        "Swanson"
+      ]
+    },
+    {
+      "name": "Otis Skinner",
+      "local": "โอทิส สกินเนอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Paytah",
+      "local": "เพย์ทาห์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Penelope Braithwaite",
+      "local": "เพเนโลพี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Penelope"
+      ]
+    },
+    {
+      "name": "Phineas T. Ramsbottom",
+      "local": "ฟิเนียส ที. แรมส์บอตทอม",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Pierre",
+      "local": "ปิแอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Proetus",
+      "local": "โพรอีทัส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Professor Shiftacre",
+      "local": "ศาสตราจารย์ชิฟต์เอเคอร์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Rains Fall",
+      "local": "เรนส์ ฟอลล์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Ramon Cortez",
+      "local": "รามอน คอร์เตซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Robbie Laidlaw",
+      "local": "ร็อบบี เลดลอว์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Robin Koninsky",
+      "local": "โรบิน โคนินสกี้",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Roscoe Johnson",
+      "local": "รอสโค จอห์นสัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sadie Adler",
+      "local": "เซดี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Sadie",
+        "Mrs. Adler"
+      ]
+    },
+    {
+      "name": "Sally Nash",
+      "local": "แซลลี่ แนช",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Sam Freeman",
+      "local": "นายอำเภอฟรีแมน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sheriff Freeman"
+      ]
+    },
+    {
+      "name": "Seamus",
+      "local": "ซีมัส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sean MacGuire",
+      "local": "ฌอน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sean"
+      ]
+    },
+    {
+      "name": "Sheriff Hanley",
+      "local": "นายอำเภอแฮนลีย์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sheriff Jones",
+      "local": "นายอำเภอโจนส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sheriff Thomas",
+      "local": "นายอำเภอโธมัส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Simon Pearson",
+      "local": "เพียร์สัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pearson",
+        "Mr. Pearson"
+      ]
+    },
+    {
+      "name": "Sister Calderón",
+      "local": "ซิสเตอร์ คัลเดรอน",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Sister Calderon",
+        "Mother Superior Calderón"
+      ]
+    },
+    {
+      "name": "Slim Grant",
+      "local": "สลิม แกรนท์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Sonny",
+      "local": "ซันนี่",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Susan Grimshaw",
+      "local": "กริมชอว์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Miss Grimshaw",
+        "Susan"
+      ]
+    },
+    {
+      "name": "Tammy Aberdeen",
+      "local": "แทมมี่ อเบอร์ดีน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Tavish Gray",
+      "local": "ทาวิช เกรย์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "The Strange Man",
+      "local": "ชายลึกลับ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Strange Man"
+      ]
+    },
+    {
+      "name": "Theodore Levin",
+      "local": "ธีโอดอร์ เลวิน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Thomas",
+      "local": "โธมัส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Thomas Downes",
+      "local": "โธมัส ดาวน์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Thomas Skiff",
+      "local": "โธมัส สคิฟฟ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Tilly Jackson",
+      "local": "ทิลลี่",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Tilly",
+        "Tilly Pierre"
+      ]
+    },
+    {
+      "name": "Timothy Donahue",
+      "local": "ทิโมธี โดนาฮิว",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Tom Dickens",
+      "local": "ทอม ดิกเกนส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Tom Sinclair",
+      "local": "ทอม ซินแคลร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Tommy",
+      "local": "ทอมมี่",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Uncle",
+      "local": "ลุง",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "The One-Shot Kid"
+      ]
+    },
+    {
+      "name": "Walter",
+      "local": "วอลเตอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Wayne",
+      "local": "เวย์น",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "William",
+      "local": "วิลเลียม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Winton Holmes",
+      "local": "วินตัน โฮล์มส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Wrobel",
+      "local": "โรเบล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ]
+}
