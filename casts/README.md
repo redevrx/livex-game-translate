@@ -1,18 +1,31 @@
 # รายชื่อตัวละคร (Game cast) สำหรับ LiveX
 
-ไฟล์รายชื่อตัวละครของแต่ละเกม นำเข้าในแอป LiveX แล้วซับจะรู้ว่าใครพูด โชว์ชื่อไทย และแปลสรรพนามกับคำลงท้ายตามเพศและอายุของตัวละคร
+ไฟล์รายชื่อตัวละครของแต่ละเกม แอป LiveX รู้ว่าใครพูด โชว์ชื่อไทย และแปลสรรพนามกับคำลงท้ายตามเพศและอายุของตัวละคร
 
-- ดาวน์โหลดง่ายสุด: หน้า [LiveX ดาวน์โหลด](https://redevrx.github.io/livex-game-translate/#casts)
+- **แอปโหลดให้เอง:** เปิดเกมที่มีรายชื่อในตารางนี้ แอปจะเด้งถามให้โหลด และอัปเดตเองเมื่อรายชื่อที่นี่เปลี่ยน ตัวที่คุณแก้เองในแอปไม่ถูกทับ
+- ดาวน์โหลดเอง: หน้า [LiveX ดาวน์โหลด](https://redevrx.github.io/livex-game-translate/#casts)
 - วิธีใช้: [คู่มือ LiveX](https://redevrx.com/products/livex/guide)
 
-| เกม | ตัวละคร | อัปเดต | ไฟล์ |
-|---|---|---|---|
-| Grand Theft Auto VI | 181 | 2026-12-07 | [Grand-Theft-Auto-VI.livex-cast.json](Grand-Theft-Auto-VI.livex-cast.json) |
-| Red Dead Redemption 2 | 209 | 2026-12-07 | [Red-Dead-Redemption-2.livex-cast.json](Red-Dead-Redemption-2.livex-cast.json) |
+| เกม | ตัวละคร | รุ่น | อัปเดต | ไฟล์ |
+|---|---|---|---|---|
+| Grand Theft Auto VI | 181 | 1 | 2026-12-07 | [Grand-Theft-Auto-VI.livex-cast.json](Grand-Theft-Auto-VI.livex-cast.json) |
+| Red Dead Redemption 2 | 209 | 1 | 2026-12-07 | [Red-Dead-Redemption-2.livex-cast.json](Red-Dead-Redemption-2.livex-cast.json) |
 
-## นำเข้าในแอป
+## ช่วยเพิ่มตัวละครที่ขาด
 
-1. กดชื่อไฟล์ด้านบน แล้วกดปุ่มดาวน์โหลด (Download raw file) มุมขวาบน
-2. เปิด LiveX → **เกมของฉัน** → เลือกเกม → **ตัวละคร** → **นำเข้าไฟล์** แล้วเลือกไฟล์ที่โหลดมา
+**มีบัญชี GitHub:** กดชื่อไฟล์ของเกม → ไอคอนดินสอ (Edit) → เพิ่มหรือแก้ตัวละคร → **Propose changes** → **Create pull request**
+หรือกด "เสนอตัวละครที่ขาด" ในหน้าตัวละครของแอป ระบบตรวจไฟล์ให้ใน pull request เลย ผ่านแล้วผู้ดูแลกด merge ผู้เล่นทุกคนได้รายชื่อใหม่เอง
 
-Cast lists for LiveX: import one in the app (My games → the game → Characters → Import) so subtitles know who speaks.
+```json
+{ "name": "Jason Duval", "local": "เจสัน", "gender": "Male", "age": "Adult", "aliases": ["Jason"] }
+```
+
+- `name` ชื่ออังกฤษตามที่ขึ้นบนซับ (ไม่เกิน 40 ตัวอักษร) · `local` ชื่อที่จะโชว์
+- `gender`: `Male` / `Female` · `age`: `Child` / `Teen` / `Adult` / `Elder` (ตัวพิมพ์ใหญ่ต้องตรง)
+- `aliases` ชื่ออื่นที่เกมใช้เรียก ไม่เกิน 6 ชื่อ · `"bare": false` สำหรับชื่อที่เป็นคำทั่วไป เช่น Stranger
+- ไม่ต้องแก้ `revision`, `index.json`, `README.md`: ระบบทำให้หลัง merge
+- เกมใหม่: สร้างไฟล์ `ชื่อเกม-แบบนี้.livex-cast.json` (ตัวอักษรอังกฤษกับตัวเลข คั่นด้วย `-`)
+
+**ไม่มีบัญชีหรือไม่อยากแก้ไฟล์:** [กรอกฟอร์มขอเพิ่มตัวละคร](https://github.com/redevrx/livex-game-translate/issues/new?template=cast.yml)
+
+Cast lists for LiveX. The app offers a game's list when you play it and keeps it updated. Missing a character? Edit the game's file and open a pull request, or use the request form.

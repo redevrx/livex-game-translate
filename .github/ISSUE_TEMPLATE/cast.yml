@@ -1,0 +1,28 @@
+# Put here by LiveX's scripts/publish-cast.sh from scripts/site/casts/ (edit it there).
+name: ขอเพิ่ม / แก้ตัวละคร (Cast request)
+description: ตัวละครที่ยังไม่มีหรือข้อมูลผิดในรายชื่อของเกม
+title: "[cast] "
+labels: ["cast"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: เกม (Game)
+      placeholder: Grand Theft Auto VI
+    validations:
+      required: true
+  - type: textarea
+    id: characters
+    attributes:
+      label: ตัวละคร (Characters)
+      description: บรรทัดละตัว · ชื่อในเกม | ชื่อที่จะโชว์ | เพศ (ชาย/หญิง) | ช่วงอายุ (เด็ก/วัยรุ่น/ผู้ใหญ่/สูงวัย) | ชื่ออื่นที่เกมใช้เรียก
+      placeholder: |
+        Jason Duval | เจสัน | ชาย | ผู้ใหญ่ | Jason
+        Lucia Caminos | ลูเซีย | หญิง | ผู้ใหญ่ | Lucia
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: เจอตรงไหน (ไม่บังคับ)
+      description: ภารกิจ ฉาก หรือแนบภาพหน้าจอที่ขึ้นชื่อ

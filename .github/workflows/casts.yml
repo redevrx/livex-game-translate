@@ -1,0 +1,50 @@
+# Game cast lists (casts/): players propose characters in pull requests.
+# Put here by LiveX's scripts/publish-cast.sh from scripts/site/casts/ (edit it there).
+name: Casts
+
+on:
+  pull_request:
+    paths: ["casts/**"]
+  push:
+    branches: [main]
+    paths: ["casts/*.livex-cast.json"]
+  workflow_dispatch:
+
+jobs:
+  check:
+    # Checks the pull request's files with the main branch's tool: a pull request cannot
+    # change what checks it. Read-only; the summary lists the characters it adds or changes.
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          path: pr
+          persist-credentials: false
+      - run: python3 -I base/.github/scripts/casts.py check pr/casts --base base/casts
+
+  build:
+    # After a merge: clean the files, raise the revision of each game whose characters changed,
+    # rebuild casts/index.json and casts/README.md. The app downloads a list when its revision rises.
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: casts-build
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -I .github/scripts/casts.py build casts
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add casts
+          if git diff --cached --quiet; then echo "nothing to update"; exit 0; fi
+          git commit -m "Casts: index and revisions"
+          git push
