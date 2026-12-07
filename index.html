@@ -31,6 +31,7 @@
 <main>
   <h1>LiveX</h1>
   <p class="lead">แปลซับเกมแบบสด อ่านข้อความจากจอเกม แปล แล้วแสดงบนมือถือ ลอยทับเกม หรือส่งขึ้นทีวี</p>
+  <p class="lead">วิธีใช้ทั้งหมด: <a href="https://redevrx.com/products/livex/guide">คู่มือ LiveX</a></p>
 
   <h2>มือถือและคอม</h2>
   <div class="grid" id="apps"></div>
@@ -39,7 +40,11 @@
   <p class="note">ไม่ต้องโหลดเอง: เปิดแอป LiveX บนมือถือหรือคอมที่ต่อ Wi-Fi วงเดียวกับทีวี แล้วกด "ติดตั้งลงทีวี" แอปจะพาทำทีละขั้น</p>
   <div class="grid" id="tvs"></div>
 
-  <footer>ไฟล์ทั้งหมดอยู่ที่ <a href="https://github.com/redevrx/livex-game-translate/releases">Releases</a></footer>
+  <h2 id="casts">รายชื่อตัวละคร (Game cast)</h2>
+  <p class="note">ให้ซับรู้ว่าใครพูด โชว์ชื่อไทย และแปลสรรพนามตามเพศกับอายุของตัวละคร · โหลดไฟล์ แล้วในแอปไปที่ เกมของฉัน → เลือกเกม → ตัวละคร → นำเข้าไฟล์ · <a href="https://redevrx.com/products/livex/guide">วิธีใช้</a></p>
+  <div class="grid" id="casts-list"></div>
+
+  <footer>ไฟล์ทั้งหมดอยู่ที่ <a href="https://github.com/redevrx/livex-game-translate/releases">Releases</a> · รายชื่อตัวละครอยู่ที่ <a href="https://github.com/redevrx/livex-game-translate/tree/main/casts">casts/</a> · <a href="https://redevrx.com/products/livex/guide">คู่มือ</a></footer>
 </main>
 <script>
   // Links come from the latest release, so this page never needs editing for a new version.
@@ -76,6 +81,31 @@
     apps.forEach(function (x) { document.getElementById('apps').appendChild(card(x, assets)); });
     tvs.forEach(function (x) { document.getElementById('tvs').appendChild(card(x, assets)); });
   }
+  // Cast lists come from casts/index.json (scripts/publish-cast.sh in the app repo rebuilds it).
+  function drawCasts(list) {
+    var box = document.getElementById('casts-list');
+    if (!list.length) {
+      var s = document.createElement('span');
+      s.className = 'soon'; s.textContent = 'เร็ว ๆ นี้';
+      box.appendChild(s);
+      return;
+    }
+    list.forEach(function (c) {
+      var el = document.createElement('div');
+      el.className = 'card';
+      el.innerHTML = '<b></b><small></small>';
+      el.querySelector('b').textContent = c.game;
+      el.querySelector('small').textContent = c.characters + ' ตัวละคร · อัปเดต ' + c.updated;
+      var link = document.createElement('a');
+      link.className = 'btn'; link.href = 'casts/' + c.file; link.setAttribute('download', c.file); link.textContent = 'ดาวน์โหลด';
+      el.appendChild(link);
+      box.appendChild(el);
+    });
+  }
+  fetch('casts/index.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : { casts: [] }; })
+    .then(function (d) { drawCasts(d.casts || []); })
+    .catch(function () { drawCasts([]); });
   fetch('https://api.github.com/repos/redevrx/livex-game-translate/releases/latest')
     .then(function (r) { return r.ok ? r.json() : { assets: [] }; })
     .then(function (rel) { draw(rel.assets || []); })
