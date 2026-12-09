@@ -8,7 +8,7 @@
 
 | เกม | ตัวละคร | รุ่น | อัปเดต | ไฟล์ |
 |---|---|---|---|---|
-| Grand Theft Auto VI | 181 | 1 | 2026-12-07 | [Grand-Theft-Auto-VI.livex-cast.json](Grand-Theft-Auto-VI.livex-cast.json) |
+| Grand Theft Auto VI | 292 | 2 | 2026-12-10 | [Grand-Theft-Auto-VI.livex-cast.json](Grand-Theft-Auto-VI.livex-cast.json) |
 | Red Dead Redemption 2 | 209 | 1 | 2026-12-07 | [Red-Dead-Redemption-2.livex-cast.json](Red-Dead-Redemption-2.livex-cast.json) |
 
 ## ช่วยเพิ่มตัวละครที่ขาด

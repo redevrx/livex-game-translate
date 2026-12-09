@@ -98,12 +98,11 @@
     },
     {
       "name": "Bae-Luxe",
-      "local": "ร็อกซี่",
+      "local": "เบ-ลักซ์",
       "gender": "Female",
       "age": "Adult",
       "aliases": [
-        "Dimez",
-        "Roxy"
+        "Real Dimez"
       ]
     },
     {
@@ -1160,7 +1159,8 @@
       "gender": "Male",
       "age": "Adult",
       "aliases": [
-        "DJ Stevie J"
+        "DJ Stevie J",
+        "DJ Stevie"
       ]
     },
     {
@@ -1340,7 +1340,831 @@
     {
       "name": "Doug",
       "age": "Adult"
+    },
+    {
+      "name": "Roxy Rashad",
+      "local": "ร็อกซี่",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Roxy",
+        "Real Dimez"
+      ]
+    },
+    {
+      "name": "KD",
+      "local": "เคดี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Donatello's Assistant",
+      "local": "ผู้ช่วยของโดนาเทลโล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Danny the Night Manager",
+      "local": "แดนนี่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Danny"
+      ]
+    },
+    {
+      "name": "Rocky Chavez",
+      "local": "ร็อกกี้ ชาเวซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Rocky"
+      ]
+    },
+    {
+      "name": "Kent Andrews",
+      "local": "เคนท์ แอนดรูว์ส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kent"
+      ]
+    },
+    {
+      "name": "Cassie the Pillar",
+      "local": "แคสซี่",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Cassie"
+      ]
+    },
+    {
+      "name": "Dodo Rosebud",
+      "local": "โดโด้ โรสบัด",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Rosebud"
+      ]
+    },
+    {
+      "name": "Marissa Tercio",
+      "local": "มาริสซา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Marissa"
+      ]
+    },
+    {
+      "name": "Annabelle",
+      "local": "แอนนาเบลล์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Officer Jackson",
+      "local": "เจ้าหน้าที่แจ็กสัน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Peewees Squatter",
+      "local": "คนบุกรุกพีวีส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Isabella Brady",
+      "local": "อิซาเบลลา เบรดี้",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Isabella"
+      ]
+    },
+    {
+      "name": "Cameron",
+      "local": "คาเมรอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Percy",
+      "local": "เพอร์ซี่",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mitico Mario",
+      "local": "มิติโก มาริโอ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sam",
+      "local": "แซม",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Bodega",
+      "local": "โบเดกา",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Bodega the DJ"
+      ]
+    },
+    {
+      "name": "Cullen",
+      "local": "คัลเลน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Peggy",
+      "local": "เพ็กกี้",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "EJ",
+      "local": "อีเจ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Nayib",
+      "local": "นาบิบ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sparky",
+      "local": "สปาร์กี้",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Pineapples",
+      "local": "ไพน์แอปเปิลส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "BootyBang Director",
+      "local": "ผู้กำกับ BootyBang",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Zeek",
+      "local": "ซีค",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Vypertec-100",
+      "local": "ไวเปอร์เทค-100",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Marcel",
+      "local": "มาร์เซล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Leif Åland",
+      "local": "เลฟ โอลันด์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Leif Aland"
+      ]
+    },
+    {
+      "name": "Alicia",
+      "local": "อลิเซีย",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Erjon",
+      "local": "เออร์จอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dante Fresh",
+      "local": "ดันเต้ เฟรช",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rhonda",
+      "local": "รอนด้า",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Bert",
+      "local": "เบิร์ต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "MonaLi$a",
+      "local": "โมนาลิซ่า",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "MonaLisa"
+      ]
+    },
+    {
+      "name": "Jasir",
+      "local": "จาเซอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Joe Laurino",
+      "local": "โจ ลอริโน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Manny Muscles",
+      "local": "แมนนี่ มัสเซิลส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Yolanda",
+      "local": "โยลันดา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Danica Howard",
+      "local": "ดานิกา ฮาวเวิร์ด",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Danica"
+      ]
+    },
+    {
+      "name": "Shanese",
+      "local": "ชานีส",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Cecilia Richardson (Fake)",
+      "local": "เซซิเลีย ริชาร์ดสัน (ตัวปลอม)",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Chester",
+      "local": "เชสเตอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rodney",
+      "local": "ร็อดนีย์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hank",
+      "local": "แฮงก์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kai",
+      "local": "ไค",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Abel",
+      "local": "อาเบล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Drunk Aussie",
+      "local": "หนุ่มออสซี่เมา",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Debora",
+      "local": "เดโบรา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Jerry Turner",
+      "local": "เจอร์รี่ เทอร์เนอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Jerry"
+      ]
+    },
+    {
+      "name": "Pablo",
+      "local": "ปาโบล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Marco",
+      "local": "มาร์โก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ali",
+      "local": "อาลี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Little Sam",
+      "local": "ลิตเติล แซม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "DJ Pretzel",
+      "local": "ดีเจ เพรตเซล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sasha",
+      "local": "ซาชา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Dorean",
+      "local": "โดเรียน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Sam the Bookie",
+      "local": "แซม เจ้ามือพนัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Samantha",
+      "local": "ซาแมนธา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Lexy Campbell",
+      "local": "เล็กซี่ แคมป์เบลล์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Lexy"
+      ]
+    },
+    {
+      "name": "Beefslap",
+      "local": "บีฟสแลป",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sweat Juicy",
+      "local": "สเวต จูซซี่",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Tia Caminos",
+      "local": "เตีย คามิโนส",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "DJ Buddy",
+      "local": "ดีเจ บัดดี้",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Buddy Guy"
+      ]
+    },
+    {
+      "name": "DJ Keith",
+      "local": "ดีเจ คีธ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Keith Richards"
+      ]
+    },
+    {
+      "name": "Gilles Peterson",
+      "local": "จิลส์ ปีเตอร์สัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "DJ JT",
+      "local": "ดีเจ เจที",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "JT"
+      ]
+    },
+    {
+      "name": "Charlamagne",
+      "local": "ชาร์ลาเมญ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Charlamagne tha God"
+      ]
+    },
+    {
+      "name": "Ivy Rivera",
+      "local": "ไอวี ริเวรา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ivy"
+      ]
+    },
+    {
+      "name": "Trick",
+      "local": "ทริก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Trick Daddy"
+      ]
+    },
+    {
+      "name": "Trina",
+      "local": "ทรีนา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Gucci Mane",
+      "local": "กุชชี่ เมน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Chilli",
+      "local": "ชิลลี่",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "T-Boz",
+      "local": "ที-บอซ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Liquid Wilson",
+      "local": "ลิควิด วิลสัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Craig Robinson"
+      ]
+    },
+    {
+      "name": "El Martillo",
+      "local": "เอล มาร์ติโย",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Bad Bunny"
+      ]
+    },
+    {
+      "name": "La Gata",
+      "local": "ลา กาตา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "RaiNao"
+      ]
+    },
+    {
+      "name": "Gloria Estefan",
+      "local": "กลอเรีย เอสเตฟาน",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "Emilio Estefan",
+      "local": "เอมิลิโอ เอสเตฟาน",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Burna",
+      "local": "เบอร์นา",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Burna Boy"
+      ]
+    },
+    {
+      "name": "Palmsy",
+      "local": "ปาล์มซี่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Palms Trax",
+        "Jay Donaldson"
+      ]
+    },
+    {
+      "name": "Adrian Sherwood",
+      "local": "เอเดรียน เชอร์วูด",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "MW",
+      "local": "เอ็มดับเบิลยู",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Morgan Wallen"
+      ]
+    },
+    {
+      "name": "Delta Dawne",
+      "local": "เดลตา ดอว์น",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Lana Del Rey",
+        "Delta Dawn"
+      ]
+    },
+    {
+      "name": "Mud Dog Mike",
+      "local": "มัด ด็อก ไมค์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Jeremy Dufrene"
+      ]
+    },
+    {
+      "name": "Richard Bastion",
+      "local": "ริชาร์ด บาสเตียน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Jason Sudeikis"
+      ]
+    },
+    {
+      "name": "Dominic \"The Brick\" Brizzolato",
+      "local": "โดมินิก บริซโซลาโต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Brick",
+        "Stavros Halkias"
+      ]
+    },
+    {
+      "name": "Marie",
+      "local": "มารี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Sarah Sherman"
+      ]
+    },
+    {
+      "name": "DeLord Nathan Alford",
+      "local": "ดีลอร์ด นาธาน อัลฟอร์ด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Carl Tart"
+      ]
+    },
+    {
+      "name": "Dr. Nita",
+      "local": "ดร. นิตา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Anitta"
+      ]
+    },
+    {
+      "name": "El Enigma",
+      "local": "เอล อินิกมา",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "John Leguizamo"
+      ]
+    },
+    {
+      "name": "Bobby",
+      "local": "บ็อบบี้",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Barbie Ferreira"
+      ]
+    },
+    {
+      "name": "Robyn",
+      "local": "โรบิน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Alex Consani",
+      "local": "อเล็กซ์ คอนซานี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Doug Van Dyke",
+      "local": "ดั๊ก แวน ไดค์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Doug Stanhope"
+      ]
+    },
+    {
+      "name": "DJ Al",
+      "local": "ดีเจ อัล",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Weird Al Yankovic",
+        "“Weird Al” Yankovic"
+      ]
+    },
+    {
+      "name": "Madame Brigitte",
+      "local": "มาดาม บริจิตต์",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Brigitte Nielsen"
+      ]
+    },
+    {
+      "name": "The Buck",
+      "local": "เดอะ บั๊ก",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Lindsey Buckingham"
+      ]
+    },
+    {
+      "name": "Skipper McD",
+      "local": "สกิปเปอร์ แม็กดี",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Michael McDonald"
+      ]
+    },
+    {
+      "name": "DJ Kerry",
+      "local": "ดีเจ เคอร์รี่",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Kerry King"
+      ]
+    },
+    {
+      "name": "DJ Tom",
+      "local": "ดีเจ ทอม",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Tom Araya"
+      ]
+    },
+    {
+      "name": "Big Fan Brian",
+      "local": "บิ๊ก แฟน ไบรอัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Brian Posehn"
+      ]
+    },
+    {
+      "name": "Harrison",
+      "local": "แฮร์ริสัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Dare"
+      ]
+    },
+    {
+      "name": "Victoria",
+      "local": "วิกตอเรีย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "PinkPantheress"
+      ]
+    },
+    {
+      "name": "DJ Seth",
+      "local": "ดีเจ เซธ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Seth Troxler"
+      ]
+    },
+    {
+      "name": "DJ Antonio",
+      "local": "ดีเจ อันโตนิโอ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Antonio Carbonaro"
+      ]
+    },
+    {
+      "name": "DJ Dicky",
+      "local": "ดีเจ ดิกกี้",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Jeremy Irons"
+      ]
+    },
+    {
+      "name": "DJ Randy",
+      "local": "ดีเจ แรนดี้",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Randy Brecker"
+      ]
+    },
+    {
+      "name": "DJ Stanley",
+      "local": "ดีเจ สแตนลีย์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Stanley Clarke"
+      ]
+    },
+    {
+      "name": "Yussef Dayes",
+      "local": "ยูสเซฟ เดย์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Yuja Wang",
+      "local": "หยูจา หวัง",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Yuja"
+      ]
     }
   ],
-  "revision": 1
+  "revision": 2
 }

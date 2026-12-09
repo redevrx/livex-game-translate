@@ -5,12 +5,12 @@
     {
       "game": "Grand Theft Auto VI",
       "file": "Grand-Theft-Auto-VI.livex-cast.json",
-      "characters": 181,
-      "updated": "2026-12-07",
-      "revision": 1,
+      "characters": 292,
+      "updated": "2026-12-10",
+      "revision": 2,
       "gameIds": [],
-      "content": "bc941fe66144f03d",
-      "sha256": "54d4ca4ade316a55787a788993f0fc364b8f23c33e1d177c26cd1f2ffcd2c0a4"
+      "content": "ab85062e367691fe",
+      "sha256": "0ce29886bcc9a11731134b6cfe2fb868465685a60fb93a63d9eb41a6b8b1963c"
     },
     {
       "game": "Red Dead Redemption 2",
