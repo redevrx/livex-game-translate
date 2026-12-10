@@ -3,6 +3,26 @@
   "version": 1,
   "casts": [
     {
+      "game": "Call of Duty: Modern Warfare",
+      "file": "Call-of-Duty-Modern-Warfare.livex-cast.json",
+      "characters": 166,
+      "updated": "2026-12-10",
+      "revision": 1,
+      "gameIds": [],
+      "content": "a3110fa7dcf54b5b",
+      "sha256": "c20e3f0a8fe149187040fe69e8c8f6a81adb84b5241ae24f9486496ff9ad5c23"
+    },
+    {
+      "game": "Final Fantasy IX",
+      "file": "Final-Fantasy-IX.livex-cast.json",
+      "characters": 95,
+      "updated": "2026-12-10",
+      "revision": 1,
+      "gameIds": [],
+      "content": "76f3d35c292a22fe",
+      "sha256": "02d8724d872a4e1362364572ae237c106cfe872af0ab6dfdbfc5fdab4c9a97e6"
+    },
+    {
       "game": "Grand Theft Auto VI",
       "file": "Grand-Theft-Auto-VI.livex-cast.json",
       "characters": 292,
@@ -21,6 +41,16 @@
       "gameIds": [],
       "content": "f9b79813e1da0803",
       "sha256": "b49432ab3495695b5cf6e4cee2c65ef8f38230d7d7d11491aa72090da79848ee"
+    },
+    {
+      "game": "The Witcher 3: Wild Hunt",
+      "file": "The-Witcher-3-Wild-Hunt.livex-cast.json",
+      "characters": 240,
+      "updated": "2026-12-10",
+      "revision": 1,
+      "gameIds": [],
+      "content": "886b4c7d33e8a668",
+      "sha256": "bd1a133023c16700a1e337937385f27ee90efcc466553db2ab5b79ff5f11b7b4"
     }
   ]
 }

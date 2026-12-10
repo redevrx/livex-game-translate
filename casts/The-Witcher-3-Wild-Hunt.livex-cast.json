@@ -1,0 +1,1738 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "The Witcher 3: Wild Hunt",
+  "members": [
+    {
+      "name": "Geralt of Rivia",
+      "local": "เกรอลท์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Geralt",
+        "White Wolf",
+        "Gwynbleidd",
+        "Ravix of Fourhorn"
+      ]
+    },
+    {
+      "name": "Ciri",
+      "local": "ซิริ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Cirilla",
+        "Cirilla Fiona Elen Riannon",
+        "Zireael",
+        "Lady of Space and Time"
+      ]
+    },
+    {
+      "name": "Yennefer of Vengerberg",
+      "local": "เยนเนเฟอร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Yennefer",
+        "Yen"
+      ]
+    },
+    {
+      "name": "Triss Merigold",
+      "local": "ทริส",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Triss"
+      ]
+    },
+    {
+      "name": "Vesemir",
+      "local": "เวเซเมียร์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Master Vesemir"
+      ]
+    },
+    {
+      "name": "Lambert",
+      "local": "แลมเบิร์ต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Eskel",
+      "local": "เอสเคล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dandelion",
+      "local": "แดนดิไลออน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Julian Alfred Pankratz",
+        "Crimson Avenger"
+      ]
+    },
+    {
+      "name": "Zoltan Chivay",
+      "local": "โซลตัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Zoltan"
+      ]
+    },
+    {
+      "name": "Emhyr var Emreis",
+      "local": "เอ็มฮีร์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Emperor Emhyr",
+        "The White Flame"
+      ]
+    },
+    {
+      "name": "Avallac'h",
+      "local": "อาวัลลาคห์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Crevan Espane aep Caomhan Macha",
+        "Uma"
+      ]
+    },
+    {
+      "name": "Eredin Bréacc Glas",
+      "local": "เอเรดิน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Eredin",
+        "King of the Wild Hunt"
+      ]
+    },
+    {
+      "name": "Imlerith",
+      "local": "อิมเลอริธ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Caranthir Ar-Feiniel",
+      "local": "คารันธีร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Caranthir"
+      ]
+    },
+    {
+      "name": "Ge'els",
+      "local": "เกเอลส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Nithral",
+      "local": "นิธราล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Keira Metz",
+      "local": "เคียรา เมตซ์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Keira"
+      ]
+    },
+    {
+      "name": "Philippa Eilhart",
+      "local": "ฟิลิปปา ไอล์ฮาร์ท",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Philippa"
+      ]
+    },
+    {
+      "name": "Radovid V",
+      "local": "ราโดวิด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "King Radovid",
+        "Radovid"
+      ]
+    },
+    {
+      "name": "Sigismund Dijkstra",
+      "local": "ไดจ์กสตรา",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dijkstra",
+        "Sigi Reuven"
+      ]
+    },
+    {
+      "name": "Vernon Roche",
+      "local": "เวอร์นอน โรช",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Roche"
+      ]
+    },
+    {
+      "name": "Ves",
+      "local": "เวส",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Thaler",
+      "local": "เธเลอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Bernard Ducat"
+      ]
+    },
+    {
+      "name": "Crach an Craite",
+      "local": "แครช แอน เครต",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Crach"
+      ]
+    },
+    {
+      "name": "Cerys an Craite",
+      "local": "เซอริส",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Cerys",
+        "Sparrowhawk"
+      ]
+    },
+    {
+      "name": "Hjalmar an Craite",
+      "local": "ฮยาลมาร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hjalmar",
+        "Hjalmar Wrymouth"
+      ]
+    },
+    {
+      "name": "Ermion",
+      "local": "เออร์ไมออน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Mousesack"
+      ]
+    },
+    {
+      "name": "Morvran Voorhis",
+      "local": "มอร์ฟแรน วอร์ฮิส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "General Voorhis",
+        "Voorhis"
+      ]
+    },
+    {
+      "name": "Letho of Gulet",
+      "local": "เลโธ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Letho",
+        "Kingslayer"
+      ]
+    },
+    {
+      "name": "Priscilla",
+      "local": "พริสซิลลา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Callonetta"
+      ]
+    },
+    {
+      "name": "Dudu",
+      "local": "ดูดู",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tellico Lunngrevink Letorte"
+      ]
+    },
+    {
+      "name": "Phillip Strenger",
+      "local": "บารอนเลือด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Bloody Baron",
+        "The Baron",
+        "Baron"
+      ]
+    },
+    {
+      "name": "Anna Strenger",
+      "local": "แอนนา สเตรนเจอร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Gran"
+      ]
+    },
+    {
+      "name": "Tamara Strenger",
+      "local": "ทามารา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Tamara"
+      ]
+    },
+    {
+      "name": "Brewess",
+      "local": "บรูเอส",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Crone"
+      ]
+    },
+    {
+      "name": "Weavess",
+      "local": "วีเวส",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Crone"
+      ]
+    },
+    {
+      "name": "Whispess",
+      "local": "วิสเปส",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Crone"
+      ]
+    },
+    {
+      "name": "Tomira",
+      "local": "โทมิรา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Bram",
+      "local": "แบรม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mislav",
+      "local": "มิสลาฟ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Willis",
+      "local": "วิลลิส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Peter Saar Gwynleve",
+      "local": "ปีเตอร์ ซาร์ กวินเลฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Captain Peter"
+      ]
+    },
+    {
+      "name": "Lena",
+      "local": "เลนา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Odolan",
+      "local": "โอโดลัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Gretka",
+      "local": "เกรตกา",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Johnny",
+      "local": "จอห์นนี่",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Sarah",
+      "local": "ซาราห์",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "The Pellar",
+      "local": "เพ็ลลาร์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Pellar"
+      ]
+    },
+    {
+      "name": "Hendrick",
+      "local": "เฮนดริก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Keira's Pellar",
+      "local": "หมอผี",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Niellen",
+      "local": "นีลเลน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Margrit",
+      "local": "มาร์กริต",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Hanna",
+      "local": "ฮันนา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Yoana",
+      "local": "โยอานา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Fergus Graem",
+      "local": "เฟอร์กัส เกรียม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Fergus"
+      ]
+    },
+    {
+      "name": "Aldert Geert",
+      "local": "อัลเดิร์ต เกียร์ต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Vesemir's Griffin",
+      "local": "กริฟฟิน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ealdorman of Downwarren",
+      "local": "ผู้ใหญ่บ้านดาวน์วาร์เรน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Ealdorman"
+      ]
+    },
+    {
+      "name": "Letho's Associate",
+      "local": "ลูกน้องเลโธ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Louis",
+      "local": "หลุยส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dolores Reardon",
+      "local": "โดโลเรส เรียร์ดอน",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Dolores"
+      ]
+    },
+    {
+      "name": "Humbert",
+      "local": "ฮัมเบิร์ต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Roderick",
+      "local": "โรเดอริก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Gaetan",
+      "local": "แกตัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Milly",
+      "local": "มิลลี่",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Kiera",
+      "local": "เคียรา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Trollolo",
+      "local": "โทรลโลโล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bart",
+      "local": "บาร์ท",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ogg",
+      "local": "อ็อก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Pogg",
+      "local": "พ็อก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rogg",
+      "local": "ร็อก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Boris",
+      "local": "บอริส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Anabelle",
+      "local": "แอนาเบลล์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Graham",
+      "local": "เกรแฮม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Vserad",
+      "local": "ฟเซราด",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Voytek",
+      "local": "วอยเท็ก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Chet",
+      "local": "เชต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Albert Mason",
+      "local": "อัลเบิร์ต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ronvid of the Small Marsh",
+      "local": "รอนวิด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ronvid"
+      ]
+    },
+    {
+      "name": "Jad Karadin",
+      "local": "แจด คาราดิน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Karadin"
+      ]
+    },
+    {
+      "name": "Hammond",
+      "local": "แฮมมอนด์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Berthold Cimek",
+      "local": "เบอร์โธลด์ ซิเมก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Vimme Vivaldi",
+      "local": "วิมเม วิวัลดี",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Vivaldi"
+      ]
+    },
+    {
+      "name": "Caleb Menge",
+      "local": "คาเลบ เมนเก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Menge"
+      ]
+    },
+    {
+      "name": "Graden",
+      "local": "เกรเดน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Chappelle",
+      "local": "ชาแปลล์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Corinne Tilly",
+      "local": "โครินน์ ทิลลี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Corinne"
+      ]
+    },
+    {
+      "name": "Elihal",
+      "local": "เอลิฮัล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Cyprian Wiley",
+      "local": "ฮอร์ซัน จูเนียร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Whoreson Junior",
+        "Junior"
+      ]
+    },
+    {
+      "name": "Carlo Varese",
+      "local": "คลีเวอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Cleaver"
+      ]
+    },
+    {
+      "name": "Francis Bedlam",
+      "local": "ราชาขอทาน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "King of Beggars"
+      ]
+    },
+    {
+      "name": "Éibhear Hattori",
+      "local": "ฮัตโตริ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hattori",
+        "Eibhear Hattori"
+      ]
+    },
+    {
+      "name": "Sukrus",
+      "local": "ซุกรัส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Marquise Serenity",
+      "local": "มาร์ควิส เซเรนิตี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Serenity"
+      ]
+    },
+    {
+      "name": "Irina Renarde",
+      "local": "อิรินา เรอนาร์ด",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Madame Irina"
+      ]
+    },
+    {
+      "name": "Abelard",
+      "local": "อาเบลาร์ด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Joachim von Gratz",
+      "local": "โยอาคิม ฟอน กราตซ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hubert Rejk",
+      "local": "ฮูเบิร์ต เรจ์ก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Nathaniel Pastodi",
+      "local": "นาธาเนียล พาสโตดี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Margarita Laux-Antille",
+      "local": "มาร์การิตา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Margarita",
+        "Rita"
+      ]
+    },
+    {
+      "name": "Síle de Tansarville",
+      "local": "ชีลา เดอ แทนซาร์วิลล์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Sile de Tansarville"
+      ]
+    },
+    {
+      "name": "Fringilla Vigo",
+      "local": "ฟรินกิลลา วิโก",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Fringilla"
+      ]
+    },
+    {
+      "name": "Rosa var Attre",
+      "local": "โรซา วาร์ แอตเทร",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Rosa"
+      ]
+    },
+    {
+      "name": "Edna var Attre",
+      "local": "เอดนา วาร์ แอตเทร",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Edna"
+      ]
+    },
+    {
+      "name": "Countess de Stael",
+      "local": "เคาน์เตส เดอ สตาเอล",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Vespula",
+      "local": "เวสปูลา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Molly",
+      "local": "มอลลี่",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Morvudd",
+      "local": "มอร์วุดด์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Caesar Bilzen",
+      "local": "ซีซาร์ บิลเซน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Count Tybalt",
+      "local": "เคานต์ ไทบอลต์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tybalt"
+      ]
+    },
+    {
+      "name": "Sasha",
+      "local": "ซาชา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Cantarella"
+      ]
+    },
+    {
+      "name": "Finneas",
+      "local": "ฟินเนียส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bernard Loredo",
+      "local": "เบอร์นาร์ด โลเรโด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Anezka",
+      "local": "อาเนซกา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Moritz Diefenthel",
+      "local": "มอริตซ์ ดีเฟนเทล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Berengar",
+      "local": "เบเรนการ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Albert Vegelbud",
+      "local": "อัลเบิร์ต เวเกลบัด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ingrid Vegelbud",
+      "local": "อิงกริด เวเกลบัด",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "Patricia Vegelbud",
+      "local": "แพทริเซีย เวเกลบัด",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "Mortimer",
+      "local": "มอร์ติเมอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ernst van Hoorn",
+      "local": "แอร์นสต์ ฟาน ฮอร์น",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rico Meiersdorf",
+      "local": "ริโก ไมเออร์สดอร์ฟ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bartolome",
+      "local": "บาร์โตโลเม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Alvin",
+      "local": "อัลวิน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Caspar",
+      "local": "คาสปาร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Barylka",
+      "local": "บาริลกา",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Carduin",
+      "local": "คาร์ดูอิน",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Carthia van Canten",
+      "local": "คาร์เธีย",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Birna Bran",
+      "local": "เบอร์นา แบรน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Birna"
+      ]
+    },
+    {
+      "name": "Svanrige Tuirseach",
+      "local": "สวานริเก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Svanrige"
+      ]
+    },
+    {
+      "name": "Bran Tuirseach",
+      "local": "กษัตริย์แบรน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "King Bran"
+      ]
+    },
+    {
+      "name": "Madman Lugos",
+      "local": "ลูโกสคนคลั่ง",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Lugos"
+      ]
+    },
+    {
+      "name": "Blueboy Lugos",
+      "local": "บลูบอย ลูโกส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Udalryk an Brokvar",
+      "local": "อูดัลริก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Udalryk"
+      ]
+    },
+    {
+      "name": "Donar an Hindar",
+      "local": "โดนาร์ แอน ฮินดาร์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Donar"
+      ]
+    },
+    {
+      "name": "Holger Blackhand",
+      "local": "โฮลเกอร์ แบล็กแฮนด์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Skjall",
+      "local": "สคัลล์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Craven"
+      ]
+    },
+    {
+      "name": "Astrid",
+      "local": "แอสทริด",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Hjort",
+      "local": "ฮยอร์ต",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Draig Bon-Dhu",
+      "local": "เดรก บอน-ดู",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Folan",
+      "local": "โฟลัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Vigi the Loon",
+      "local": "วิกิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Vigi"
+      ]
+    },
+    {
+      "name": "Jutta an Dimun",
+      "local": "จัตตา แอน ดิมุน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Jutta"
+      ]
+    },
+    {
+      "name": "Djenge Frett",
+      "local": "เจงเก เฟรตต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Arnvald",
+      "local": "อาร์นวัลด์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Artis",
+      "local": "อาร์ติส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bjern",
+      "local": "บเยิร์น",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bjorg",
+      "local": "บยอร์ก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Drogodar",
+      "local": "โดรโกดาร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Einar",
+      "local": "ไอนาร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Eyvind",
+      "local": "เอย์วินด์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Gremist",
+      "local": "เกรมิสต์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Fritjof",
+      "local": "ฟริตยอฟ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Harald Houndsnout",
+      "local": "ฮารัลด์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jorund",
+      "local": "ยอรุนด์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mikkel",
+      "local": "มิกเคล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sven",
+      "local": "สเวน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Torsten",
+      "local": "ทอร์สเตน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Auberon Muircetach",
+      "local": "ราชาโอเบอรอน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Auberon",
+        "King of the Aen Elle"
+      ]
+    },
+    {
+      "name": "Gaunter O'Dimm",
+      "local": "กอนเตอร์ โอดิมม์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Master Mirror",
+        "Man of Glass"
+      ]
+    },
+    {
+      "name": "Olgierd von Everec",
+      "local": "โอลเกียร์ด ฟอน เอเวอเรค",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Olgierd"
+      ]
+    },
+    {
+      "name": "Iris von Everec",
+      "local": "ไอริส ฟอน เอเวอเรค",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Iris"
+      ]
+    },
+    {
+      "name": "Vlodimir von Everec",
+      "local": "วโลดิเมียร์ ฟอน เอเวอเรค",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Vlodimir",
+        "Witold"
+      ]
+    },
+    {
+      "name": "Shani",
+      "local": "ชานี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Ewald Borsodi",
+      "local": "อีวัลด์ บอร์โซดี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ewald"
+      ]
+    },
+    {
+      "name": "Horst Borsodi",
+      "local": "ฮอร์สต์ บอร์โซดี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Horst"
+      ]
+    },
+    {
+      "name": "Eveline Gallo",
+      "local": "เอฟเวอลีน กัลโล",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Eveline"
+      ]
+    },
+    {
+      "name": "Quinto",
+      "local": "ควินโต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Casimir Bassi",
+      "local": "คาซิเมียร์ บัสซี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Casimir"
+      ]
+    },
+    {
+      "name": "Hugo Hoff",
+      "local": "ฮิวโก ฮอฟฟ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Runewright",
+      "local": "ช่างสลักรูน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Countess Mignole",
+      "local": "เคาน์เตสมินโยล",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Mignole"
+      ]
+    },
+    {
+      "name": "Premethine Shakeslock",
+      "local": "ศาสตราจารย์เชคส์ล็อก",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Shakeslock"
+      ]
+    },
+    {
+      "name": "The Caretaker",
+      "local": "เดอะ แคร์เทคเกอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Caretaker"
+      ]
+    },
+    {
+      "name": "Black Cat",
+      "local": "แมวดำ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Black Dog",
+      "local": "หมาดำ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Otto Bamber",
+      "local": "ออตโต แบมเบอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dulla kh'Amanni",
+      "local": "ดุลลา คามันนี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Abner de Navarette",
+      "local": "อับเนอร์ เดอ นาวาเร็ตต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hilbert",
+      "local": "ฮิลเบิร์ต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Robert Hilbert"
+      ]
+    },
+    {
+      "name": "David Artensborrow",
+      "local": "เดวิด อาร์เทนส์บอร์โรว์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hans of Cidaris",
+      "local": "ฮันส์ แห่งซิดาริส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Aamad",
+      "local": "อามาด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ulrich",
+      "local": "อุลริช",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Anna Henrietta",
+      "local": "แอนนา เฮนริเอตตา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Anarietta",
+        "Duchess"
+      ]
+    },
+    {
+      "name": "Sylvia Anna",
+      "local": "ซิลเวีย แอนนา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Syanna"
+      ]
+    },
+    {
+      "name": "Dettlaff van der Eretein",
+      "local": "เดตต์ลาฟฟ์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dettlaff"
+      ]
+    },
+    {
+      "name": "Emiel Regis Rohellec Terzieff-Godefroy",
+      "local": "เรจิส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Regis",
+        "Emiel Regis"
+      ]
+    },
+    {
+      "name": "Damien de la Tour",
+      "local": "ดาเมียน เดอ ลา ตูร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Damien"
+      ]
+    },
+    {
+      "name": "Orianna",
+      "local": "โอเรียนนา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "The Unseen Elder",
+      "local": "ผู้เฒ่าเร้นกาย",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Unseen Elder"
+      ]
+    },
+    {
+      "name": "Palmerin de Launfal",
+      "local": "ปัลเมอริน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Palmerin"
+      ]
+    },
+    {
+      "name": "Milton de Peyrac-Peyran",
+      "local": "มิลตัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Milton"
+      ]
+    },
+    {
+      "name": "Guillaume de Launfal",
+      "local": "กีโยม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Guillaume"
+      ]
+    },
+    {
+      "name": "Vivienne de Tabris",
+      "local": "วิเวียนน์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Vivienne"
+      ]
+    },
+    {
+      "name": "Barnabas-Basil Foulty",
+      "local": "บาร์นาบัส-บาซิล",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "B.B.",
+        "Barnabas-Basil"
+      ]
+    },
+    {
+      "name": "Bootblack",
+      "local": "เด็กขัดรองเท้า",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Marlene de Trastamara",
+      "local": "มาร์ลีน",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Marlene"
+      ]
+    },
+    {
+      "name": "Lady of the Lake",
+      "local": "เทพีแห่งทะเลสาบ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Gregoire de Gorgon",
+      "local": "เกรกรัวร์ เดอ กอร์กอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Count Beledal",
+      "local": "เคานต์ เบเลดัล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Beledal"
+      ]
+    },
+    {
+      "name": "Lazare Lafargue",
+      "local": "ลาซาร์ ลาฟาร์ก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Lafargue"
+      ]
+    },
+    {
+      "name": "Liam de Coronata",
+      "local": "เลียม เดอ โคโรนาตา",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Matilda de Vermentino",
+      "local": "มาทิลดา เดอ เวอร์เมนติโน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Hugo Monnart",
+      "local": "ฮิวโก มอนนาร์ต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hugo"
+      ]
+    },
+    {
+      "name": "Hermit",
+      "local": "ฤาษี",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Pinastri",
+      "local": "ปินาสตรี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Prince Charming",
+      "local": "เจ้าชายรูปงาม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Puss",
+      "local": "พุสส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Anséis",
+      "local": "อองเซอิส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Anseis"
+      ]
+    },
+    {
+      "name": "Antoine Straggen",
+      "local": "อองตวน สแตร็กเกน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Arthur Tailles",
+      "local": "อาร์เธอร์ ไทล์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Cecilia Bellante",
+      "local": "เซซิเลีย เบลลานเต",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Charles Lanzano",
+      "local": "ชาร์ลส์ ลานซาโน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "François le Goff",
+      "local": "ฟร็องซัวส์ เลอ กอฟฟ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Guy de Bois-Fresnes",
+      "local": "กี เดอ บัว-เฟรนส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Reginald d'Aubry",
+      "local": "เรจินัลด์ โดบรี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Roderick of Dun Tynne",
+      "local": "โรเดอริก แห่งดันทินน์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Witch of Lynx Crag",
+      "local": "แม่มดแห่งลิงซ์แคร็ก",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "Jacquette",
+      "local": "ฌักเก็ตต์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Jean-Louis Ludovic",
+      "local": "ฌอง-หลุยส์ ลูโดวิค",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sommelier",
+      "local": "ซอมเมอลิเยร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Soldier",
+      "local": "ทหาร",
+      "bare": false
+    },
+    {
+      "name": "Witch Hunter",
+      "local": "นักล่าแม่มด",
+      "bare": false
+    },
+    {
+      "name": "Bandit",
+      "local": "โจร",
+      "bare": false
+    },
+    {
+      "name": "Peasant",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Innkeeper",
+      "local": "เจ้าของโรงเตี๊ยม",
+      "aliases": [
+        "Innkeep"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Blacksmith",
+      "local": "ช่างตีเหล็ก",
+      "bare": false
+    },
+    {
+      "name": "Armorer",
+      "local": "ช่างทำเกราะ",
+      "bare": false
+    },
+    {
+      "name": "Herbalist",
+      "local": "หมอยาสมุนไพร",
+      "bare": false
+    },
+    {
+      "name": "Barber",
+      "local": "ช่างตัดผม",
+      "bare": false
+    },
+    {
+      "name": "Priest",
+      "local": "นักบวช",
+      "bare": false
+    },
+    {
+      "name": "Eternal Fire Priest",
+      "local": "นักบวชไฟนิรันดร์",
+      "bare": false
+    },
+    {
+      "name": "Nilfgaardian Soldier",
+      "local": "ทหารนิลฟ์การ์ด",
+      "bare": false
+    },
+    {
+      "name": "Redanian Soldier",
+      "local": "ทหารเรดาเนีย",
+      "bare": false
+    },
+    {
+      "name": "Townsperson",
+      "local": "ชาวเมือง",
+      "bare": false
+    },
+    {
+      "name": "Child",
+      "local": "เด็ก",
+      "age": "Child",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

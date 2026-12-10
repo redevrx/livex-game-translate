@@ -8,8 +8,11 @@
 
 | เกม | ตัวละคร | รุ่น | อัปเดต | ไฟล์ |
 |---|---|---|---|---|
+| Call of Duty: Modern Warfare | 166 | 1 | 2026-12-10 | [Call-of-Duty-Modern-Warfare.livex-cast.json](Call-of-Duty-Modern-Warfare.livex-cast.json) |
+| Final Fantasy IX | 95 | 1 | 2026-12-10 | [Final-Fantasy-IX.livex-cast.json](Final-Fantasy-IX.livex-cast.json) |
 | Grand Theft Auto VI | 292 | 2 | 2026-12-10 | [Grand-Theft-Auto-VI.livex-cast.json](Grand-Theft-Auto-VI.livex-cast.json) |
 | Red Dead Redemption 2 | 209 | 1 | 2026-12-07 | [Red-Dead-Redemption-2.livex-cast.json](Red-Dead-Redemption-2.livex-cast.json) |
+| The Witcher 3: Wild Hunt | 240 | 1 | 2026-12-10 | [The-Witcher-3-Wild-Hunt.livex-cast.json](The-Witcher-3-Wild-Hunt.livex-cast.json) |
 
 ## ช่วยเพิ่มตัวละครที่ขาด
 

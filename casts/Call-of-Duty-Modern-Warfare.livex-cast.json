@@ -1,0 +1,1256 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Call of Duty: Modern Warfare",
+  "members": [
+    {
+      "name": "John Price",
+      "local": "ไพรซ์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Captain Price",
+        "Price",
+        "Bravo Six",
+        "Bravo 6"
+      ]
+    },
+    {
+      "name": "Kyle \"Gaz\" Garrick",
+      "local": "แกซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Gaz",
+        "Garrick",
+        "Kyle"
+      ]
+    },
+    {
+      "name": "Alex",
+      "local": "อเล็กซ์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Echo 3-1",
+        "Alex Keller"
+      ]
+    },
+    {
+      "name": "Farah Karim",
+      "local": "ฟาราห์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Farah",
+        "Commander Karim"
+      ]
+    },
+    {
+      "name": "Hadir Karim",
+      "local": "ฮาดีร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hadir"
+      ]
+    },
+    {
+      "name": "Kate Laswell",
+      "local": "เคท ลาสเวลล์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Laswell",
+        "Watcher-1"
+      ]
+    },
+    {
+      "name": "Simon \"Ghost\" Riley",
+      "local": "โกสต์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ghost",
+        "Lieutenant Riley"
+      ]
+    },
+    {
+      "name": "Johnny \"Soap\" MacTavish",
+      "local": "โซป",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Soap",
+        "MacTavish"
+      ]
+    },
+    {
+      "name": "Roman Barkov",
+      "local": "โรมัน บาร์คอฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Barkov",
+        "General Barkov"
+      ]
+    },
+    {
+      "name": "Omar \"The Wolf\" Sulaman",
+      "local": "เดอะ วูล์ฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Wolf",
+        "Omar Sulaman"
+      ]
+    },
+    {
+      "name": "Jamal \"The Butcher\" Rahar",
+      "local": "เดอะ บุตเชอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Butcher",
+        "Jamal Rahar"
+      ]
+    },
+    {
+      "name": "Nikolai",
+      "local": "นิโคไล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kamarov",
+      "local": "คามารอฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sergeant Kamarov",
+        "Sgt. Kamarov"
+      ]
+    },
+    {
+      "name": "Marcus Griggs",
+      "local": "มาร์คัส กริกส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Griggs",
+        "Demon 1-2"
+      ]
+    },
+    {
+      "name": "Norris",
+      "local": "นอร์ริส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Colonel Norris"
+      ]
+    },
+    {
+      "name": "Lyons",
+      "local": "ไลออนส์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "General Lyons"
+      ]
+    },
+    {
+      "name": "Herschel Shepherd",
+      "local": "นายพลเชพเพิร์ด",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Shepherd",
+        "General Shepherd"
+      ]
+    },
+    {
+      "name": "Yegor Novak",
+      "local": "เยกอร์ โนวัค",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Yegor"
+      ]
+    },
+    {
+      "name": "Iskra",
+      "local": "อิสครา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Khaled Al-Asad",
+      "local": "คาเล็ด อัล-อาซาด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Al-Asad"
+      ]
+    },
+    {
+      "name": "Victor Zakhaev",
+      "local": "วิกเตอร์ ซาคาเยฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mr. Z",
+        "Zakhaev"
+      ]
+    },
+    {
+      "name": "Imran Zakhaev",
+      "local": "อิมราน ซาคาเยฟ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Zakhaev"
+      ]
+    },
+    {
+      "name": "Walid Karim",
+      "local": "วาลิด คาริม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Fatima Karim",
+      "local": "ฟาติมา คาริม",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Tariq",
+      "local": "ทาริก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ayah",
+      "local": "อายาห์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Azadeh",
+      "local": "อาซาเดห์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Darine",
+      "local": "ดารีน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Lina",
+      "local": "ลีนา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Yasin",
+      "local": "ยาซิน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "J-12",
+      "local": "เจ-12",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Viktor",
+      "local": "วิกเตอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Andrei",
+      "local": "อันเดรย์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Luka",
+      "local": "ลูกา",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Evgeny",
+      "local": "เยฟเกนี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Brooks",
+      "local": "บรู๊คส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Crowley",
+      "local": "คราวลีย์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Fowler",
+      "local": "ฟาวเลอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Monroe",
+      "local": "มอนโร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Raven",
+      "local": "เรเวน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Viper 1-1",
+      "local": "ไวเปอร์ 1-1",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Hoyt",
+      "local": "ฮอยต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Myers",
+      "local": "ไมเออร์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Davis",
+      "local": "เดวิส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Gonzavi",
+      "local": "กอนซาวี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Randolf",
+      "local": "แรนดอล์ฟ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hughes",
+      "local": "ฮิวจ์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Lee",
+      "local": "ลี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Norman",
+      "local": "นอร์แมน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Davidson",
+      "local": "เดวิดสัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mikey",
+      "local": "ไมกี้",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Stacy Davidson",
+      "local": "สเตซี เดวิดสัน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Stacy"
+      ]
+    },
+    {
+      "name": "Ambassador Harris",
+      "local": "เอกอัครราชทูตแฮร์ริส",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Harris"
+      ]
+    },
+    {
+      "name": "Ousa Rahar",
+      "local": "อูซา ราฮาร์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Amon Rahar",
+      "local": "อามอน ราฮาร์",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Linda Morales",
+      "local": "ลินดา โมราเลส",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Jessica Ramirez",
+      "local": "เจสสิกา รามิเรซ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mark Davies",
+      "local": "มาร์ค เดวีส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Derek Watson",
+      "local": "ดีเร็ก วัตสัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Christopher Yuter",
+      "local": "คริสโตเฟอร์ ยูเตอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rasheed",
+      "local": "ราชิด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ahmed",
+      "local": "อาห์เมด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Almalik",
+      "local": "อัลมาลิก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "The Banker",
+      "local": "เดอะ แบงเกอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "El Traficante",
+      "local": "เอล ทราฟิกันเต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mara",
+      "local": "มารา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Rozlin \"Roze\" Helms",
+      "local": "โรซ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Roze"
+      ]
+    },
+    {
+      "name": "Velikan",
+      "local": "เวลีคาน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Marcus \"Lerch\" Ortega",
+      "local": "เลิร์ช",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Lerch"
+      ]
+    },
+    {
+      "name": "Nikto",
+      "local": "นิกโต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mace",
+      "local": "เมซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Daniel \"Ronin\" Shinoda",
+      "local": "โรนิน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ronin"
+      ]
+    },
+    {
+      "name": "Jacob Thorne",
+      "local": "ธอร์น",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Thorne"
+      ]
+    },
+    {
+      "name": "Charlotte \"Charly\" Johnstone",
+      "local": "ชาร์ลี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Charly"
+      ]
+    },
+    {
+      "name": "Benjamin \"Otter\" Lee",
+      "local": "อ็อตเตอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Otter"
+      ]
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    },
+    {
+      "name": "Soldier",
+      "local": "ทหาร",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Civilian",
+      "local": "พลเรือน",
+      "bare": false
+    },
+    {
+      "name": "Hostage",
+      "local": "ตัวประกัน",
+      "bare": false
+    },
+    {
+      "name": "Pilot",
+      "local": "นักบิน",
+      "bare": false
+    },
+    {
+      "name": "Commander",
+      "local": "ผู้บัญชาการ",
+      "bare": false
+    },
+    {
+      "name": "Overlord",
+      "local": "โอเวอร์ลอร์ด",
+      "bare": false
+    },
+    {
+      "name": "Actual",
+      "local": "แอกชวล",
+      "bare": false
+    },
+    {
+      "name": "John \"Soap\" MacTavish",
+      "local": "โซป",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Soap",
+        "MacTavish"
+      ]
+    },
+    {
+      "name": "Gaz",
+      "local": "แกซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Paul Jackson",
+      "local": "พอล แจ็กสัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Jackson",
+        "Sgt. Jackson"
+      ]
+    },
+    {
+      "name": "Vasquez",
+      "local": "วาสเกซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Lt. Vasquez"
+      ]
+    },
+    {
+      "name": "Griggs",
+      "local": "กริกส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "SSgt. Griggs"
+      ]
+    },
+    {
+      "name": "MacMillan",
+      "local": "แมคมิลแลน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Captain MacMillan"
+      ]
+    },
+    {
+      "name": "Wallcroft",
+      "local": "วอลล์ครอฟต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Griffen",
+      "local": "กริฟเฟน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Pelayo",
+      "local": "เปลาโย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Capt. Pelayo"
+      ]
+    },
+    {
+      "name": "Keating",
+      "local": "คีตติง",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Viktor Zakhaev",
+      "local": "วิกเตอร์ ซาคาเยฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Zakhaev"
+      ]
+    },
+    {
+      "name": "Vladimir Makarov",
+      "local": "วลาดิมีร์ มาคารอฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Makarov"
+      ]
+    },
+    {
+      "name": "Yasir Al-Fulani",
+      "local": "ยาซีร์ อัล-ฟูลานี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Al-Fulani"
+      ]
+    },
+    {
+      "name": "Yuri",
+      "local": "ยูริ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Arem",
+      "local": "อาเรม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Barton",
+      "local": "บาร์ตัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Roycewicz",
+      "local": "รอยซ์วิซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Massey",
+      "local": "แมสซีย์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Toby",
+      "local": "โทบี้",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sarge",
+      "local": "จ่า",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Alejandro Vargas",
+      "local": "อเลฮานโดร",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Alejandro",
+        "Colonel Vargas"
+      ]
+    },
+    {
+      "name": "Rodolfo Parra",
+      "local": "โรดอลโฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Rodolfo",
+        "Rudy"
+      ]
+    },
+    {
+      "name": "Phillip Graves",
+      "local": "ฟิลลิป เกรฟส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Graves",
+        "Shadow-1"
+      ]
+    },
+    {
+      "name": "Valeria Garza",
+      "local": "วาเลเรีย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Valeria",
+        "El Sin Nombre"
+      ]
+    },
+    {
+      "name": "Hassan Zyani",
+      "local": "ฮัสซัน ซิยานี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hassan",
+        "Major Zyani"
+      ]
+    },
+    {
+      "name": "Alex Keller",
+      "local": "อเล็กซ์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Alex"
+      ]
+    },
+    {
+      "name": "Ghorbrani",
+      "local": "กอร์บรานี",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "General Ghorbrani"
+      ]
+    },
+    {
+      "name": "Diego Salgado",
+      "local": "ดิเอโก ซัลกาโด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Diego"
+      ]
+    },
+    {
+      "name": "Coyote",
+      "local": "โคโยตี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mayor Salazar",
+      "local": "นายกเทศมนตรีซาลาซาร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Salazar"
+      ]
+    },
+    {
+      "name": "Rodriguez",
+      "local": "โรดริเกซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Núñez",
+      "local": "นูนเญซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Nunez"
+      ]
+    },
+    {
+      "name": "Malika",
+      "local": "มาลิกา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Gomez",
+      "local": "โกเมซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Local Police Sheriff",
+      "local": "นายอำเภอ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bravo 7-6",
+      "local": "บราโว 7-6",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Razor 1 Pilot",
+      "local": "นักบินเรเซอร์ 1",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "DeFields",
+      "local": "เดอฟิลด์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kilo 0-1",
+      "local": "กิโล 0-1",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Wimbush",
+      "local": "วิมบุช",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Spaulding",
+      "local": "สปอลดิง",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dipaolo",
+      "local": "ดิเปาโล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Erikson",
+      "local": "เอริกสัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Vance",
+      "local": "แวนซ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Shadow 3-1",
+      "local": "ชาโดว์ 3-1",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Milena Romanova",
+      "local": "มิเลนา โรมาโนวา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Milena"
+      ]
+    },
+    {
+      "name": "Abu \"Chemist\" Nassar",
+      "local": "เดอะ เคมิสต์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Chemist"
+      ]
+    },
+    {
+      "name": "Al-Naar \"Pyro\"",
+      "local": "ไพโร",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Bombmaker",
+      "local": "บอมบ์เมกเกอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Scavenger",
+      "local": "สคาเวนเจอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bullfrog",
+      "local": "บูลฟร็อก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rhinoceros",
+      "local": "ไรโนเซอรอส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "König",
+      "local": "เคอนิก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Konig"
+      ]
+    },
+    {
+      "name": "Kim \"Horangi\" Hong-jin",
+      "local": "โฮรังอี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Horangi"
+      ]
+    },
+    {
+      "name": "Hiro \"Oni\" Watanabe",
+      "local": "โอนิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Oni"
+      ]
+    },
+    {
+      "name": "Calisto Allard",
+      "local": "คาลิสโต",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Calisto"
+      ]
+    },
+    {
+      "name": "Salvatrice \"Stiletto\" Muselli",
+      "local": "สติเลตโต",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Stiletto"
+      ]
+    },
+    {
+      "name": "Darnell \"Hutch\" Hutchinson",
+      "local": "ฮัตช์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hutch"
+      ]
+    },
+    {
+      "name": "Andrei Nolan",
+      "local": "อันเดรย์ โนแลน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Nolan",
+        "Alpha 2-1"
+      ]
+    },
+    {
+      "name": "Ivan Alexxeve",
+      "local": "อีวาน อเล็กซีฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ivan",
+        "Ares",
+        "Alpha 1"
+      ]
+    },
+    {
+      "name": "Yuri Volkov",
+      "local": "ยูริ โวลคอฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Volkov"
+      ]
+    },
+    {
+      "name": "Samara Jalal",
+      "local": "ซามารา จาลาล",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Samara"
+      ]
+    },
+    {
+      "name": "D-Day",
+      "local": "ดี-เดย์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rook",
+      "local": "รุก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sergei Ravenov",
+      "local": "เซอร์เกย์ ราเวนอฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ravenov"
+      ]
+    },
+    {
+      "name": "Samantha Maxis",
+      "local": "ซาแมนธา แม็กซิส",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Maxis"
+      ]
+    },
+    {
+      "name": "Edward \"Eddie\" Richtofen",
+      "local": "ริชโทเฟน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Richtofen"
+      ]
+    },
+    {
+      "name": "Grigori Weaver",
+      "local": "กริกอรี วีเวอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Weaver"
+      ]
+    },
+    {
+      "name": "Elizabeth Grey",
+      "local": "เอลิซาเบธ เกรย์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Dr. Grey"
+      ]
+    },
+    {
+      "name": "Ava Jansen",
+      "local": "เอวา แจนเซน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ava"
+      ]
+    },
+    {
+      "name": "Jack \"Warden\" McGregor",
+      "local": "แจ็ก แม็กเกรเกอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Warden"
+      ]
+    },
+    {
+      "name": "John Blanchard",
+      "local": "จอห์น บลองชาร์ด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Blanchard"
+      ]
+    },
+    {
+      "name": "Selma Greene",
+      "local": "เซลมา กรีน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Greene"
+      ]
+    },
+    {
+      "name": "Ari \"Dokkaebi\" Jo",
+      "local": "ด็อกแกบี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Dokkaebi"
+      ]
+    },
+    {
+      "name": "Sona \"Keres\" Mirzoyan",
+      "local": "เคเรส",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Keres"
+      ]
+    },
+    {
+      "name": "Rupinder \"Roops\" Kapoor",
+      "local": "รูปส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Roops"
+      ]
+    },
+    {
+      "name": "Gabriel Krafft",
+      "local": "กาเบรียล คราฟต์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Krafft"
+      ]
+    },
+    {
+      "name": "America \"Amy\" Fang",
+      "local": "เอมี แฟง",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Fang"
+      ]
+    },
+    {
+      "name": "Krystal Miller",
+      "local": "คริสตัล มิลเลอร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Miller"
+      ]
+    },
+    {
+      "name": "Hugo Barrera",
+      "local": "ฮูโก บาร์เรรา",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Barrera"
+      ]
+    },
+    {
+      "name": "Jack Fletcher",
+      "local": "แจ็ก เฟลตเชอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Fletcher"
+      ]
+    },
+    {
+      "name": "Lucas \"Luke\" Dobbs",
+      "local": "ลูคัส ด็อบส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dobbs"
+      ]
+    }
+  ],
+  "revision": 1
+}

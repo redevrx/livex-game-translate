@@ -1,0 +1,636 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Final Fantasy IX",
+  "members": [
+    {
+      "name": "Zidane Tribal",
+      "local": "ซีดาน",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Zidane"
+      ]
+    },
+    {
+      "name": "Vivi Ornitier",
+      "local": "วีวี่",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Vivi"
+      ]
+    },
+    {
+      "name": "Adelbert Steiner",
+      "local": "สไตเนอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Steiner",
+        "Captain Steiner"
+      ]
+    },
+    {
+      "name": "Garnet Til Alexandros XVII",
+      "local": "การ์เน็ต",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Garnet",
+        "Dagger",
+        "Sarah"
+      ]
+    },
+    {
+      "name": "Freya Crescent",
+      "local": "เฟรยา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Freya"
+      ]
+    },
+    {
+      "name": "Quina Quen",
+      "local": "ควินา",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Quina"
+      ]
+    },
+    {
+      "name": "Eiko Carol",
+      "local": "เอโกะ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Eiko"
+      ]
+    },
+    {
+      "name": "Amarant Coral",
+      "local": "อามารันต์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Amarant",
+        "The Flaming Amarant",
+        "Salamander"
+      ]
+    },
+    {
+      "name": "Marcus",
+      "local": "มาร์คัส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Blank",
+      "local": "แบลงก์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Cinna",
+      "local": "ซินนา",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Beatrix",
+      "local": "เบียทริกซ์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "General Beatrix"
+      ]
+    },
+    {
+      "name": "Cid Fabool IX",
+      "local": "ซิด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Regent Cid",
+        "Cid"
+      ]
+    },
+    {
+      "name": "Kuja",
+      "local": "คูจา",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Garland",
+      "local": "การ์แลนด์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Brahne Raza Alexandros XVI",
+      "local": "ราชินีบราน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Queen Brahne",
+        "Brahne"
+      ]
+    },
+    {
+      "name": "Zorn",
+      "local": "ซอร์น",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Thorn",
+      "local": "ธอร์น",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Black Waltz 1",
+      "local": "แบล็กวอลทซ์ 1",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Black Waltz 2",
+      "local": "แบล็กวอลทซ์ 2",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Black Waltz 3",
+      "local": "แบล็กวอลทซ์ 3",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Lani",
+      "local": "ลานี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Necron",
+      "local": "เนครอน",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Soulcage",
+      "local": "โซลเคจ",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Baku",
+      "local": "บาคู",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Boss"
+      ]
+    },
+    {
+      "name": "Ruby",
+      "local": "รูบี้",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Benero",
+      "local": "เบเนโร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Zenero",
+      "local": "เซเนโร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Genero",
+      "local": "เจเนโร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Doctor Tot",
+      "local": "ดร. ท็อต",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Tot"
+      ]
+    },
+    {
+      "name": "Puck",
+      "local": "พัค",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Prince Puck"
+      ]
+    },
+    {
+      "name": "Hippaul",
+      "local": "ฮิปพอล",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Hippolady",
+      "local": "ฮิปโปเลดี้",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Nero",
+      "local": "เนโร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Breireicht",
+      "local": "ไบรไรช์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Weimar",
+      "local": "ไวมาร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Haagen",
+      "local": "ฮาเกน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Laudo",
+      "local": "เลาโด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dojebon",
+      "local": "โดเจบอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Blutzen",
+      "local": "บลุตเซน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mullenkedheim",
+      "local": "มุลเลนเคดไฮม์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kohel",
+      "local": "โคเฮล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Lowell Bridges",
+      "local": "โลเวลล์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Lowell"
+      ]
+    },
+    {
+      "name": "Alleyway Jack",
+      "local": "แจ็กในตรอก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Gilgamesh"
+      ]
+    },
+    {
+      "name": "Erin",
+      "local": "เอริน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mary",
+      "local": "แมรี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Artania",
+      "local": "อาร์ทาเนีย",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Lord Avon",
+      "local": "ลอร์ดเอวอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hildagarde Fabool",
+      "local": "ราชินีฮิลดา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Queen Hilda",
+        "Hilda"
+      ]
+    },
+    {
+      "name": "Cid Fabool VIII",
+      "local": "ซิดที่ 8",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Fratley",
+      "local": "ฟรัตลีย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sir Fratley"
+      ]
+    },
+    {
+      "name": "King of Burmecia",
+      "local": "กษัตริย์เบอร์เมเซีย",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Queen Stella",
+      "local": "ราชินีสเตลลา",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Stella"
+      ]
+    },
+    {
+      "name": "Morrid",
+      "local": "มอร์ริด",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Quale",
+      "local": "เควล",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Master Quale"
+      ]
+    },
+    {
+      "name": "Quan",
+      "local": "ควาน",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Mikoto",
+      "local": "มิโคโตะ",
+      "gender": "Female",
+      "age": "Teen"
+    },
+    {
+      "name": "Black Mage No. 288",
+      "local": "จอมเวทดำ 288",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "No. 288"
+      ]
+    },
+    {
+      "name": "Black Mage No. 56",
+      "local": "จอมเวทดำ 56",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Black Mage No. 111",
+      "local": "จอมเวทดำ 111",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bobby Corwen",
+      "local": "บ็อบบี้ คอร์เวน",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Zebolt",
+      "local": "เซโบลต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jane",
+      "local": "เจน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "David Heavenguard",
+      "local": "เดวิด เฮฟเวนการ์ด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Chesnut",
+      "local": "เชสนัต",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Crista",
+      "local": "คริสตา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Ramuh",
+      "local": "รามูห์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Hades",
+      "local": "เฮดีส",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Ozma",
+      "local": "ออสมา",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Ragtime Mouse",
+      "local": "หนูแร็กไทม์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mog",
+      "local": "ม็อก",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Stiltzkin",
+      "local": "สติลต์สกิน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Artemicion",
+      "local": "อาร์เทมิซิออน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kupo",
+      "local": "คูโปะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Atla",
+      "local": "แอตลา",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mois",
+      "local": "มัวส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mocchi",
+      "local": "ม็อกชิ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Moguta",
+      "local": "โมกูตะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Chimomo",
+      "local": "ชิโมโมะ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Choco",
+      "local": "โชโกะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Fat Chocobo",
+      "local": "โชโกโบะอ้วน",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Soldier",
+      "local": "ทหาร",
+      "bare": false
+    },
+    {
+      "name": "Knight",
+      "local": "อัศวิน",
+      "bare": false
+    },
+    {
+      "name": "Black Mage",
+      "local": "จอมเวทดำ",
+      "bare": false
+    },
+    {
+      "name": "Moogle",
+      "local": "ม็อกเกิล",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Villager",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Citizen",
+      "local": "ชาวเมือง",
+      "bare": false
+    },
+    {
+      "name": "Innkeeper",
+      "local": "เจ้าของโรงเตี๊ยม",
+      "bare": false
+    },
+    {
+      "name": "Blacksmith",
+      "local": "ช่างตีเหล็ก",
+      "bare": false
+    },
+    {
+      "name": "Child",
+      "local": "เด็ก",
+      "age": "Child",
+      "bare": false
+    },
+    {
+      "name": "Alexandrian Soldier",
+      "local": "ทหารอเล็กซานเดรีย",
+      "bare": false
+    },
+    {
+      "name": "Burmecian Soldier",
+      "local": "ทหารเบอร์เมเซีย",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}
