@@ -36,8 +36,8 @@
       "minBuild": 0,
       "url": "https://redevrx.github.io/livex-game-translate/",
       "notes": {
-        "th": "ล็อกอิน Google บนคอมพิวเตอร์ และติดตั้งแอปลงทีวี Samsung กับ Android TV ที่มีแค่การแก้ไขข้อบกพร่องแบบไร้สาย",
-        "en": "Google sign-in on computers, and installing the TV app on Samsung TVs and on Android TVs with wireless debugging only"
+        "th": "ปรับการจับข้อความและจังหวะพากย์ ลดการอ่านซ้ำ ปรับขนาดซับได้เล็กถึง 50% รวมถึงบนทีวี และปรับการขยายภาพบนมือถือ",
+        "en": "Improved OCR and voice timing, reduced repeat readings, added 50% subtitle sizing including TV, and tuned mobile upscaling."
       }
     },
     "androidtv": {
