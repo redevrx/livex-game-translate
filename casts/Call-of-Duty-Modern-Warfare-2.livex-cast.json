@@ -1,0 +1,918 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Call of Duty: Modern Warfare 2",
+  "members": [
+    {
+      "name": "John Price",
+      "local": "ไพรซ์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Captain Price",
+        "Price",
+        "Bravo Six",
+        "Bravo 6"
+      ]
+    },
+    {
+      "name": "John \"Soap\" MacTavish",
+      "local": "โซป",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Soap",
+        "MacTavish",
+        "Johnny \"Soap\" MacTavish",
+        "Captain MacTavish"
+      ]
+    },
+    {
+      "name": "Simon \"Ghost\" Riley",
+      "local": "โกสต์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ghost",
+        "Lieutenant Riley"
+      ]
+    },
+    {
+      "name": "Kyle \"Gaz\" Garrick",
+      "local": "แกซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Gaz",
+        "Garrick",
+        "Kyle"
+      ]
+    },
+    {
+      "name": "Gary \"Roach\" Sanderson",
+      "local": "โรช",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Roach",
+        "Sanderson",
+        "Sgt. Sanderson"
+      ]
+    },
+    {
+      "name": "Joseph Allen",
+      "local": "โจเซฟ อัลเลน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Allen",
+        "Alexei Borodin",
+        "Pfc. Allen"
+      ]
+    },
+    {
+      "name": "Nikolai",
+      "local": "นิโคไล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kate Laswell",
+      "local": "เคท ลาสเวลล์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Laswell",
+        "Watcher-1"
+      ]
+    },
+    {
+      "name": "Farah Karim",
+      "local": "ฟาราห์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Farah",
+        "Commander Karim",
+        "Farah Ahmed Karim"
+      ]
+    },
+    {
+      "name": "Hadir Karim",
+      "local": "ฮาดีร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hadir"
+      ]
+    },
+    {
+      "name": "Alex Keller",
+      "local": "อเล็กซ์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Alex",
+        "Echo 3-1"
+      ]
+    },
+    {
+      "name": "Alejandro Vargas",
+      "local": "อเลฮานโดร",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Alejandro",
+        "Colonel Vargas"
+      ]
+    },
+    {
+      "name": "Rodolfo Parra",
+      "local": "โรดอลโฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Rodolfo",
+        "Rudy"
+      ]
+    },
+    {
+      "name": "Meat",
+      "local": "มีท",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Royce",
+      "local": "รอยซ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Worm",
+      "local": "เวิร์ม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ozone",
+      "local": "โอโซน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Scarecrow",
+      "local": "สแกร์โครว",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Archer",
+      "local": "อาร์เชอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Toad",
+      "local": "โทด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rook",
+      "local": "รุก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Merlin",
+      "local": "เมอร์ลิน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rocket",
+      "local": "ร็อกเก็ต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Robot",
+      "local": "โรบอต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sub Commander",
+      "local": "ผู้บังคับการเรือดำน้ำ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "James Ramirez",
+      "local": "รามิเรซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ramirez",
+        "Pvt. Ramirez"
+      ]
+    },
+    {
+      "name": "Foley",
+      "local": "โฟลีย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sergeant Foley",
+        "Sgt. Foley"
+      ]
+    },
+    {
+      "name": "Dunn",
+      "local": "ดันน์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Corporal Dunn",
+        "Cpl. Dunn"
+      ]
+    },
+    {
+      "name": "Wade",
+      "local": "เวด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pvt. Wade"
+      ]
+    },
+    {
+      "name": "McCord",
+      "local": "แมคคอร์ด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pvt. McCord"
+      ]
+    },
+    {
+      "name": "Morgan",
+      "local": "มอร์แกน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pvt. Morgan"
+      ]
+    },
+    {
+      "name": "Sandler",
+      "local": "แซนด์เลอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pvt. Sandler"
+      ]
+    },
+    {
+      "name": "Vaughn",
+      "local": "วอห์น",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pvt. Vaughn"
+      ]
+    },
+    {
+      "name": "Colonel Marshall",
+      "local": "ผู้พันมาร์แชล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Marshall"
+      ]
+    },
+    {
+      "name": "Raptor",
+      "local": "แร็ปเตอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hunter Two-One",
+      "local": "ฮันเตอร์ ทู-วัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hunter 2-1"
+      ]
+    },
+    {
+      "name": "Sat1",
+      "local": "นักบินอวกาศ Sat1",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Herschel Shepherd",
+      "local": "นายพลเชพเพิร์ด",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Shepherd",
+        "General Shepherd",
+        "Gold Eagle"
+      ]
+    },
+    {
+      "name": "Phillip Graves",
+      "local": "ฟิลลิป เกรฟส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Graves",
+        "Shadow-1",
+        "Shadow 0-1"
+      ]
+    },
+    {
+      "name": "Vladimir Makarov",
+      "local": "วลาดิมีร์ มาคารอฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Makarov"
+      ]
+    },
+    {
+      "name": "Viktor",
+      "local": "วิกเตอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Lev",
+      "local": "เลฟ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kiril",
+      "local": "คิริล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Anatoly",
+      "local": "อนาโตลี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Petrov",
+      "local": "เปตรอฟ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Alejandro Rojas",
+      "local": "อเลฮานโดร โรฮาส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Rojas"
+      ]
+    },
+    {
+      "name": "Faust",
+      "local": "เฟาสต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Valeria Garza",
+      "local": "วาเลเรีย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Valeria",
+        "El Sin Nombre"
+      ]
+    },
+    {
+      "name": "Hassan Zyani",
+      "local": "ฮัสซัน ซิยานี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hassan",
+        "Major Zyani"
+      ]
+    },
+    {
+      "name": "Ghorbrani",
+      "local": "กอร์บรานี",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "General Ghorbrani"
+      ]
+    },
+    {
+      "name": "Diego Salgado",
+      "local": "ดิเอโก ซัลกาโด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Diego"
+      ]
+    },
+    {
+      "name": "Mayor Salazar",
+      "local": "นายกเทศมนตรีซาลาซาร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Salazar"
+      ]
+    },
+    {
+      "name": "Coyote",
+      "local": "โคโยตี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rodriguez",
+      "local": "โรดริเกซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Núñez",
+      "local": "นูนเญซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Nunez"
+      ]
+    },
+    {
+      "name": "Malika",
+      "local": "มาลิกา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Gomez",
+      "local": "โกเมซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Local Police Sheriff",
+      "local": "นายอำเภอ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bravo 7-6",
+      "local": "บราโว 7-6",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Razor 1 Pilot",
+      "local": "นักบินเรเซอร์ 1",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Viper 1-1",
+      "local": "ไวเปอร์ 1-1",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "DeFields",
+      "local": "เดอฟิลด์ส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kilo 0-1",
+      "local": "กิโล 0-1",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Wimbush",
+      "local": "วิมบุช",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Spaulding",
+      "local": "สปอลดิง",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dipaolo",
+      "local": "ดิเปาโล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Erikson",
+      "local": "เอริกสัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Vance",
+      "local": "แวนซ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Shadow 3-1",
+      "local": "ชาโดว์ 3-1",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Manuel \"Chuy\" Ordaz",
+      "local": "ชุย",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Chuy"
+      ]
+    },
+    {
+      "name": "Sobieslaw \"Gromsko\" Kościuszko",
+      "local": "กรอมสโก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Gromsko"
+      ]
+    },
+    {
+      "name": "Gustavo \"Gus\" Rodriguez",
+      "local": "กัส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Gus"
+      ]
+    },
+    {
+      "name": "Kleópatros \"Kleo\" Gavras",
+      "local": "คลีโอ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Kleo"
+      ]
+    },
+    {
+      "name": "Tse \"Luna\" Míngzhū",
+      "local": "ลูนา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Luna"
+      ]
+    },
+    {
+      "name": "Nila \"Nova\" Brown",
+      "local": "โนวา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Nova"
+      ]
+    },
+    {
+      "name": "Enzo Reyes",
+      "local": "เรเยส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Reyes"
+      ]
+    },
+    {
+      "name": "Zhiqiang \"Zimo\" Wong",
+      "local": "จื่อโม่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Zimo"
+      ]
+    },
+    {
+      "name": "Tor \"Aksel\" Eriksen",
+      "local": "อักเซล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Aksel"
+      ]
+    },
+    {
+      "name": "Calisto Allard",
+      "local": "คาลิสโต",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Calisto"
+      ]
+    },
+    {
+      "name": "Declan O'Conor",
+      "local": "คอเนอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Conor"
+      ]
+    },
+    {
+      "name": "\"Fender\" Takacs",
+      "local": "เฟนเดอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Fender"
+      ]
+    },
+    {
+      "name": "Kim \"Horangi\" Hong-jin",
+      "local": "โฮรังอี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Horangi"
+      ]
+    },
+    {
+      "name": "Darnell \"Hutch\" Hutchinson",
+      "local": "ฮัตช์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hutch"
+      ]
+    },
+    {
+      "name": "König",
+      "local": "เคอนิก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Konig"
+      ]
+    },
+    {
+      "name": "Rozlin \"Roze\" Helms",
+      "local": "โรซ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Roze"
+      ]
+    },
+    {
+      "name": "Salvatrice \"Stiletto\" Muselli",
+      "local": "สติเลตโต",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Stiletto"
+      ]
+    },
+    {
+      "name": "Sami \"Zero\" Zakaria",
+      "local": "ซีโร่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Zero"
+      ]
+    },
+    {
+      "name": "Hiro \"Oni\" Watanabe",
+      "local": "โอนิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Oni"
+      ]
+    },
+    {
+      "name": "Zosar \"Zeus\" Kalu",
+      "local": "ซุส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Zeus"
+      ]
+    },
+    {
+      "name": "Daniel \"Ronin\" Shinoda",
+      "local": "โรนิน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ronin"
+      ]
+    },
+    {
+      "name": "Nikto",
+      "local": "นิกโต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mace",
+      "local": "เมซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Velikan",
+      "local": "เวลีคาน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Klaus",
+      "local": "เคลาส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Izzy",
+      "local": "อิซซี่",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Ana Vega",
+      "local": "เวกา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Vega"
+      ]
+    },
+    {
+      "name": "Oz",
+      "local": "ออซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mila",
+      "local": "มิลา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Arthur",
+      "local": "อาเธอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Butch",
+      "local": "บุตช์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Overlord",
+      "local": "โอเวอร์ลอร์ด",
+      "bare": false
+    },
+    {
+      "name": "Actual",
+      "local": "แอกชวล",
+      "bare": false
+    },
+    {
+      "name": "Command",
+      "local": "ศูนย์บัญชาการ",
+      "bare": false
+    },
+    {
+      "name": "Dispatch",
+      "local": "ศูนย์วิทยุ",
+      "bare": false
+    },
+    {
+      "name": "Soldier",
+      "local": "ทหาร",
+      "bare": false
+    },
+    {
+      "name": "Ranger",
+      "local": "ทหารเรนเจอร์",
+      "bare": false
+    },
+    {
+      "name": "Marine",
+      "local": "นาวิกโยธิน",
+      "bare": false
+    },
+    {
+      "name": "Shadow Company",
+      "local": "ชาโดว์คอมพานี",
+      "bare": false
+    },
+    {
+      "name": "Militia",
+      "local": "กองกำลังติดอาวุธ",
+      "bare": false
+    },
+    {
+      "name": "Cartel",
+      "local": "แก๊งค้ายา",
+      "bare": false
+    },
+    {
+      "name": "Mercenary",
+      "local": "ทหารรับจ้าง",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Commander",
+      "local": "ผู้บัญชาการ",
+      "bare": false
+    },
+    {
+      "name": "Captain",
+      "local": "กัปตัน",
+      "bare": false
+    },
+    {
+      "name": "Sergeant",
+      "local": "จ่า",
+      "bare": false
+    },
+    {
+      "name": "Pilot",
+      "local": "นักบิน",
+      "bare": false
+    },
+    {
+      "name": "Sniper",
+      "local": "พลซุ่มยิง",
+      "bare": false
+    },
+    {
+      "name": "Officer",
+      "local": "นายทหาร",
+      "bare": false
+    },
+    {
+      "name": "Police",
+      "local": "ตำรวจ",
+      "bare": false
+    },
+    {
+      "name": "Hostage",
+      "local": "ตัวประกัน",
+      "bare": false
+    },
+    {
+      "name": "Prisoner",
+      "local": "นักโทษ",
+      "bare": false
+    },
+    {
+      "name": "Civilian",
+      "local": "พลเรือน",
+      "bare": false
+    },
+    {
+      "name": "Announcer",
+      "local": "ผู้ประกาศ",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,368 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Ratchet & Clank: Rift Apart",
+  "members": [
+    {
+      "name": "Ratchet",
+      "local": "แรตเช็ต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Clank",
+      "local": "แคล้งก์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "XJ0461"
+      ]
+    },
+    {
+      "name": "Rivet",
+      "local": "ริเวต",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Kit",
+      "local": "คิต",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "KT-7461"
+      ]
+    },
+    {
+      "name": "Doctor Nefarious",
+      "local": "ดร. เนฟาเรียส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dr. Nefarious",
+        "Nefarious"
+      ]
+    },
+    {
+      "name": "Emperor Nefarious",
+      "local": "จักรพรรดิเนฟาเรียส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Emperor"
+      ]
+    },
+    {
+      "name": "Emperor's Assistant",
+      "local": "ผู้ช่วยจักรพรรดิ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Captain Qwark",
+      "local": "กัปตันควาร์ก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Qwark",
+        "Copernicus Leslie Qwark"
+      ]
+    },
+    {
+      "name": "Captain Quantum",
+      "local": "กัปตันควอนตัม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Quantum"
+      ]
+    },
+    {
+      "name": "Skidd McMarx",
+      "local": "สคิดด์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Skidd",
+        "Skid",
+        "Skid McMarx"
+      ]
+    },
+    {
+      "name": "Phantom",
+      "local": "แฟนทอม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Phantom"
+      ]
+    },
+    {
+      "name": "Pierre Le Fer",
+      "local": "ปิแอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pierre"
+      ]
+    },
+    {
+      "name": "Ms. Zurkon",
+      "local": "มิสเซอร์คอน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mrs. Zurkon",
+      "local": "คุณนายเซอร์คอน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Zurkon Jr.",
+      "local": "เซอร์คอน จูเนียร์",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Little Zurkon"
+      ]
+    },
+    {
+      "name": "Zurkie",
+      "local": "เซอร์กี้",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mr. Zurkon"
+      ]
+    },
+    {
+      "name": "Gary",
+      "local": "แกรี่",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Glitch",
+      "local": "กลิตช์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "The Fixer",
+      "local": "เดอะ ฟิกเซอร์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Fixer"
+      ]
+    },
+    {
+      "name": "Chef Tulio",
+      "local": "เชฟทูลิโอ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Tulio"
+      ]
+    },
+    {
+      "name": "Mags",
+      "local": "แม็กส์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Rusty Pete",
+      "local": "รัสตี้ พีท",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pete"
+      ]
+    },
+    {
+      "name": "Mr. Fungi",
+      "local": "มิสเตอร์ฟังไก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ms. Fungal",
+      "local": "มิสฟังกัล",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Chief Engineer",
+      "local": "หัวหน้าวิศวกร",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mysterious Stranger",
+      "local": "คนแปลกหน้าลึกลับ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Junk Bot",
+      "local": "จังก์บอต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Junkbot"
+      ]
+    },
+    {
+      "name": "Science Bot J.I.M.",
+      "local": "หุ่นวิทยาศาสตร์ J.I.M.",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "J.I.M."
+      ]
+    },
+    {
+      "name": "Science Bot B.O.B.",
+      "local": "หุ่นวิทยาศาสตร์ B.O.B.",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "B.O.B."
+      ]
+    },
+    {
+      "name": "Science Bot S.A.M.",
+      "local": "หุ่นวิทยาศาสตร์ S.A.M.",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "S.A.M."
+      ]
+    },
+    {
+      "name": "Blizar Prime Announcer",
+      "local": "ผู้ประกาศบลิซาร์ไพรม์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Nefarious City Announcer",
+      "local": "ผู้ประกาศนครเนฟาเรียส",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Sous Chef",
+      "local": "ผู้ช่วยเชฟ",
+      "bare": false
+    },
+    {
+      "name": "Mort",
+      "local": "มอร์ต",
+      "bare": false
+    },
+    {
+      "name": "Vullard",
+      "local": "ชาววัลลาร์ด",
+      "bare": false
+    },
+    {
+      "name": "Nefarious Trooper",
+      "local": "ทหารเนฟาเรียส",
+      "bare": false
+    },
+    {
+      "name": "Nefarious Juggernaut",
+      "local": "หุ่นรบเนฟาเรียส",
+      "bare": false
+    },
+    {
+      "name": "Goons-4-Less",
+      "local": "ทหารรับจ้างกูนส์",
+      "bare": false
+    },
+    {
+      "name": "Goon",
+      "local": "ลูกสมุน",
+      "bare": false
+    },
+    {
+      "name": "Robot Pirate",
+      "local": "หุ่นโจรสลัด",
+      "bare": false
+    },
+    {
+      "name": "Space Pirate",
+      "local": "โจรสลัดอวกาศ",
+      "bare": false
+    },
+    {
+      "name": "Pirate",
+      "local": "โจรสลัด",
+      "bare": false
+    },
+    {
+      "name": "Resistance Member",
+      "local": "สมาชิกกลุ่มต่อต้าน",
+      "bare": false
+    },
+    {
+      "name": "Monk",
+      "local": "นักบวช",
+      "bare": false
+    },
+    {
+      "name": "Robot",
+      "local": "หุ่นยนต์",
+      "bare": false
+    },
+    {
+      "name": "Announcer",
+      "local": "ผู้ประกาศ",
+      "bare": false
+    },
+    {
+      "name": "PA System",
+      "local": "เสียงประกาศ",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Bouncer",
+      "local": "การ์ดคุมร้าน",
+      "bare": false
+    },
+    {
+      "name": "Bartender",
+      "local": "บาร์เทนเดอร์",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Citizen",
+      "local": "พลเมือง",
+      "bare": false
+    },
+    {
+      "name": "Civilian",
+      "local": "พลเรือน",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

@@ -1,0 +1,1146 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Final Fantasy VII",
+  "members": [
+    {
+      "name": "Cloud Strife",
+      "local": "คลาวด์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Cloud",
+        "Strife"
+      ]
+    },
+    {
+      "name": "Tifa Lockhart",
+      "local": "ทีฟา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Tifa"
+      ]
+    },
+    {
+      "name": "Aerith Gainsborough",
+      "local": "แอริธ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Aerith",
+        "Aeris",
+        "Aeris Gainsborough"
+      ]
+    },
+    {
+      "name": "Barret Wallace",
+      "local": "แบร์เร็ต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Barret"
+      ]
+    },
+    {
+      "name": "Red XIII",
+      "local": "เรด 13",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Nanaki",
+        "Red"
+      ]
+    },
+    {
+      "name": "Yuffie Kisaragi",
+      "local": "ยุฟฟี่",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Yuffie"
+      ]
+    },
+    {
+      "name": "Cait Sith",
+      "local": "เคท ซิธ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Vincent Valentine",
+      "local": "วินเซนต์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Vincent"
+      ]
+    },
+    {
+      "name": "Cid Highwind",
+      "local": "ซิด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Cid"
+      ]
+    },
+    {
+      "name": "Zack Fair",
+      "local": "แซ็ก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Zack"
+      ]
+    },
+    {
+      "name": "Biggs",
+      "local": "บิ๊กส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Wedge",
+      "local": "เวดจ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jessie Rasberry",
+      "local": "เจสซี่",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Jessie"
+      ]
+    },
+    {
+      "name": "Marlene Wallace",
+      "local": "มาร์ลีน",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Marlene"
+      ]
+    },
+    {
+      "name": "Sonon Kusakabe",
+      "local": "โซนอน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sonon"
+      ]
+    },
+    {
+      "name": "Melphie Kusakabe",
+      "local": "เมลฟี่",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Melphie"
+      ]
+    },
+    {
+      "name": "Nayo",
+      "local": "นาโย",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Billy Bob",
+      "local": "บิลลี่ บ็อบ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Polk",
+      "local": "โพล์ก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Zhijie",
+      "local": "จือเจี๋ย",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sephiroth",
+      "local": "เซฟิรอธ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jenova",
+      "local": "เจโนวา",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "President Shinra",
+      "local": "ประธานชินระ",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Rufus Shinra",
+      "local": "รูฟัส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Rufus",
+        "Vice President Shinra",
+        "President Rufus"
+      ]
+    },
+    {
+      "name": "Heidegger",
+      "local": "ไฮเดกเกอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Scarlet",
+      "local": "สการ์เล็ต",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Palmer",
+      "local": "พาลเมอร์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Reeve Tuesti",
+      "local": "รีฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Reeve"
+      ]
+    },
+    {
+      "name": "Professor Hojo",
+      "local": "ศาสตราจารย์โฮโจ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Hojo"
+      ]
+    },
+    {
+      "name": "Professor Gast",
+      "local": "ศาสตราจารย์แกสต์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Gast",
+        "Gast Faremis"
+      ]
+    },
+    {
+      "name": "Tseng",
+      "local": "เส็ง",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Reno",
+      "local": "รีโน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Rude",
+      "local": "รูด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Elena",
+      "local": "เอเลนา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Cissnei",
+      "local": "ซิสเนย์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Roche",
+      "local": "โรช",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Chadley",
+      "local": "แชดลีย์",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "MAI",
+      "local": "ไม",
+      "gender": "Female",
+      "age": "Teen"
+    },
+    {
+      "name": "Nero",
+      "local": "เนโร",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Nero the Sable"
+      ]
+    },
+    {
+      "name": "Weiss",
+      "local": "ไวส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Weiss the Immaculate"
+      ]
+    },
+    {
+      "name": "Mayor Domino",
+      "local": "นายกเทศมนตรีโดมิโน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Domino"
+      ]
+    },
+    {
+      "name": "Hart",
+      "local": "ฮาร์ต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Shinra Middle Manager",
+      "local": "ผู้จัดการชินระ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ultimate Party Animal"
+      ]
+    },
+    {
+      "name": "Glenn Lodbrok",
+      "local": "เกล็นน์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Glenn"
+      ]
+    },
+    {
+      "name": "Kunsel",
+      "local": "คุนเซล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Elmyra Gainsborough",
+      "local": "เอลไมรา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Elmyra"
+      ]
+    },
+    {
+      "name": "Ifalna",
+      "local": "อิฟัลนา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Don Corneo",
+      "local": "ดอน คอร์เนโอ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Corneo",
+        "The Don"
+      ]
+    },
+    {
+      "name": "Andrea Rhodea",
+      "local": "แอนเดรีย",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Andrea"
+      ]
+    },
+    {
+      "name": "Madam M",
+      "local": "มาดามเอ็ม",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Chocobo Sam",
+      "local": "โจโคโบะ แซม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sam"
+      ]
+    },
+    {
+      "name": "Leslie Kyle",
+      "local": "เลสลีย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Leslie"
+      ]
+    },
+    {
+      "name": "Scotch",
+      "local": "สกอตช์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kotch",
+      "local": "คอตช์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Johnny",
+      "local": "จอห์นนี่",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kyrie Canaan",
+      "local": "คีรี",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Kyrie"
+      ]
+    },
+    {
+      "name": "Mireille Dudley",
+      "local": "มิเรย์",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Mireille",
+        "Angel of the Slums"
+      ]
+    },
+    {
+      "name": "Marle",
+      "local": "มาร์ล",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "Betty",
+      "local": "เบ็ตตี้",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Oates",
+      "local": "โอตส์",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Ms. Folia",
+      "local": "ครูโฟเลีย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Folia"
+      ]
+    },
+    {
+      "name": "Moggie",
+      "local": "ม็อกกี้",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Wymer",
+      "local": "ไวเมอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Katie",
+      "local": "เคที",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Jules",
+      "local": "จูลส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jay",
+      "local": "เจย์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ronnie",
+      "local": "รอนนี่",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Beck",
+      "local": "เบ็ค",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Burke",
+      "local": "เบิร์ก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Butch",
+      "local": "บุตช์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Burt",
+      "local": "เบิร์ต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mukki",
+      "local": "มุคกี้",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Big Bro",
+      "local": "บิ๊กโบร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Akira",
+      "local": "อากิระ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Amina",
+      "local": "อามินา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Damon",
+      "local": "เดมอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Marco",
+      "local": "มาร์โก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Old Snapper",
+      "local": "คุณลุงสแนปเปอร์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Rowan Rasberry",
+      "local": "โรวัน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Rowan"
+      ]
+    },
+    {
+      "name": "Broden",
+      "local": "โบรเดน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Chocobo Bill",
+      "local": "โจโคโบะ บิล",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Bill"
+      ]
+    },
+    {
+      "name": "Chocobo Billy",
+      "local": "โจโคโบะ บิลลี่",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Billy"
+      ]
+    },
+    {
+      "name": "Chloe",
+      "local": "โคลอี้",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Priscilla",
+      "local": "พริสซิลลา",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Rhonda",
+      "local": "รอนดา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mayor Zander",
+      "local": "นายกเทศมนตรีแซนเดอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Zander"
+      ]
+    },
+    {
+      "name": "Captain Titov",
+      "local": "กัปตันติตอฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Titov"
+      ]
+    },
+    {
+      "name": "Mayor Kapono",
+      "local": "นายกเทศมนตรีคาโปโน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kapono"
+      ]
+    },
+    {
+      "name": "Garth",
+      "local": "การ์ธ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dio",
+      "local": "ดิโอ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Esther",
+      "local": "เอสเธอร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ester"
+      ]
+    },
+    {
+      "name": "Joe",
+      "local": "โจ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Regina Konigin",
+      "local": "เรจินา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Regina"
+      ]
+    },
+    {
+      "name": "Lidrehl Balmon",
+      "local": "ลิดเรห์ล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Lidrehl"
+      ]
+    },
+    {
+      "name": "Dyne",
+      "local": "ไดน์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Myrna Wallace",
+      "local": "เมอร์นา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Myrna"
+      ]
+    },
+    {
+      "name": "Eleanor",
+      "local": "เอเลนอร์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Mr. Coates",
+      "local": "คุณโคตส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Coates"
+      ]
+    },
+    {
+      "name": "Solemn Gus",
+      "local": "กัส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Gus"
+      ]
+    },
+    {
+      "name": "Doctor Sheiran",
+      "local": "หมอเชอรัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dr. Sheiran",
+        "Sheiran"
+      ]
+    },
+    {
+      "name": "Izo",
+      "local": "อิโซ",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Thorin",
+      "local": "ธอริน",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Torgan",
+      "local": "ทอร์แกน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Head Chef Christine",
+      "local": "เชฟคริสตีน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Christine"
+      ]
+    },
+    {
+      "name": "Bugenhagen",
+      "local": "บูเกนฮาเกน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Geisel Bugenhagen"
+      ]
+    },
+    {
+      "name": "Seto",
+      "local": "เซโตะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Gi Nattak",
+      "local": "กิ นัตตัก",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Kid G",
+      "local": "คิด จี",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Claudia Strife",
+      "local": "คลอเดีย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Claudia"
+      ]
+    },
+    {
+      "name": "Brian Lockhart",
+      "local": "ไบรอัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Brian"
+      ]
+    },
+    {
+      "name": "Thea Lockhart",
+      "local": "ธีอา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Thea"
+      ]
+    },
+    {
+      "name": "Zangan",
+      "local": "ซันกัง",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Rashard Zangan"
+      ]
+    },
+    {
+      "name": "Emilio",
+      "local": "เอมิลิโอ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Shera",
+      "local": "เชรา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Godo Kisaragi",
+      "local": "โกโด",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Godo"
+      ]
+    },
+    {
+      "name": "Viceroy Sarruf",
+      "local": "อุปราชซาร์รัฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sarruf"
+      ]
+    },
+    {
+      "name": "Sotetsu",
+      "local": "โซเท็ตสึ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Lucrecia Crescent",
+      "local": "ลูเครเซีย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Lucrecia"
+      ]
+    },
+    {
+      "name": "Holzoff",
+      "local": "โฮลซอฟฟ์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Chocobo Sage",
+      "local": "ปราชญ์โจโคโบะ",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Gilgamesh",
+      "local": "กิลกาเมช",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mr. Birdie",
+      "local": "คุณเบอร์ดี้",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Shinra Trooper",
+      "local": "ทหารชินระ",
+      "bare": false
+    },
+    {
+      "name": "Shinra Guard",
+      "local": "ทหารยามชินระ",
+      "bare": false
+    },
+    {
+      "name": "Shinra Officer",
+      "local": "นายทหารชินระ",
+      "bare": false
+    },
+    {
+      "name": "Shinra Soldier",
+      "local": "ทหารชินระ",
+      "bare": false
+    },
+    {
+      "name": "SOLDIER",
+      "local": "โซลเยอร์",
+      "bare": false
+    },
+    {
+      "name": "Turk",
+      "local": "เติร์ก",
+      "bare": false
+    },
+    {
+      "name": "Avalanche Member",
+      "local": "สมาชิกอวาแลนช์",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Captain",
+      "local": "กัปตัน",
+      "bare": false
+    },
+    {
+      "name": "Commander",
+      "local": "ผู้บัญชาการ",
+      "bare": false
+    },
+    {
+      "name": "Scientist",
+      "local": "นักวิทยาศาสตร์",
+      "bare": false
+    },
+    {
+      "name": "Researcher",
+      "local": "นักวิจัย",
+      "bare": false
+    },
+    {
+      "name": "Doctor",
+      "local": "หมอ",
+      "bare": false
+    },
+    {
+      "name": "Nurse",
+      "local": "พยาบาล",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Vendor",
+      "local": "คนขายของ",
+      "bare": false
+    },
+    {
+      "name": "Innkeeper",
+      "local": "เจ้าของโรงแรม",
+      "bare": false
+    },
+    {
+      "name": "Bartender",
+      "local": "บาร์เทนเดอร์",
+      "bare": false
+    },
+    {
+      "name": "Announcer",
+      "local": "ผู้ประกาศ",
+      "bare": false
+    },
+    {
+      "name": "Reporter",
+      "local": "นักข่าว",
+      "bare": false
+    },
+    {
+      "name": "Newscaster",
+      "local": "ผู้ประกาศข่าว",
+      "bare": false
+    },
+    {
+      "name": "PA System",
+      "local": "เสียงประกาศ",
+      "bare": false
+    },
+    {
+      "name": "Receptionist",
+      "local": "พนักงานต้อนรับ",
+      "bare": false
+    },
+    {
+      "name": "Attendant",
+      "local": "พนักงาน",
+      "bare": false
+    },
+    {
+      "name": "Conductor",
+      "local": "พนักงานรถไฟ",
+      "bare": false
+    },
+    {
+      "name": "Driver",
+      "local": "คนขับ",
+      "bare": false
+    },
+    {
+      "name": "Pilot",
+      "local": "นักบิน",
+      "bare": false
+    },
+    {
+      "name": "Bandit",
+      "local": "โจร",
+      "bare": false
+    },
+    {
+      "name": "Thug",
+      "local": "อันธพาล",
+      "bare": false
+    },
+    {
+      "name": "Corneo Lackey",
+      "local": "ลูกน้องคอร์เนโอ",
+      "bare": false
+    },
+    {
+      "name": "Black-Robed Man",
+      "local": "ชายชุดคลุมดำ",
+      "bare": false
+    },
+    {
+      "name": "Robed Man",
+      "local": "ชายชุดคลุมดำ",
+      "bare": false
+    },
+    {
+      "name": "Slum Resident",
+      "local": "ชาวสลัม",
+      "bare": false
+    },
+    {
+      "name": "Resident",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Villager",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Townsperson",
+      "local": "ชาวเมือง",
+      "bare": false
+    },
+    {
+      "name": "Citizen",
+      "local": "พลเมือง",
+      "bare": false
+    },
+    {
+      "name": "Civilian",
+      "local": "พลเรือน",
+      "bare": false
+    },
+    {
+      "name": "Man",
+      "local": "ผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Woman",
+      "local": "ผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Old Man",
+      "local": "ชายชรา",
+      "bare": false
+    },
+    {
+      "name": "Old Woman",
+      "local": "หญิงชรา",
+      "bare": false
+    },
+    {
+      "name": "Boy",
+      "local": "เด็กชาย",
+      "bare": false
+    },
+    {
+      "name": "Girl",
+      "local": "เด็กหญิง",
+      "bare": false
+    },
+    {
+      "name": "Child",
+      "local": "เด็ก",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

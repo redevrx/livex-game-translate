@@ -3,6 +3,16 @@
   "version": 1,
   "casts": [
     {
+      "game": "Assassin's Creed Mirage",
+      "file": "Assassin-s-Creed-Mirage.livex-cast.json",
+      "characters": 147,
+      "updated": "2026-12-16",
+      "revision": 1,
+      "gameIds": [],
+      "content": "7b5dafe23024fcf6",
+      "sha256": "ec8d20a55e1f354847434a1791f6db4782f40edf32d7f5cb6d7d73b1b4e1669e"
+    },
+    {
       "game": "Call of Duty: Modern Warfare",
       "file": "Call-of-Duty-Modern-Warfare.livex-cast.json",
       "characters": 166,
@@ -11,6 +21,16 @@
       "gameIds": [],
       "content": "a3110fa7dcf54b5b",
       "sha256": "c20e3f0a8fe149187040fe69e8c8f6a81adb84b5241ae24f9486496ff9ad5c23"
+    },
+    {
+      "game": "Call of Duty: Modern Warfare 2",
+      "file": "Call-of-Duty-Modern-Warfare-2.livex-cast.json",
+      "characters": 124,
+      "updated": "2026-12-16",
+      "revision": 1,
+      "gameIds": [],
+      "content": "eb017ca5bd4a9310",
+      "sha256": "224b9e30871a3a8293f060a1ff7417304214bfdfd999a6af2caf01cf23d8b480"
     },
     {
       "game": "Final Fantasy IX",
@@ -23,6 +43,26 @@
       "sha256": "02d8724d872a4e1362364572ae237c106cfe872af0ab6dfdbfc5fdab4c9a97e6"
     },
     {
+      "game": "Final Fantasy VII",
+      "file": "Final-Fantasy-VII.livex-cast.json",
+      "characters": 170,
+      "updated": "2026-12-16",
+      "revision": 1,
+      "gameIds": [],
+      "content": "833e5a33243343b6",
+      "sha256": "0934955cfd8d992db233f93128e026479f8c6543672404c1938345645702eddc"
+    },
+    {
+      "game": "Grand Theft Auto V",
+      "file": "Grand-Theft-Auto-V.livex-cast.json",
+      "characters": 252,
+      "updated": "2026-12-16",
+      "revision": 1,
+      "gameIds": [],
+      "content": "703a51fcb3c02ce8",
+      "sha256": "29516c65b2e096b8ba1b8b86a1a328987e8bd124b322fd2d0d8ad3a676c2077d"
+    },
+    {
       "game": "Grand Theft Auto VI",
       "file": "Grand-Theft-Auto-VI.livex-cast.json",
       "characters": 292,
@@ -31,6 +71,16 @@
       "gameIds": [],
       "content": "ab85062e367691fe",
       "sha256": "0ce29886bcc9a11731134b6cfe2fb868465685a60fb93a63d9eb41a6b8b1963c"
+    },
+    {
+      "game": "Ratchet & Clank: Rift Apart",
+      "file": "Ratchet-Clank-Rift-Apart.livex-cast.json",
+      "characters": 54,
+      "updated": "2026-12-16",
+      "revision": 1,
+      "gameIds": [],
+      "content": "343c255b0b1b0b50",
+      "sha256": "4f7c3887cef49827850b6e525e320d843dc5eff7d441a8648174537f332e1858"
     },
     {
       "game": "Red Dead Redemption 2",
