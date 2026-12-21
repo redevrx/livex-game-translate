@@ -11,13 +11,13 @@
       }
     },
     "android": {
-      "version": "1.0.5",
-      "build": 6,
+      "version": "1.0.7",
+      "build": 7,
       "minBuild": 0,
       "url": "https://redevrx.github.io/livex-game-translate/",
       "notes": {
-        "th": "LiveX Pass สมัครในแอปได้ สร้างเฟรมเพิ่ม (ทดลอง) ภาพ Remote Play และการ์ดแคปเจอร์ลื่นขึ้น",
-        "en": "LiveX Pass in the app, frame generation (experimental), steadier Remote Play and capture card picture"
+        "th": "แตะดูรายละเอียดแต่ละแพ็กใน LiveX Pass ตรวจราคาจาก Google Play และติดตามรายการรออนุมัติได้",
+        "en": "View LiveX Pass plan details, check Google Play prices, and follow pending purchases."
       }
     },
     "macos": {
