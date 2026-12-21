@@ -2,39 +2,39 @@
   "packages": [
     {
       "brand": "AndroidTv",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "build": 6,
-      "file": "livex-tv-1.0.4-6.apk",
+      "file": "livex-tv-1.0.5-6.apk",
       "size": 49459486,
-      "sha256": "10b57b81ef17d46eee75d80a128fec988bbd13e6fa1b03061e07fb11012f29ce",
+      "sha256": "84e1ef42a66ddd60b0dc96dd9bd2dec4d511ee61de0ee5be8894f8bbc991fe4d",
       "appId": "com.redev.rx.livex.tv",
       "protocol": 1,
       "minProtocol": 1,
-      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.4/livex-tv-1.0.4-6.apk"
+      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.5/livex-tv-1.0.5-6.apk"
     },
     {
       "brand": "LgWebOs",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "build": 6,
-      "file": "livex-tv-1.0.4-6.ipk",
+      "file": "livex-tv-1.0.5-6.ipk",
       "size": 497656,
-      "sha256": "f7911ec8856d21215d0cc53e30916908c2cb707489fed40fb5e18e3d6b616e8a",
+      "sha256": "2ff76b691765f0fb53c979a6b32c045b8fc73b12e8f9c897a9ff82d02048d8c1",
       "appId": "com.redev.rx.livex.tv",
       "protocol": 1,
       "minProtocol": 1,
-      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.4/livex-tv-1.0.4-6.ipk"
+      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.5/livex-tv-1.0.5-6.ipk"
     },
     {
       "brand": "SamsungTizen",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "build": 6,
-      "file": "livex-tv-1.0.4-6.wgt",
+      "file": "livex-tv-1.0.5-6.wgt",
       "size": 500676,
-      "sha256": "a198f579335ec4d1b4a4ed8fe3537605a5e400aedcba78ff486c4947fc2c1121",
+      "sha256": "1c366be0022dc6f250e367532b7a6299df25a259ea1d9b9a4627fe999ba28823",
       "appId": "LiveXTv001.LiveX",
       "protocol": 1,
       "minProtocol": 1,
-      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.4/livex-tv-1.0.4-6.wgt"
+      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.5/livex-tv-1.0.5-6.wgt"
     }
   ]
 }
