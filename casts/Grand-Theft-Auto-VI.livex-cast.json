@@ -20,6 +20,7 @@
       "age": "Adult",
       "aliases": [
         "Méndez",
+        "Mendez",
         "Officer Méndez",
         "Captain Aldo Méndez",
         "Aldo Mendez"
@@ -32,10 +33,13 @@
       "age": "Adult"
     },
     {
-      "name": "Alvan",
+      "name": "Alvan West",
       "local": "อัลแวน",
       "gender": "Male",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Alvan"
+      ]
     },
     {
       "name": "Andre Ye",
@@ -59,7 +63,8 @@
       "age": "Adult",
       "aliases": [
         "Andres de Leon",
-        "Andrés"
+        "Andrés",
+        "Andres"
       ]
     },
     {
@@ -68,6 +73,7 @@
       "gender": "Male",
       "age": "Adult",
       "aliases": [
+        "Andrew from Chuck's",
         "Andrew (Chuck's Gun Shop)"
       ]
     },
@@ -91,10 +97,13 @@
       ]
     },
     {
-      "name": "Arnold",
+      "name": "Arnold Botero",
       "local": "อาร์โนลด์",
       "gender": "Male",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Arnold"
+      ]
     },
     {
       "name": "Bae-Luxe",
@@ -102,7 +111,7 @@
       "gender": "Female",
       "age": "Adult",
       "aliases": [
-        "Real Dimez"
+        "Bae Luxe"
       ]
     },
     {
@@ -223,14 +232,20 @@
       "gender": "Female",
       "age": "Adult",
       "aliases": [
-        "Camila"
+        "Camila",
+        "Senator Camila Fuentes"
       ]
     },
     {
-      "name": "Cecilia",
+      "name": "Cecilia Richardson",
       "local": "เซซิเลีย",
       "gender": "Female",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Cecilia",
+        "Cecilia Richardson (Real)",
+        "She-E-O"
+      ]
     },
     {
       "name": "Celine",
@@ -279,7 +294,8 @@
       "gender": "Male",
       "age": "Adult",
       "aliases": [
-        "DJ Tip Dollaz"
+        "DJ Tip Dollaz",
+        "Tip Dollaz"
       ]
     },
     {
@@ -313,10 +329,13 @@
       "age": "Adult"
     },
     {
-      "name": "Donatello",
+      "name": "Donatello Lambrini",
       "local": "โดนาเทลโล",
       "gender": "Male",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Donatello"
+      ]
     },
     {
       "name": "Donnie Carter",
@@ -337,7 +356,11 @@
       "name": "Dr. Bill",
       "local": "ดร. บิล",
       "gender": "Male",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Doctor Bill",
+        "Doctor Bill with the Pill"
+      ]
     },
     {
       "name": "Dr. Merle",
@@ -351,7 +374,12 @@
       "gender": "Male",
       "age": "Adult",
       "aliases": [
-        "Dre'Quan"
+        "Dre'Quan",
+        "Dre Quan",
+        "DreQuan",
+        "Dre’Quan",
+        "Dre",
+        "Dre Quan Priest"
       ]
     },
     {
@@ -376,7 +404,10 @@
       "name": "DWNPLY",
       "local": "ดาวน์เพลย์",
       "gender": "Male",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Gilbert"
+      ]
     },
     {
       "name": "Eddie Acosta",
@@ -406,10 +437,13 @@
       "age": "Adult"
     },
     {
-      "name": "Evelyn",
+      "name": "Evelyn Andrews",
       "local": "เอเวลิน",
       "gender": "Female",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Evelyn"
+      ]
     },
     {
       "name": "Felipe",
@@ -418,10 +452,13 @@
       "age": "Adult"
     },
     {
-      "name": "Felix",
+      "name": "Felix the Ten",
       "local": "เฟลิกซ์",
       "gender": "Male",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Felix"
+      ]
     },
     {
       "name": "Francisco Delgado",
@@ -503,7 +540,10 @@
       "name": "Jackie",
       "local": "แจ็กกี้",
       "gender": "Female",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Jacki"
+      ]
     },
     {
       "name": "Jackson",
@@ -533,7 +573,8 @@
       "gender": "Male",
       "age": "Adult",
       "aliases": [
-        "Jason"
+        "Jason",
+        "J-Damage"
       ]
     },
     {
@@ -572,7 +613,8 @@
       "gender": "Male",
       "age": "Adult",
       "aliases": [
-        "Judd"
+        "Judd",
+        "Judd Beaven"
       ]
     },
     {
@@ -660,7 +702,10 @@
       "name": "LeVaughn",
       "local": "เลอวอน",
       "gender": "Male",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Lavaughn"
+      ]
     },
     {
       "name": "Levi",
@@ -945,7 +990,9 @@
       "age": "Adult",
       "aliases": [
         "Galecki",
-        "Sergeant Pete Galecki"
+        "Sergeant Pete Galecki",
+        "Sergeant Pete Galeki",
+        "Pete Galeki"
       ]
     },
     {
@@ -986,7 +1033,7 @@
       "name": "Rafa de León Navarro",
       "local": "ราฟา",
       "gender": "Male",
-      "age": "Adult",
+      "age": "Child",
       "aliases": [
         "Rafa",
         "Rafa de Leon Navarro"
@@ -1058,7 +1105,8 @@
       "gender": "Male",
       "age": "Adult",
       "aliases": [
-        "Rolo Cristobal"
+        "Rolo Cristobal",
+        "Rolo"
       ]
     },
     {
@@ -1108,10 +1156,13 @@
       ]
     },
     {
-      "name": "Scarlet",
+      "name": "Scarlet Sun",
       "local": "สการ์เล็ต",
       "gender": "Female",
-      "age": "Adult"
+      "age": "Adult",
+      "aliases": [
+        "Scarlet"
+      ]
     },
     {
       "name": "Sexyy Red",
@@ -1150,7 +1201,8 @@
       "gender": "Female",
       "age": "Adult",
       "aliases": [
-        "Stefanie"
+        "Stefanie",
+        "Counselor Stefanie Gates"
       ]
     },
     {
@@ -1186,7 +1238,8 @@
       "aliases": [
         "Tommy",
         "Tomás",
-        "Tomas Caminos"
+        "Tomas Caminos",
+        "Tomas"
       ]
     },
     {
@@ -1285,60 +1338,9 @@
       ]
     },
     {
-      "name": "Stranger",
-      "local": "คนแปลกหน้า",
-      "bare": false
-    },
-    {
-      "name": "Local"
-    },
-    {
-      "name": "Cop"
-    },
-    {
-      "name": "Cops"
-    },
-    {
-      "name": "Staff Member"
-    },
-    {
-      "name": "Driver"
-    },
-    {
-      "name": "Locals"
-    },
-    {
-      "name": "Drivers"
-    },
-    {
-      "name": "Tourist"
-    },
-    {
-      "name": "Sahara Driver"
-    },
-    {
-      "name": "Tourists"
-    },
-    {
-      "name": "Staff"
-    },
-    {
-      "name": "SWAT"
-    },
-    {
-      "name": "Vagrant"
-    },
-    {
-      "name": "Strangers"
-    },
-    {
-      "name": "Protester"
-    },
-    {
-      "name": "Kingfishers"
-    },
-    {
       "name": "Doug",
+      "local": "ดั๊ก",
+      "gender": "Male",
       "age": "Adult"
     },
     {
@@ -1347,8 +1349,7 @@
       "gender": "Female",
       "age": "Adult",
       "aliases": [
-        "Roxy",
-        "Real Dimez"
+        "Roxy"
       ]
     },
     {
@@ -1543,7 +1544,8 @@
       "gender": "Male",
       "age": "Adult",
       "aliases": [
-        "Leif Aland"
+        "Leif Aland",
+        "Leif"
       ]
     },
     {
@@ -1582,7 +1584,8 @@
       "gender": "Female",
       "age": "Adult",
       "aliases": [
-        "MonaLisa"
+        "MonaLisa",
+        "Mona Lisa"
       ]
     },
     {
@@ -2164,7 +2167,239 @@
       "aliases": [
         "Yuja"
       ]
+    },
+    {
+      "name": "Apex",
+      "local": "เอเพ็กซ์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Aunt Tee",
+      "local": "ป้าที",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "Camilo",
+      "local": "คามิโล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Chase",
+      "local": "เชส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Chase the Fox Floof"
+      ]
+    },
+    {
+      "name": "Cool Dog",
+      "local": "คูล ด็อก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "D-Man",
+      "local": "ดี-แมน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dave Norton",
+      "local": "เดฟ นอร์ตัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dave",
+        "Agent Norton"
+      ]
+    },
+    {
+      "name": "Davy",
+      "local": "เดวี่",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Frank Pudney",
+      "local": "แฟรงก์ พัดนีย์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Godfrey Asher",
+      "local": "ก็อดฟรีย์ แอเชอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jimmy the Drunk Sailor",
+      "local": "จิมมี่ กะลาสีขี้เมา",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Kent Paul",
+      "local": "เคนต์ พอล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Paul",
+        "KP"
+      ]
+    },
+    {
+      "name": "Mike Jimenez",
+      "local": "ไมค์ ฮิเมเนซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Governor Mike Jimenez",
+        "Governor Jimenez"
+      ]
+    },
+    {
+      "name": "Mr. Mangrove",
+      "local": "คุณแมงโกรฟ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Paleo Bro",
+      "local": "พาลีโอ โบร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Phil",
+      "local": "ฟิล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Reagan Carter",
+      "local": "เรแกน คาร์เตอร์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Rudi",
+      "local": "รูดี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Spirit",
+      "local": "สปิริต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Tootsie",
+      "local": "ทูตซี่",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Tootsie the Talking Cow"
+      ]
+    },
+    {
+      "name": "Wade Hebert",
+      "local": "เวด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Wade"
+      ]
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    },
+    {
+      "name": "Local",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Cop",
+      "local": "ตำรวจ",
+      "bare": false
+    },
+    {
+      "name": "Cops",
+      "local": "ตำรวจ",
+      "bare": false
+    },
+    {
+      "name": "Staff Member",
+      "local": "พนักงาน",
+      "bare": false
+    },
+    {
+      "name": "Driver",
+      "local": "คนขับรถ",
+      "bare": false
+    },
+    {
+      "name": "Locals",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Drivers",
+      "local": "คนขับรถ",
+      "bare": false
+    },
+    {
+      "name": "Tourist",
+      "local": "นักท่องเที่ยว",
+      "bare": false
+    },
+    {
+      "name": "Sahara Driver",
+      "local": "คนขับรถซาฮารา",
+      "bare": false
+    },
+    {
+      "name": "Tourists",
+      "local": "นักท่องเที่ยว",
+      "bare": false
+    },
+    {
+      "name": "Staff",
+      "local": "พนักงาน",
+      "bare": false
+    },
+    {
+      "name": "SWAT",
+      "local": "หน่วยสวาท",
+      "bare": false
+    },
+    {
+      "name": "Vagrant",
+      "local": "คนเร่ร่อน",
+      "bare": false
+    },
+    {
+      "name": "Strangers",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    },
+    {
+      "name": "Protester",
+      "local": "ผู้ประท้วง",
+      "bare": false
+    },
+    {
+      "name": "Kingfishers",
+      "local": "แก๊งคิงฟิชเชอร์ส",
+      "bare": false
     }
   ],
-  "revision": 2
+  "revision": 3
 }

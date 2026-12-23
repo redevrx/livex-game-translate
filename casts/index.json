@@ -65,12 +65,12 @@
     {
       "game": "Grand Theft Auto VI",
       "file": "Grand-Theft-Auto-VI.livex-cast.json",
-      "characters": 292,
-      "updated": "2026-12-10",
-      "revision": 2,
+      "characters": 313,
+      "updated": "2026-12-23",
+      "revision": 3,
       "gameIds": [],
-      "content": "ab85062e367691fe",
-      "sha256": "0ce29886bcc9a11731134b6cfe2fb868465685a60fb93a63d9eb41a6b8b1963c"
+      "content": "6ec58523c62d61b9",
+      "sha256": "497b824fd6ce4910b3f633f15481df392b79e11d451d37bddd2ad4bdaf7c4af2"
     },
     {
       "game": "Ratchet & Clank: Rift Apart",
@@ -91,6 +91,16 @@
       "gameIds": [],
       "content": "f9b79813e1da0803",
       "sha256": "b49432ab3495695b5cf6e4cee2c65ef8f38230d7d7d11491aa72090da79848ee"
+    },
+    {
+      "game": "Take Me To The Dungeon!!",
+      "file": "Take-Me-To-The-Dungeon.livex-cast.json",
+      "characters": 25,
+      "updated": "2026-12-23",
+      "revision": 1,
+      "gameIds": [],
+      "content": "b327b2771c8801f9",
+      "sha256": "a831a7c5755c3cef06b73c1463b7e0291cf202d1eaef2ac01a47f143b4ec113b"
     },
     {
       "game": "The Witcher 3: Wild Hunt",

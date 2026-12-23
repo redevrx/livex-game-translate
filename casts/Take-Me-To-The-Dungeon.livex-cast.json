@@ -1,0 +1,179 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Take Me To The Dungeon!!",
+  "members": [
+    {
+      "name": "Tomoki",
+      "local": "โทโมกิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Anata"
+      ]
+    },
+    {
+      "name": "Una",
+      "local": "ยูน่า",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Yuna"
+      ]
+    },
+    {
+      "name": "Uni",
+      "local": "ยูนิ",
+      "gender": "Female",
+      "age": "Teen"
+    },
+    {
+      "name": "Mona",
+      "local": "โมนา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Demon Mistress Mona",
+        "Demon Mistress",
+        "Demon Queen",
+        "Demon Lord"
+      ]
+    },
+    {
+      "name": "Pamela",
+      "local": "พาเมลา",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Demon King"
+      ]
+    },
+    {
+      "name": "Vampire Queen",
+      "local": "ราชินีแวมไพร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "The Vampire Queen"
+      ]
+    },
+    {
+      "name": "Succubus Queen",
+      "local": "ราชินีซัคคิวบัส",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "The Succubus Queen"
+      ]
+    },
+    {
+      "name": "Pinky",
+      "local": "พิงกี้",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Momo"
+      ]
+    },
+    {
+      "name": "Bluey",
+      "local": "บลูอี้",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ai"
+      ]
+    },
+    {
+      "name": "Blackey",
+      "local": "แบล็คกี้",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Kuro"
+      ]
+    },
+    {
+      "name": "Yello",
+      "local": "เยลโล",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Kou",
+        "Yellow"
+      ]
+    },
+    {
+      "name": "Noah",
+      "local": "โนอาห์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Store Owner",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Innkeeper",
+      "local": "เจ้าของโรงแรม",
+      "bare": false
+    },
+    {
+      "name": "Adventurer",
+      "local": "นักผจญภัย",
+      "bare": false
+    },
+    {
+      "name": "Villager",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Townsperson",
+      "local": "ชาวเมือง",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Succubus",
+      "local": "ซัคคิวบัส",
+      "bare": false
+    },
+    {
+      "name": "Vampire",
+      "local": "แวมไพร์",
+      "bare": false
+    },
+    {
+      "name": "Orc",
+      "local": "ออร์ค",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}
