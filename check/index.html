@@ -9,23 +9,48 @@
   Opened in the browser of a TV we have not seen, to learn its model and chip from one photo.
   It only reads. It never asks for a serial number, a device id or a network address, since the
   player sends the photo to a chat, and it sends nothing anywhere: there is no request in it.
+
+  The three boxes try, in the same photo, whether a page may show the TV's own picture with text
+  over it, as the TV's home screen does with the last HDMI input. Only ways that ask for the
+  picture already on: none changes the input or the size of the TV's picture, which on this maker
+  can stay small until the TV is unplugged.
   Plain old JavaScript, as TV browsers can be years behind.
 -->
 <style>
-  body { margin: 0; padding: 2.5% 6%; background: #08090D; color: #EEF1F7; font: 22px/1.4 sans-serif; }
+  /* The page itself has no ground, so box 3 is a real hole if this browser leaves holes. */
+  html, body { background: transparent; }
+  body { margin: 0; color: #EEF1F7; font: 22px/1.4 sans-serif; }
   h1 { margin: 0 0 6px; font-size: 32px; }
   p { margin: 0 0 14px; color: #B9BFCC; }
   table { width: 100%; border-collapse: collapse; }
   td { padding: 7px 0; border-top: 1px solid #2A2D38; vertical-align: top; word-break: break-word; }
   td:first-child { width: 30%; color: #B9BFCC; }
   .none { color: #6E7584; }
-  .small { font-size: 17px; }
+  .small { font-size: 16px; }
+  #info { position: absolute; left: 0; top: 0; bottom: 0; width: 66%; box-sizing: border-box; padding: 2% 2% 2% 4%; background: #08090D; }
+  .edge { position: absolute; right: 0; width: 34%; background: #08090D; text-align: center; font-size: 18px; color: #B9BFCC; }
+  .box { position: absolute; right: 3%; width: 28%; height: 25%; overflow: hidden; }
+  .box object, .box video { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  .side { position: absolute; top: 0; bottom: 0; width: 3%; background: #08090D; }
+  .frame { position: absolute; left: 0; top: 0; right: 0; bottom: 0; border: 2px solid #3FD8F2; }
+  .sub { position: absolute; left: 8%; right: 8%; bottom: 8%; padding: 4px; background: #000; color: #FFF; text-align: center; font-size: 20px; }
 </style>
 </head>
 <body>
+<div id="info">
 <h1>LiveX เช็กรุ่นทีวี</h1>
 <p>ถ่ายรูปหน้านี้ทั้งจอส่งกลับมาได้เลย หน้านี้อ่านอย่างเดียว ไม่แก้อะไรในทีวี</p>
 <table id="rows"></table>
+</div>
+<div class="edge" style="top:0;height:7%;line-height:2.4">กล่องไหนเห็นภาพเกมบ้าง</div>
+<div class="edge" style="top:32%;height:5%"></div>
+<div class="edge" style="top:62%;height:5%"></div>
+<div class="edge" style="top:92%;height:8%"></div>
+<div class="side" style="left:66%"></div>
+<div class="side" style="right:0"></div>
+<div class="box" id="box1" style="top:7%"><div class="frame"></div><div class="sub">1 ซับทดสอบ LiveX</div></div>
+<div class="box" id="box2" style="top:37%"><div class="frame"></div><div class="sub">2 ซับทดสอบ LiveX</div></div>
+<div class="box" id="box3" style="top:67%"><div class="frame"></div><div class="sub">3 ซับทดสอบ LiveX</div></div>
 <script>
 (function () {
   var table = document.getElementById('rows');
@@ -90,6 +115,50 @@
   row('จอ', screen.width + ' x ' + screen.height + ' @' + (window.devicePixelRatio || 1));
   row('ฟังก์ชันทีวี', 'Hisense ' + countOf('Hisense_') + ' / WebSDK ' + countOf('WebSDK_') + ' / HiUtils ' + countOf('HiUtils_') + ' / vowOS ' + (window.vowOS ? 1 : 0));
   row('เบราว์เซอร์', navigator.userAgent, true);
+
+  // The names alone, called by nobody: they say what a next version of this page could try.
+  function pictureFunctions() {
+    var found = [];
+    try {
+      var names = Object.getOwnPropertyNames(window);
+      for (var i = 0; i < names.length; i++) {
+        if (/^(Hisense|WebSDK|HiUtils)_/.test(names[i]) && /video|source|input|hdmi|osd|overlay|window|pip|toast|notif/i.test(names[i])) found.push(names[i]);
+      }
+    } catch (e) {}
+    return found.join(' ').slice(0, 500);
+  }
+
+  // Box 1: the broadcast picture of HbbTV and OIPF televisions, bound to what is on.
+  function broadcast() {
+    try {
+      var tv = document.createElement('object');
+      tv.type = 'video/broadcast';
+      var box = document.getElementById('box1');
+      box.insertBefore(tv, box.firstChild);
+      if (typeof tv.bindToCurrentChannel !== 'function') return 'ไม่มี';
+      tv.bindToCurrentChannel();
+      return 'มี (' + text(tv.playState) + ')';
+    } catch (e) { return 'ไม่ให้ใช้'; }
+  }
+
+  // Box 2: the same through a video element, where a TV browser knows its own input as a source.
+  function element(done) {
+    try {
+      var video = document.createElement('video');
+      video.muted = true;
+      video.autoplay = true;
+      video.onerror = function () { done('ไม่รับ'); };
+      video.onplaying = function () { done('เล่นได้ ' + video.videoWidth + 'x' + video.videoHeight); };
+      video.src = 'tv:';
+      var box = document.getElementById('box2');
+      box.insertBefore(video, box.firstChild);
+    } catch (e) { done('ไม่ให้ใช้'); }
+  }
+
+  var tried = 'กล่อง 1 ' + broadcast();
+  var result = row('ทดสอบภาพ', tried + ' / กล่อง 2 รอ');
+  element(function (answer) { result.firstChild.nodeValue = tried + ' / กล่อง 2 ' + answer; });
+  row('คำสั่งภาพ', pictureFunctions(), true);
 })();
 </script>
 </body>
