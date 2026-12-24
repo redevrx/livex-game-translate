@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>LiveX - เช็กรุ่นทีวี</title>
+<title>LiveX - ทดสอบซับบนทีวี</title>
 <!--
   Opened in the browser of a TV we have not seen, to learn its model and chip from one photo.
   It only reads. It never asks for a serial number, a device id or a network address, since the
@@ -34,12 +34,29 @@
   .side { position: absolute; top: 0; bottom: 0; width: 3%; background: #08090D; }
   .frame { position: absolute; left: 0; top: 0; right: 0; bottom: 0; border: 2px solid #3FD8F2; }
   .sub { position: absolute; left: 8%; right: 8%; bottom: 8%; padding: 4px; background: #000; color: #FFF; text-align: center; font-size: 20px; }
+  body { font-size: 2.75vh; }
+  h1 { font-size: 4.4vh; }
+  td { padding: .65vh 0; }
+  .small { font-size: 2.1vh; }
+  .edge { font-size: 2.35vh; }
+  .sub { font-size: 2.9vh; pointer-events: none; }
+  #guide { color: #3FD8F2; }
+  #timer { font-weight: bold; }
+  .choice { background: #152637; color: white; border: 2px solid #3FD8F2; padding: .6vh 1vw; font: inherit; }
+  .choice:focus { color: #08090D; background: #3FD8F2; }
+  body.preview #info, body.preview .edge, body.preview .side, body.preview .box { display: none; }
+  body.preview .box.active { display: block; left: 0; top: 0 !important; width: 100%; height: 100%; }
+  body.preview .sub { font-size: 5vh; left: 16%; right: 16%; }
 </style>
 </head>
 <body>
 <div id="info">
-<h1>LiveX เช็กรุ่นทีวี</h1>
-<p>ถ่ายรูปหน้านี้ทั้งจอส่งกลับมาได้เลย หน้านี้อ่านอย่างเดียว ไม่แก้อะไรในทีวี</p>
+<h1>LiveX · ทดสอบซับ <span id="timer">30</span> วินาที</h1>
+<p id="guide">มองหาภาพเกมที่ขยับพร้อมซับที่เปลี่ยน ถ่ายรูปทั้งจอ 1 รูป แล้วบอกหมายเลขกล่องที่เห็นทั้งคู่ หรือบอกว่าไม่มี</p>
+<p>ขยายกล่องในเว็บ 30 วินาที เลือกด้วยรีโมต
+<button class="choice" type="button">1</button>
+<button class="choice" type="button">2</button>
+<button class="choice" type="button">3</button></p>
 <table id="rows"></table>
 </div>
 <div class="edge" style="top:0;height:7%;line-height:2.4">กล่องไหนเห็นภาพเกมบ้าง</div>
@@ -70,7 +87,7 @@
 
   function text(value) {
     if (value === undefined || value === null || value === '') return '';
-    if (typeof value === 'object') { try { return JSON.stringify(value).slice(0, 200); } catch (e) { return ''; } }
+    if (typeof value !== 'string' && typeof value !== 'number') return '';
     return String(value).slice(0, 200);
   }
 
@@ -79,8 +96,8 @@
   function ask(names) {
     var refused = '';
     for (var i = 0; i < names.length; i++) {
-      if (typeof window[names[i]] !== 'function') continue;
       try {
+        if (typeof window[names[i]] !== 'function') continue;
         var answer = text(window[names[i]]());
         if (answer) return answer;
         refused = 'ไม่ตอบ (' + names[i] + ')';
@@ -114,7 +131,8 @@
   row('ซีพียู / แรม', (navigator.hardwareConcurrency || '?') + ' คอร์ / ' + (navigator.deviceMemory || '?') + ' GB');
   row('จอ', screen.width + ' x ' + screen.height + ' @' + (window.devicePixelRatio || 1));
   row('ฟังก์ชันทีวี', 'Hisense ' + countOf('Hisense_') + ' / WebSDK ' + countOf('WebSDK_') + ' / HiUtils ' + countOf('HiUtils_') + ' / vowOS ' + (window.vowOS ? 1 : 0));
-  row('เบราว์เซอร์', navigator.userAgent, true);
+  // Avoid displaying device-specific fragments from the full user agent in a photo.
+  row('เบราว์เซอร์', (navigator.userAgent.match(/(?:Chrome|Chromium|AppleWebKit)\/[0-9.]+/g) || []).join(' '), true);
 
   // The names alone, called by nobody: they say what a next version of this page could try.
   function pictureFunctions() {
@@ -125,7 +143,7 @@
         if (/^(Hisense|WebSDK|HiUtils)_/.test(names[i]) && /video|source|input|hdmi|osd|overlay|window|pip|toast|notif/i.test(names[i])) found.push(names[i]);
       }
     } catch (e) {}
-    return found.join(' ').slice(0, 500);
+    return found.join(' ').slice(0, 130);
   }
 
   // Box 1: the broadcast picture of HbbTV and OIPF televisions, bound to what is on.
@@ -155,9 +173,74 @@
     } catch (e) { done('ไม่ให้ใช้'); }
   }
 
+  var boxes = document.querySelectorAll('.box');
+  var labels = document.querySelectorAll('.sub');
+  var buttons = document.querySelectorAll('.choice');
+  var timer = document.getElementById('timer');
+  var active = -1;
+  var interval;
+  var until;
+  var lines = ['ตามฉันมา!', 'ระวังทางขวา!', 'ไปกันต่อเถอะ'];
+
+  function finish() {
+    clearInterval(interval);
+    document.body.className = '';
+    timer.textContent = 'จบแล้ว · 30';
+    for (var i = 0; i < boxes.length; i++) {
+      boxes[i].className = 'box';
+      labels[i].textContent = (i + 1) + ' ซับทดสอบ LiveX';
+    }
+    active = -1;
+  }
+
+  function tick() {
+    var left = Math.ceil((until - Date.now()) / 1000);
+    if (left <= 0) { finish(); return; }
+    timer.textContent = String(left);
+    for (var i = 0; i < labels.length; i++) {
+      labels[i].textContent = (i + 1) + '  ' + lines[Math.floor((30 - left) / 3) % lines.length] + '  ·  ' + left;
+    }
+  }
+
+  function start(index) {
+    finish();
+    active = index;
+    if (index >= 0) {
+      boxes[index].className = 'box active';
+      document.body.className = 'preview';
+    }
+    until = Date.now() + 30000;
+    tick();
+    interval = setInterval(tick, 250);
+  }
+
+  function choose(i) {
+    buttons[i].onclick = function () { start(i); };
+    boxes[i].onclick = function () { if (active >= 0) finish(); else start(i); };
+  }
+  for (var i = 0; i < buttons.length; i++) choose(i);
+  document.addEventListener('keydown', function (e) {
+    var k = e.keyCode;
+    if (active >= 0 && (k === 13 || k === 27 || k === 8 || k === 461 || k === 10009)) {
+      e.preventDefault();
+      finish();
+    } else if (k >= 49 && k <= 51) {
+      e.preventDefault();
+      start(k - 49);
+    }
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) finish();
+  });
+  start(-1);
+
   var tried = 'กล่อง 1 ' + broadcast();
   var result = row('ทดสอบภาพ', tried + ' / กล่อง 2 รอ');
-  element(function (answer) { result.firstChild.nodeValue = tried + ' / กล่อง 2 ' + answer; });
+  var wait = setTimeout(function () { result.firstChild.nodeValue = tried + ' / กล่อง 2 ไม่ตอบ'; }, 8000);
+  element(function (answer) {
+    clearTimeout(wait);
+    result.firstChild.nodeValue = tried + ' / กล่อง 2 ' + answer;
+  });
   row('คำสั่งภาพ', pictureFunctions(), true);
 })();
 </script>
