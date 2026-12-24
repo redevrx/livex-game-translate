@@ -61,7 +61,7 @@
 <div id="report">
 <p>กล่องไหนเห็นภาพเกมเคลื่อนไหวพร้อมซับ?</p>
 <p id="answers"><button>ไม่มีภาพเกม</button><button>1</button><button>2</button><button>3</button><button>หลายกล่อง</button></p>
-<p class="small">เมื่อกดส่ง LiveX จะเก็บรุ่นทีวี ชิป เฟิร์มแวร์ สถานะเว็บและผลทดสอบ 7 วัน ไม่ส่งภาพ เสียง หรือหมายเลขเครื่อง</p>
+<p class="small">เว็บตรวจภาพกล่อง 2 ในทีวีเท่านั้น เมื่อกดส่ง LiveX เก็บรุ่น ชิป เฟิร์มแวร์ สถานะเว็บและผลตรวจ 7 วัน ไม่ส่งภาพ เสียง หรือหมายเลขเครื่อง</p>
 <button id="send" disabled>ส่งผลให้ LiveX</button>
 <p id="status" role="status">เลือกผลก่อนกดส่ง</p>
 </div>
@@ -80,7 +80,7 @@
 (function () {
   var table = document.getElementById('rows');
   var data = {version:1, loaded:false, errors:0, hidden:0, returned:0, expanded:0,
-    broadcast:'denied', video:'waiting', mediaError:0, transparent:false, seen:-1, seconds:0};
+    broadcast:'denied', video:'waiting', pixels:'no-frame', mediaError:0, transparent:false, seen:-1, seconds:0};
   var began = Date.now();
   var status = document.getElementById('status');
   var send = document.getElementById('send');
@@ -195,6 +195,54 @@
     } catch (e) { return 'ไม่ให้ใช้'; }
   }
 
+  // Only sample frames the browser exposes through its standard video API.
+  var pixelRow = row('อ่านภาพกล่อง 2', 'ยังไม่มีเฟรม');
+  var sampling = false;
+  function probe(video) {
+    if (sampling) return;
+    sampling = true;
+    var attempts = 0, previous = null;
+    function set(code, description) {
+      data.pixels = code;
+      pixelRow.firstChild.nodeValue = description;
+    }
+    function sample() {
+      if (document.hidden || data.video !== 'playing') { sampling = false; return; }
+      attempts++;
+      try {
+        if (video.readyState >= 2 && video.videoWidth && video.videoHeight) {
+          var canvas = document.createElement('canvas');
+          canvas.width = 16;
+          canvas.height = 9;
+          var ctx = canvas.getContext('2d');
+          if (!ctx) { set('unsupported', 'ไม่มี Canvas'); return; }
+          ctx.drawImage(video, 0, 0, 16, 9);
+          var bytes = ctx.getImageData(0, 0, 16, 9).data;
+          var brightness = [], lo = 255, hi = 0, different = 0;
+          for (var n = 0; n < bytes.length; n += 4) {
+            var level = (bytes[n] + 2 * bytes[n+1] + bytes[n+2]) / 4;
+            if (previous && Math.abs(previous[n/4] - level) > 12) different++;
+            brightness.push(level);
+            lo = Math.min(lo, level);
+            hi = Math.max(hi, level);
+          }
+          canvas.width = 0;
+          if (hi - lo > 12) {
+            if (different >= 4) { set('changing', 'อ่านได้ · ภาพเปลี่ยน'); return; }
+            previous = brightness;
+            set('detail', 'อ่านได้ · มีรายละเอียด');
+          } else if (!previous) set('flat', 'ภาพสีเดียวหรือดำ');
+        }
+      } catch (err) {
+        if (err.name === 'SecurityError') { set('blocked', 'เบราว์เซอร์ไม่อนุญาต'); return; }
+        if (err.name !== 'InvalidStateError') { set('unsupported', 'อ่านไม่ได้'); return; }
+      }
+      if (attempts < 8) setTimeout(sample, 500);
+      else sampling = false;
+    }
+    sample();
+  }
+
   // Box 2: the same through a video element, where a TV browser knows its own input as a source.
   function element(done) {
     try {
@@ -202,7 +250,7 @@
       video.muted = true;
       video.autoplay = true;
       video.onerror = function () { data.video='error'; data.mediaError=video.error ? video.error.code : 0; done('ไม่รับ E'+data.mediaError); };
-      video.onplaying = function () { data.video='playing'; done('เล่นได้ ' + video.videoWidth + 'x' + video.videoHeight); };
+      video.onplaying = function () { data.video='playing'; probe(video); done('เล่นได้ ' + video.videoWidth + 'x' + video.videoHeight); };
       video.src = 'tv:';
       var box = document.getElementById('box2');
       box.insertBefore(video, box.firstChild);
