@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>LiveX - เช็กรุ่นทีวี</title>
+<!--
+  Opened in the browser of a TV we have not seen, to learn its model and chip from one photo.
+  It only reads. It never asks for a serial number, a device id or a network address, since the
+  player sends the photo to a chat, and it sends nothing anywhere: there is no request in it.
+  Plain old JavaScript, as TV browsers can be years behind.
+-->
+<style>
+  body { margin: 0; padding: 2.5% 6%; background: #08090D; color: #EEF1F7; font: 22px/1.4 sans-serif; }
+  h1 { margin: 0 0 6px; font-size: 32px; }
+  p { margin: 0 0 14px; color: #B9BFCC; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 7px 0; border-top: 1px solid #2A2D38; vertical-align: top; word-break: break-word; }
+  td:first-child { width: 30%; color: #B9BFCC; }
+  .none { color: #6E7584; }
+  .small { font-size: 17px; }
+</style>
+</head>
+<body>
+<h1>LiveX เช็กรุ่นทีวี</h1>
+<p>ถ่ายรูปหน้านี้ทั้งจอส่งกลับมาได้เลย หน้านี้อ่านอย่างเดียว ไม่แก้อะไรในทีวี</p>
+<table id="rows"></table>
+<script>
+(function () {
+  var table = document.getElementById('rows');
+
+  function row(label, value, small) {
+    var tr = document.createElement('tr');
+    var name = document.createElement('td');
+    var cell = document.createElement('td');
+    name.appendChild(document.createTextNode(label));
+    cell.appendChild(document.createTextNode(value || 'อ่านไม่ได้'));
+    cell.className = (value ? '' : 'none') + (small ? ' small' : '');
+    tr.appendChild(name);
+    tr.appendChild(cell);
+    table.appendChild(tr);
+    return cell;
+  }
+
+  function text(value) {
+    if (value === undefined || value === null || value === '') return '';
+    if (typeof value === 'object') { try { return JSON.stringify(value).slice(0, 200); } catch (e) { return ''; } }
+    return String(value).slice(0, 200);
+  }
+
+  // The first of the TV's own functions that answers. A missing one is told apart from one that
+  // refuses: the two mean different things for what this TV's browser lets a page do.
+  function ask(names) {
+    var refused = '';
+    for (var i = 0; i < names.length; i++) {
+      if (typeof window[names[i]] !== 'function') continue;
+      try {
+        var answer = text(window[names[i]]());
+        if (answer) return answer;
+        refused = 'ไม่ตอบ (' + names[i] + ')';
+      } catch (e) { refused = 'ไม่ให้อ่าน (' + names[i] + ')'; }
+    }
+    return refused;
+  }
+
+  function graphics() {
+    try {
+      var gl = document.createElement('canvas').getContext('webgl');
+      var info = gl.getExtension('WEBGL_debug_renderer_info');
+      return text(info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER));
+    } catch (e) { return ''; }
+  }
+
+  function countOf(prefix) {
+    var n = 0;
+    try {
+      var names = Object.getOwnPropertyNames(window);
+      for (var i = 0; i < names.length; i++) if (names[i].indexOf(prefix) === 0) n++;
+    } catch (e) {}
+    return n;
+  }
+
+  row('รุ่น', ask(['Hisense_GetModelName', 'WebSDK_GetModelName']));
+  row('ชิป', ask(['Hisense_GetChipSetName', 'WebSDK_GetChipSetName']));
+  row('เฟิร์มแวร์', ask(['Hisense_GetFirmWareVersion', 'WebSDK_GetFirmWareVersion']));
+  row('ระบบ', ask(['Hisense_GetOSVersion', 'WebSDK_GetOSVersion']));
+  row('การ์ดจอ', graphics());
+  row('ซีพียู / แรม', (navigator.hardwareConcurrency || '?') + ' คอร์ / ' + (navigator.deviceMemory || '?') + ' GB');
+  row('จอ', screen.width + ' x ' + screen.height + ' @' + (window.devicePixelRatio || 1));
+  row('ฟังก์ชันทีวี', 'Hisense ' + countOf('Hisense_') + ' / WebSDK ' + countOf('WebSDK_') + ' / HiUtils ' + countOf('HiUtils_') + ' / vowOS ' + (window.vowOS ? 1 : 0));
+  row('เบราว์เซอร์', navigator.userAgent, true);
+})();
+</script>
+</body>
+</html>
