@@ -12,13 +12,18 @@
 | Assassin's Creed Shadows | 146 | 1 | 2026-12-27 | [Assassin-s-Creed-Shadows.livex-cast.json](Assassin-s-Creed-Shadows.livex-cast.json) |
 | Call of Duty: Modern Warfare | 166 | 1 | 2026-12-10 | [Call-of-Duty-Modern-Warfare.livex-cast.json](Call-of-Duty-Modern-Warfare.livex-cast.json) |
 | Call of Duty: Modern Warfare 2 | 124 | 1 | 2026-12-16 | [Call-of-Duty-Modern-Warfare-2.livex-cast.json](Call-of-Duty-Modern-Warfare-2.livex-cast.json) |
+| Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 | 113 | 1 | 2026-12-27 | [Demon-Slayer-Kimetsu-no-Yaiba-The-Hinokami-Chronicles-2.livex-cast.json](Demon-Slayer-Kimetsu-no-Yaiba-The-Hinokami-Chronicles-2.livex-cast.json) |
 | Final Fantasy IX | 95 | 1 | 2026-12-10 | [Final-Fantasy-IX.livex-cast.json](Final-Fantasy-IX.livex-cast.json) |
 | Final Fantasy VII | 170 | 1 | 2026-12-16 | [Final-Fantasy-VII.livex-cast.json](Final-Fantasy-VII.livex-cast.json) |
+| Final Fantasy XVI | 164 | 1 | 2026-12-27 | [Final-Fantasy-XVI.livex-cast.json](Final-Fantasy-XVI.livex-cast.json) |
 | Grand Theft Auto V | 252 | 1 | 2026-12-16 | [Grand-Theft-Auto-V.livex-cast.json](Grand-Theft-Auto-V.livex-cast.json) |
 | Grand Theft Auto VI | 313 | 3 | 2026-12-23 | [Grand-Theft-Auto-VI.livex-cast.json](Grand-Theft-Auto-VI.livex-cast.json) |
+| It Takes Two | 49 | 1 | 2026-12-27 | [It-Takes-Two.livex-cast.json](It-Takes-Two.livex-cast.json) |
 | Persona 5 | 159 | 1 | 2026-12-27 | [Persona-5.livex-cast.json](Persona-5.livex-cast.json) |
 | Ratchet & Clank: Rift Apart | 54 | 1 | 2026-12-16 | [Ratchet-Clank-Rift-Apart.livex-cast.json](Ratchet-Clank-Rift-Apart.livex-cast.json) |
 | Red Dead Redemption 2 | 209 | 1 | 2026-12-07 | [Red-Dead-Redemption-2.livex-cast.json](Red-Dead-Redemption-2.livex-cast.json) |
+| Resident Evil 4 | 63 | 1 | 2026-12-27 | [Resident-Evil-4.livex-cast.json](Resident-Evil-4.livex-cast.json) |
+| Stardew Valley | 85 | 1 | 2026-12-27 | [Stardew-Valley.livex-cast.json](Stardew-Valley.livex-cast.json) |
 | Take Me To The Dungeon!! | 25 | 1 | 2026-12-23 | [Take-Me-To-The-Dungeon.livex-cast.json](Take-Me-To-The-Dungeon.livex-cast.json) |
 | The Witcher 3: Wild Hunt | 240 | 1 | 2026-12-10 | [The-Witcher-3-Wild-Hunt.livex-cast.json](The-Witcher-3-Wild-Hunt.livex-cast.json) |
 

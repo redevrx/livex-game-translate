@@ -1,0 +1,906 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+  "members": [
+    {
+      "name": "Tanjiro Kamado",
+      "local": "ทันจิโร่",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Tanjiro",
+        "Kamado Tanjiro",
+        "Sumiko"
+      ]
+    },
+    {
+      "name": "Nezuko Kamado",
+      "local": "เนซึโกะ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Nezuko",
+        "Kamado Nezuko"
+      ]
+    },
+    {
+      "name": "Zenitsu Agatsuma",
+      "local": "เซนอิตสึ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Zenitsu",
+        "Agatsuma Zenitsu",
+        "Zenko"
+      ]
+    },
+    {
+      "name": "Inosuke Hashibira",
+      "local": "อิโนะสุเกะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Inosuke",
+        "Hashibira Inosuke",
+        "Inoko"
+      ]
+    },
+    {
+      "name": "Genya Shinazugawa",
+      "local": "เก็นยะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Genya",
+        "Shinazugawa Genya"
+      ]
+    },
+    {
+      "name": "Kanao Tsuyuri",
+      "local": "คานาโอะ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Kanao",
+        "Tsuyuri Kanao"
+      ]
+    },
+    {
+      "name": "Giyu Tomioka",
+      "local": "กิยู",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Giyu",
+        "Tomioka",
+        "Tomioka Giyu",
+        "Water Hashira"
+      ]
+    },
+    {
+      "name": "Shinobu Kocho",
+      "local": "ชิโนบุ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Shinobu",
+        "Kocho",
+        "Kocho Shinobu",
+        "Insect Hashira"
+      ]
+    },
+    {
+      "name": "Kyojuro Rengoku",
+      "local": "เคียวจูโร่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kyojuro",
+        "Rengoku",
+        "Rengoku Kyojuro",
+        "Flame Hashira"
+      ]
+    },
+    {
+      "name": "Tengen Uzui",
+      "local": "เท็นเก็น",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tengen",
+        "Uzui",
+        "Uzui Tengen",
+        "Sound Hashira"
+      ]
+    },
+    {
+      "name": "Muichiro Tokito",
+      "local": "มุอิจิโร่",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Muichiro",
+        "Tokito",
+        "Tokito Muichiro",
+        "Mist Hashira"
+      ]
+    },
+    {
+      "name": "Mitsuri Kanroji",
+      "local": "มิตสึริ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Mitsuri",
+        "Kanroji",
+        "Kanroji Mitsuri",
+        "Love Hashira"
+      ]
+    },
+    {
+      "name": "Obanai Iguro",
+      "local": "โอบาไน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Obanai",
+        "Iguro",
+        "Iguro Obanai",
+        "Serpent Hashira"
+      ]
+    },
+    {
+      "name": "Sanemi Shinazugawa",
+      "local": "ซาเนมิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sanemi",
+        "Shinazugawa Sanemi",
+        "Wind Hashira"
+      ]
+    },
+    {
+      "name": "Gyomei Himejima",
+      "local": "เกียวเม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Gyomei",
+        "Himejima",
+        "Himejima Gyomei",
+        "Stone Hashira"
+      ]
+    },
+    {
+      "name": "Kagaya Ubuyashiki",
+      "local": "คางายะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kagaya",
+        "Ubuyashiki",
+        "Oyakata-sama",
+        "Master Ubuyashiki"
+      ]
+    },
+    {
+      "name": "Amane Ubuyashiki",
+      "local": "อามาเนะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Amane"
+      ]
+    },
+    {
+      "name": "Kiriya Ubuyashiki",
+      "local": "คิริยะ",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Kiriya"
+      ]
+    },
+    {
+      "name": "Hinaki Ubuyashiki",
+      "local": "ฮินากิ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Hinaki"
+      ]
+    },
+    {
+      "name": "Nichika Ubuyashiki",
+      "local": "นิจิกะ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Nichika"
+      ]
+    },
+    {
+      "name": "Kanata Ubuyashiki",
+      "local": "คานาตะ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Kanata"
+      ]
+    },
+    {
+      "name": "Kuina Ubuyashiki",
+      "local": "คุอินะ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Kuina"
+      ]
+    },
+    {
+      "name": "Sakonji Urokodaki",
+      "local": "อุโรโกะดากิ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Urokodaki",
+        "Sakonji"
+      ]
+    },
+    {
+      "name": "Jigoro Kuwajima",
+      "local": "จิโกโร่",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Jigoro",
+        "Kuwajima",
+        "Gramps"
+      ]
+    },
+    {
+      "name": "Sabito",
+      "local": "ซาบิโตะ",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Makomo",
+      "local": "มาโคโมะ",
+      "gender": "Female",
+      "age": "Teen"
+    },
+    {
+      "name": "Murata",
+      "local": "มุราตะ",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Aoi Kanzaki",
+      "local": "อาโออิ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Aoi"
+      ]
+    },
+    {
+      "name": "Sumi Nakahara",
+      "local": "สุมิ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Sumi"
+      ]
+    },
+    {
+      "name": "Kiyo Terauchi",
+      "local": "คิโยะ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Kiyo"
+      ]
+    },
+    {
+      "name": "Naho Takada",
+      "local": "นาโฮะ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Naho"
+      ]
+    },
+    {
+      "name": "Goto",
+      "local": "โกโตะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hinatsuru",
+      "local": "ฮินาสึรุ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Makio",
+      "local": "มากิโอะ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Suma",
+      "local": "สึมะ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Muscular Mice",
+      "local": "หนูกล้าม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ninjutsu Mice"
+      ]
+    },
+    {
+      "name": "Koinatsu",
+      "local": "โคนัตสึ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Koinatsu Oiran"
+      ]
+    },
+    {
+      "name": "Hotaru Haganezuka",
+      "local": "ฮากาเนะซึกะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Haganezuka",
+        "Hotaru"
+      ]
+    },
+    {
+      "name": "Kozo Kanamori",
+      "local": "คานาโมริ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kanamori",
+        "Kozo"
+      ]
+    },
+    {
+      "name": "Tecchin Tecchikawahara",
+      "local": "เท็ตจิน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Tecchin",
+        "Chief Tecchin"
+      ]
+    },
+    {
+      "name": "Tetsuido",
+      "local": "เท็ตสึอิโดะ",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Kotetsu",
+      "local": "โคเท็ตสึ",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Tamayo",
+      "local": "ทามาโยะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Lady Tamayo"
+      ]
+    },
+    {
+      "name": "Yushiro",
+      "local": "ยูชิโร่",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Yuichiro Tokito",
+      "local": "ยูอิจิโร่",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Yuichiro"
+      ]
+    },
+    {
+      "name": "Muichiro's Father",
+      "local": "พ่อของมุอิจิโร่",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Senjuro Rengoku",
+      "local": "เซ็นจูโร่",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Senjuro"
+      ]
+    },
+    {
+      "name": "Shinjuro Rengoku",
+      "local": "ชินจูโร่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Shinjuro"
+      ]
+    },
+    {
+      "name": "Kanae Kocho",
+      "local": "คานาเอะ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Kanae"
+      ]
+    },
+    {
+      "name": "Tanjuro Kamado",
+      "local": "ทันจูโร่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tanjuro"
+      ]
+    },
+    {
+      "name": "Kie Kamado",
+      "local": "คิเอะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Kie"
+      ]
+    },
+    {
+      "name": "Takeo Kamado",
+      "local": "ทาเคโอะ",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Takeo"
+      ]
+    },
+    {
+      "name": "Hanako Kamado",
+      "local": "ฮานาโกะ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Hanako"
+      ]
+    },
+    {
+      "name": "Shigeru Kamado",
+      "local": "ชิเงรุ",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Shigeru"
+      ]
+    },
+    {
+      "name": "Rokuta Kamado",
+      "local": "โรคุตะ",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Rokuta"
+      ]
+    },
+    {
+      "name": "Yoriichi Tsugikuni",
+      "local": "โยริอิจิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Yoriichi"
+      ]
+    },
+    {
+      "name": "Matsuemon",
+      "local": "มัตสึเอมอน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Matsuemon Tennouji"
+      ]
+    },
+    {
+      "name": "Ginko",
+      "local": "กินโกะ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Chuntaro",
+      "local": "ชุนทาโร่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ukogi"
+      ]
+    },
+    {
+      "name": "Muzan Kibutsuji",
+      "local": "มุซัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Muzan",
+        "Kibutsuji",
+        "Kibutsuji Muzan"
+      ]
+    },
+    {
+      "name": "Kokushibo",
+      "local": "โคคุชิโบ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Upper One",
+        "Upper Rank One"
+      ]
+    },
+    {
+      "name": "Doma",
+      "local": "โดมะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Douma",
+        "Upper Two",
+        "Upper Rank Two"
+      ]
+    },
+    {
+      "name": "Akaza",
+      "local": "อาคาสะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Upper Three",
+        "Upper Rank Three"
+      ]
+    },
+    {
+      "name": "Hantengu",
+      "local": "ฮันเท็งงุ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Upper Four",
+        "Upper Rank Four"
+      ]
+    },
+    {
+      "name": "Sekido",
+      "local": "เซคิโดะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Karaku",
+      "local": "คาราคุ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Aizetsu",
+      "local": "ไอเซ็ตสึ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Urogi",
+      "local": "อุโรงิ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Zohakuten",
+      "local": "โซฮาคุเท็น",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Gyokko",
+      "local": "เกียกโกะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Upper Five",
+        "Upper Rank Five"
+      ]
+    },
+    {
+      "name": "Gyutaro",
+      "local": "กิวทาโร่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Upper Six",
+        "Upper Rank Six"
+      ]
+    },
+    {
+      "name": "Daki",
+      "local": "ดากิ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Warabihime",
+        "Ume"
+      ]
+    },
+    {
+      "name": "Daki's Belt",
+      "local": "โอบิของดากิ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Demon Sash",
+        "Obi"
+      ]
+    },
+    {
+      "name": "Kaigaku",
+      "local": "ไคกาคุ",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Nakime",
+      "local": "นาคิเมะ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Enmu",
+      "local": "เอ็นมุ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Lower One",
+        "Lower Rank One"
+      ]
+    },
+    {
+      "name": "Rui",
+      "local": "รุย",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Lower Five",
+        "Lower Rank Five"
+      ]
+    },
+    {
+      "name": "Susamaru",
+      "local": "สุซามารุ",
+      "gender": "Female",
+      "age": "Teen"
+    },
+    {
+      "name": "Yahaba",
+      "local": "ยาฮาบะ",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Kyogai",
+      "local": "เคียวไก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mountain Temple Demon",
+      "local": "อสูรวัดบนเขา",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Temple Demon"
+      ]
+    },
+    {
+      "name": "Hand Demon",
+      "local": "อสูรมือ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Swamp Demon",
+      "local": "อสูรบึง",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Spider Demon (Mother)",
+      "local": "อสูรแมงมุม (แม่)",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Mother Spider Demon"
+      ]
+    },
+    {
+      "name": "Spider Demon (Father)",
+      "local": "อสูรแมงมุม (พ่อ)",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Father Spider Demon"
+      ]
+    },
+    {
+      "name": "Spider Demon (Brother)",
+      "local": "อสูรแมงมุม (พี่ชาย)",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Elder Brother Spider Demon"
+      ]
+    },
+    {
+      "name": "Spider Demon (Sister)",
+      "local": "อสูรแมงมุม (พี่สาว)",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Elder Sister Spider Demon"
+      ]
+    },
+    {
+      "name": "Yoriichi Type Zero",
+      "local": "โยริอิจิ ไทป์ซีโร่",
+      "bare": false
+    },
+    {
+      "name": "Kasugai Crow",
+      "local": "อีกาคาสุไก",
+      "bare": false
+    },
+    {
+      "name": "Kakushi",
+      "local": "หน่วยคาคุชิ",
+      "bare": false
+    },
+    {
+      "name": "Demon Slayer",
+      "local": "นักล่าอสูร",
+      "bare": false
+    },
+    {
+      "name": "Demon Slayer Corps Member",
+      "local": "สมาชิกหน่วยพิฆาตอสูร",
+      "bare": false
+    },
+    {
+      "name": "Swordsmith",
+      "local": "ช่างตีดาบ",
+      "bare": false
+    },
+    {
+      "name": "Demon",
+      "local": "อสูร",
+      "bare": false
+    },
+    {
+      "name": "Fish Demon",
+      "local": "อสูรปลา",
+      "bare": false
+    },
+    {
+      "name": "Courtesan",
+      "local": "นางโลม",
+      "bare": false
+    },
+    {
+      "name": "Oiran",
+      "local": "โออิรัน",
+      "bare": false
+    },
+    {
+      "name": "Madam",
+      "local": "แม่เล้า",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Villager",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Townsperson",
+      "local": "ชาวเมือง",
+      "bare": false
+    },
+    {
+      "name": "Resident",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Man",
+      "local": "ผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Woman",
+      "local": "ผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Old Man",
+      "local": "ชายชรา",
+      "bare": false
+    },
+    {
+      "name": "Old Woman",
+      "local": "หญิงชรา",
+      "bare": false
+    },
+    {
+      "name": "Boy",
+      "local": "เด็กชาย",
+      "bare": false
+    },
+    {
+      "name": "Girl",
+      "local": "เด็กหญิง",
+      "bare": false
+    },
+    {
+      "name": "Child",
+      "local": "เด็ก",
+      "bare": false
+    },
+    {
+      "name": "Narrator",
+      "local": "ผู้บรรยาย",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

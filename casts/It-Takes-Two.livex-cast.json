@@ -1,0 +1,348 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "It Takes Two",
+  "members": [
+    {
+      "name": "Cody",
+      "local": "โคดี้",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "May",
+      "local": "เมย์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Rose",
+      "local": "โรส",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Dr. Hakim",
+      "local": "ดร. ฮาคิม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hakim",
+        "Doctor Hakim",
+        "Book of Love",
+        "The Book of Love"
+      ]
+    },
+    {
+      "name": "Vacuum",
+      "local": "เครื่องดูดฝุ่น",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Vacuum Tower",
+        "The Vacuum",
+        "Vacuum Cleaner"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Hammerhead",
+      "local": "หัวค้อน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hammer",
+        "The Hammer"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Toolbox",
+      "local": "กล่องเครื่องมือ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Toolbox"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Sebastian",
+      "local": "เซบาสเตียน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Stargazer",
+      "local": "กล้องส่องทางไกล",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "The Stargazer",
+        "Binoculars"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Squirrel Chief",
+      "local": "หัวหน้ากระรอก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Chief",
+        "The Chief",
+        "Chief Squirrel",
+        "Mr. Big Squirrel"
+      ]
+    },
+    {
+      "name": "Miss Q",
+      "local": "มิสคิว",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Squirrel Bookkeeper",
+      "local": "กระรอกนักบัญชี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Bookkeeper"
+      ]
+    },
+    {
+      "name": "Giant Beetle",
+      "local": "ด้วงยักษ์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Beetle",
+        "The Beetle"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Wasp Queen",
+      "local": "ราชินีตัวต่อ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Queen Wasp",
+        "Supreme Wasp Queen"
+      ]
+    },
+    {
+      "name": "Bumblebee",
+      "local": "ผึ้งบัมเบิลบี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "The Bumblebee"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Moon Baboon",
+      "local": "มูนบาบูน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Moon Baboon"
+      ]
+    },
+    {
+      "name": "Jack-in-the-box",
+      "local": "ตัวตลกในกล่อง",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Jack in the Box",
+        "Jack-in-the-box Clown"
+      ]
+    },
+    {
+      "name": "Cutie the Elephant",
+      "local": "คิวตี้",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Cutie",
+        "Queen Cutie",
+        "Queen Cutie III",
+        "Cutie the Loving Elephant"
+      ]
+    },
+    {
+      "name": "Joy",
+      "local": "จอย",
+      "gender": "Female",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Glowstick Bouncer",
+      "local": "การ์ดแท่งเรืองแสง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Glowstick",
+        "Club Bouncer"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Leo Caruso",
+      "local": "ลีโอ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Leo"
+      ]
+    },
+    {
+      "name": "Vincent Moretti",
+      "local": "วินเซนต์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Vincent"
+      ]
+    },
+    {
+      "name": "Squirrel",
+      "local": "กระรอก",
+      "bare": false
+    },
+    {
+      "name": "Squirrel Soldier",
+      "local": "ทหารกระรอก",
+      "bare": false
+    },
+    {
+      "name": "Squirrel Guard",
+      "local": "ยามกระรอก",
+      "bare": false
+    },
+    {
+      "name": "Wasp",
+      "local": "ตัวต่อ",
+      "bare": false
+    },
+    {
+      "name": "Wasp Soldier",
+      "local": "ทหารตัวต่อ",
+      "bare": false
+    },
+    {
+      "name": "Clockwork Bull",
+      "local": "วัวไขลาน",
+      "bare": false
+    },
+    {
+      "name": "Clockwork Eagle",
+      "local": "อินทรีไขลาน",
+      "bare": false
+    },
+    {
+      "name": "Giant Octopus",
+      "local": "ปลาหมึกยักษ์",
+      "bare": false
+    },
+    {
+      "name": "Mole",
+      "local": "ตัวตุ่น",
+      "bare": false
+    },
+    {
+      "name": "Frog",
+      "local": "กบ",
+      "bare": false
+    },
+    {
+      "name": "Microphone Snake",
+      "local": "งูไมโครโฟน",
+      "bare": false
+    },
+    {
+      "name": "Townsfolk",
+      "local": "ชาวเมือง",
+      "bare": false
+    },
+    {
+      "name": "Orchestra Member",
+      "local": "นักดนตรีออร์เคสตรา",
+      "bare": false
+    },
+    {
+      "name": "Bouncer",
+      "local": "การ์ดคุมร้าน",
+      "bare": false
+    },
+    {
+      "name": "Toy",
+      "local": "ของเล่น",
+      "bare": false
+    },
+    {
+      "name": "Toy Soldier",
+      "local": "ทหารของเล่น",
+      "bare": false
+    },
+    {
+      "name": "King",
+      "local": "ราชา",
+      "bare": false
+    },
+    {
+      "name": "Queen",
+      "local": "ราชินี",
+      "bare": false
+    },
+    {
+      "name": "Knight",
+      "local": "อัศวิน",
+      "bare": false
+    },
+    {
+      "name": "Pawn",
+      "local": "เบี้ย",
+      "bare": false
+    },
+    {
+      "name": "Pirate",
+      "local": "โจรสลัด",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Soldier",
+      "local": "ทหาร",
+      "bare": false
+    },
+    {
+      "name": "Announcer",
+      "local": "ผู้ประกาศ",
+      "bare": false
+    },
+    {
+      "name": "Narrator",
+      "local": "ผู้บรรยาย",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

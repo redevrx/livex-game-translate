@@ -43,6 +43,16 @@
       "sha256": "224b9e30871a3a8293f060a1ff7417304214bfdfd999a6af2caf01cf23d8b480"
     },
     {
+      "game": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+      "file": "Demon-Slayer-Kimetsu-no-Yaiba-The-Hinokami-Chronicles-2.livex-cast.json",
+      "characters": 113,
+      "updated": "2026-12-27",
+      "revision": 1,
+      "gameIds": [],
+      "content": "d9ccd717c5803425",
+      "sha256": "a98c30c0a9a0b8b8ca968f5a9d9f5cb443c1b43df7668a767e8677e140c8091b"
+    },
+    {
       "game": "Final Fantasy IX",
       "file": "Final-Fantasy-IX.livex-cast.json",
       "characters": 95,
@@ -63,6 +73,16 @@
       "sha256": "0934955cfd8d992db233f93128e026479f8c6543672404c1938345645702eddc"
     },
     {
+      "game": "Final Fantasy XVI",
+      "file": "Final-Fantasy-XVI.livex-cast.json",
+      "characters": 164,
+      "updated": "2026-12-27",
+      "revision": 1,
+      "gameIds": [],
+      "content": "1f63037bd3977146",
+      "sha256": "77e9f1a554dac918de17d3492552121e0744c0cf4d617cf6ae1287ab4854b546"
+    },
+    {
       "game": "Grand Theft Auto V",
       "file": "Grand-Theft-Auto-V.livex-cast.json",
       "characters": 252,
@@ -81,6 +101,16 @@
       "gameIds": [],
       "content": "6ec58523c62d61b9",
       "sha256": "497b824fd6ce4910b3f633f15481df392b79e11d451d37bddd2ad4bdaf7c4af2"
+    },
+    {
+      "game": "It Takes Two",
+      "file": "It-Takes-Two.livex-cast.json",
+      "characters": 49,
+      "updated": "2026-12-27",
+      "revision": 1,
+      "gameIds": [],
+      "content": "ac64d2af587198c2",
+      "sha256": "7ae2cfa7994caee0b6cc777dfdd36a6892529286122e797eef04c2af7df31628"
     },
     {
       "game": "Persona 5",
@@ -111,6 +141,26 @@
       "gameIds": [],
       "content": "f9b79813e1da0803",
       "sha256": "b49432ab3495695b5cf6e4cee2c65ef8f38230d7d7d11491aa72090da79848ee"
+    },
+    {
+      "game": "Resident Evil 4",
+      "file": "Resident-Evil-4.livex-cast.json",
+      "characters": 63,
+      "updated": "2026-12-27",
+      "revision": 1,
+      "gameIds": [],
+      "content": "0a099da78d62dbc7",
+      "sha256": "a34f686eaaf614a8ed1c8ef3fde4944374b3e0b94fbf5a3ab00fde38be4ae239"
+    },
+    {
+      "game": "Stardew Valley",
+      "file": "Stardew-Valley.livex-cast.json",
+      "characters": 85,
+      "updated": "2026-12-27",
+      "revision": 1,
+      "gameIds": [],
+      "content": "3dddf082aae4747d",
+      "sha256": "be4a96e84c098dc979274f760408236647d087a5aa454692c7258a29be73523d"
     },
     {
       "game": "Take Me To The Dungeon!!",

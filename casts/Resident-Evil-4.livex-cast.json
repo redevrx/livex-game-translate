@@ -1,0 +1,476 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Resident Evil 4",
+  "members": [
+    {
+      "name": "Leon S. Kennedy",
+      "local": "ลีออน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Leon",
+        "Leon Scott Kennedy",
+        "Kennedy",
+        "Agent Kennedy"
+      ]
+    },
+    {
+      "name": "Ashley Graham",
+      "local": "แอชลีย์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ashley",
+        "Baby Eagle"
+      ]
+    },
+    {
+      "name": "Ada Wong",
+      "local": "เอด้า",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ada"
+      ]
+    },
+    {
+      "name": "Luis Serra Navarro",
+      "local": "ลุยส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Luis",
+        "Luis Serra",
+        "Luis Sera",
+        "Don Quixote"
+      ]
+    },
+    {
+      "name": "Ingrid Hunnigan",
+      "local": "ฮันนิแกน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Hunnigan",
+        "Ingrid"
+      ]
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Merchant"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Mike",
+      "local": "ไมค์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Chopper Mike"
+      ]
+    },
+    {
+      "name": "Mario Fernández Castaño",
+      "local": "ตำรวจรุ่นพี่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Veteran Officer",
+        "Mario Fernandez Castano",
+        "Officer Castaño",
+        "Beard Cop"
+      ]
+    },
+    {
+      "name": "Newbie Officer",
+      "local": "ตำรวจหน้าใหม่",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Glasses Cop"
+      ]
+    },
+    {
+      "name": "Card Changer",
+      "local": "เสียงเครื่องเปลี่ยนการ์ด",
+      "gender": "Female",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Soldier A",
+      "local": "ทหาร A",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Soldier B",
+      "local": "ทหาร B",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Osmund Saddler",
+      "local": "แซดเลอร์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Saddler",
+        "Lord Saddler",
+        "Osmund"
+      ]
+    },
+    {
+      "name": "Ramón Salazar",
+      "local": "ซาลาซาร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ramon Salazar",
+        "Salazar",
+        "Ramón",
+        "Ramon",
+        "Castellan Salazar"
+      ]
+    },
+    {
+      "name": "Bitores Méndez",
+      "local": "เมนเดซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Bitores Mendez",
+        "Méndez",
+        "Mendez",
+        "Chief Mendez",
+        "Big Cheese"
+      ]
+    },
+    {
+      "name": "Jack Krauser",
+      "local": "เคราเซอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Krauser",
+        "Major Krauser",
+        "Jack"
+      ]
+    },
+    {
+      "name": "Albert Wesker",
+      "local": "เวสเกอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Wesker"
+      ]
+    },
+    {
+      "name": "Isidro Uriarte Talavera",
+      "local": "เวร์ดูโก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Verdugo",
+        "Isidro",
+        "Right Hand"
+      ]
+    },
+    {
+      "name": "Pesanta",
+      "local": "เปซานตา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Black Robe",
+        "U-3",
+        "U-III"
+      ]
+    },
+    {
+      "name": "Martinico",
+      "local": "มาร์ตินิโก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dr. Salvador",
+      "local": "ดร. ซัลวาดอร์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Doctor Salvador",
+        "Chainsaw Man",
+        "Chainsaw Villager"
+      ]
+    },
+    {
+      "name": "Bella Sisters",
+      "local": "พี่น้องเบลลา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Chainsaw Sisters"
+      ]
+    },
+    {
+      "name": "J.J.",
+      "local": "เจ.เจ.",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "HUNK",
+      "local": "ฮังก์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "President Graham",
+      "local": "ประธานาธิบดีเกรแฮม",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Graham"
+      ]
+    },
+    {
+      "name": "Marvin Branagh",
+      "local": "มาร์วิน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Marvin",
+        "Lieutenant Branagh"
+      ]
+    },
+    {
+      "name": "Claire Redfield",
+      "local": "แคลร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Claire"
+      ]
+    },
+    {
+      "name": "Chris Redfield",
+      "local": "คริส",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Chris"
+      ]
+    },
+    {
+      "name": "Sherry Birkin",
+      "local": "เชอร์รี่",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Sherry"
+      ]
+    },
+    {
+      "name": "Excella Gionne",
+      "local": "เอ็กเซลลา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Excella"
+      ]
+    },
+    {
+      "name": "Robert Kendo",
+      "local": "โรเบิร์ต เคนโด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Joseph Kendo",
+      "local": "โจเซฟ เคนโด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Javier Hidalgo",
+      "local": "ฮาเวียร์ ฮิดัลโก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Javier"
+      ]
+    },
+    {
+      "name": "Gregorio Salazar",
+      "local": "เกรโกริโอ ซาลาซาร์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "First Castellan"
+      ]
+    },
+    {
+      "name": "Diego Salazar",
+      "local": "ดิเอโก ซาลาซาร์",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "María Isabel Salazar",
+      "local": "มาเรีย อิซาเบล ซาลาซาร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Maria Isabel Salazar"
+      ]
+    },
+    {
+      "name": "Grandfather Navarro",
+      "local": "คุณปู่ของลุยส์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Luis' Grandfather"
+      ]
+    },
+    {
+      "name": "Ganado",
+      "local": "กานาโด",
+      "bare": false
+    },
+    {
+      "name": "Villager",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Zealot",
+      "local": "สาวกลัทธิ",
+      "bare": false
+    },
+    {
+      "name": "Cultist",
+      "local": "สาวกลัทธิ",
+      "bare": false
+    },
+    {
+      "name": "Soldier",
+      "local": "ทหาร",
+      "bare": false
+    },
+    {
+      "name": "Militia",
+      "local": "กองกำลังติดอาวุธ",
+      "bare": false
+    },
+    {
+      "name": "Brute",
+      "local": "ยักษ์ใหญ่",
+      "bare": false
+    },
+    {
+      "name": "Garrador",
+      "local": "การ์ราดอร์",
+      "bare": false
+    },
+    {
+      "name": "Regenerador",
+      "local": "รีเจเนราดอร์",
+      "bare": false
+    },
+    {
+      "name": "Iron Maiden",
+      "local": "ไอออนเมเดน",
+      "bare": false
+    },
+    {
+      "name": "Police Officer",
+      "local": "ตำรวจ",
+      "bare": false
+    },
+    {
+      "name": "Officer",
+      "local": "เจ้าหน้าที่ตำรวจ",
+      "bare": false
+    },
+    {
+      "name": "Spanish Cop",
+      "local": "ตำรวจสเปน",
+      "bare": false
+    },
+    {
+      "name": "Driver",
+      "local": "คนขับรถ",
+      "bare": false
+    },
+    {
+      "name": "Pilot",
+      "local": "นักบิน",
+      "bare": false
+    },
+    {
+      "name": "Chopper Pilot",
+      "local": "นักบินเฮลิคอปเตอร์",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Radio",
+      "local": "วิทยุสื่อสาร",
+      "bare": false
+    },
+    {
+      "name": "Dispatch",
+      "local": "ศูนย์วิทยุ",
+      "bare": false
+    },
+    {
+      "name": "Operator",
+      "local": "เจ้าหน้าที่สื่อสาร",
+      "bare": false
+    },
+    {
+      "name": "Man",
+      "local": "ผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Woman",
+      "local": "ผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Old Man",
+      "local": "ชายชรา",
+      "bare": false
+    },
+    {
+      "name": "Old Woman",
+      "local": "หญิงชรา",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

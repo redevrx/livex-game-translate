@@ -1,0 +1,530 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Stardew Valley",
+  "members": [
+    {
+      "name": "Alex",
+      "local": "อเล็กซ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Elliott",
+      "local": "เอลเลียต",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Harvey",
+      "local": "ฮาร์วีย์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dr. Harvey"
+      ]
+    },
+    {
+      "name": "Sam",
+      "local": "แซม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sebastian",
+      "local": "เซบาสเตียน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Shane",
+      "local": "เชน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Abigail",
+      "local": "อาบิเกล",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Emily",
+      "local": "เอมิลี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Haley",
+      "local": "เฮลีย์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Leah",
+      "local": "ลีอาห์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Maru",
+      "local": "มารุ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Penny",
+      "local": "เพนนี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Caroline",
+      "local": "แคโรไลน์",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Clint",
+      "local": "คลินต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Demetrius",
+      "local": "ดีมีเทรียส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Evelyn",
+      "local": "เอเวลิน",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Granny Evelyn",
+        "Granny Mullner"
+      ]
+    },
+    {
+      "name": "George",
+      "local": "จอร์จ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Mr. Mullner"
+      ]
+    },
+    {
+      "name": "Gus",
+      "local": "กัส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jas",
+      "local": "แจส",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Jodi",
+      "local": "โจดี้",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Kent",
+      "local": "เคนต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Leo",
+      "local": "ลีโอ",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Lewis",
+      "local": "ลูอิส",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Mayor Lewis"
+      ]
+    },
+    {
+      "name": "Linus",
+      "local": "ไลนัส",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Marnie",
+      "local": "มาร์นี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Pam",
+      "local": "แพม",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Pierre",
+      "local": "ปิแอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Robin",
+      "local": "โรบิน",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Sandy",
+      "local": "แซนดี้",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Vincent",
+      "local": "วินเซนต์",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Willy",
+      "local": "วิลลี",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Wizard",
+      "local": "พ่อมด",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "M. Rasmodius",
+        "Rasmodius",
+        "The Wizard"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Grandpa",
+      "local": "คุณปู่",
+      "gender": "Male",
+      "age": "Elder",
+      "bare": false
+    },
+    {
+      "name": "Clara Mullner",
+      "local": "คลารา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Clara"
+      ]
+    },
+    {
+      "name": "Governor",
+      "local": "ผู้ว่าการรัฐ",
+      "gender": "Male",
+      "age": "Elder",
+      "bare": false
+    },
+    {
+      "name": "Gunther",
+      "local": "กันเธอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Marlon",
+      "local": "มาร์ลอน",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Gil",
+      "local": "กิล",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Morris",
+      "local": "มอร์ริส",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Fizz",
+      "local": "ฟิซซ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Mr. Qi",
+      "local": "มิสเตอร์คิว",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Qi"
+      ]
+    },
+    {
+      "name": "Bouncer",
+      "local": "การ์ดคุมร้าน",
+      "gender": "Male",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Henchman",
+      "local": "ลูกสมุนแม่มด",
+      "gender": "Male",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Birdie",
+      "local": "เบอร์ดี้",
+      "gender": "Female",
+      "age": "Elder",
+      "bare": false
+    },
+    {
+      "name": "Professor Snail",
+      "local": "ศาสตราจารย์สเนล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Old Mariner",
+      "local": "กะลาสีชรา",
+      "gender": "Male",
+      "age": "Elder",
+      "bare": false
+    },
+    {
+      "name": "Desert Trader",
+      "local": "พ่อค้าทะเลทราย",
+      "gender": "Female",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Welwick",
+      "local": "เวลวิก",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Queen of Sauce",
+      "local": "ราชินีแห่งซอส",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "The Queen of Sauce"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Lupini",
+      "local": "ลูปินี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Famous Painter Lupini"
+      ]
+    },
+    {
+      "name": "Raccoon",
+      "local": "แร็กคูน",
+      "gender": "Male",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Raccoon Wife",
+      "local": "ภรรยาแร็กคูน",
+      "gender": "Female",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Bear",
+      "local": "คุณหมี",
+      "gender": "Male",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Old Master Cannoli",
+      "local": "โอลด์มาสเตอร์ แคนโนลี",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Trout Man",
+      "local": "เทราต์แมน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kel",
+      "local": "เคล",
+      "bare": false
+    },
+    {
+      "name": "Krobus",
+      "local": "โครบัส",
+      "bare": false
+    },
+    {
+      "name": "Dwarf",
+      "local": "คนแคระ",
+      "bare": false
+    },
+    {
+      "name": "Junimo",
+      "local": "จูนิโม",
+      "bare": false
+    },
+    {
+      "name": "Hat Mouse",
+      "local": "หนูขายหมวก",
+      "bare": false
+    },
+    {
+      "name": "Trash Bear",
+      "local": "หมีเก็บขยะ",
+      "bare": false
+    },
+    {
+      "name": "Gourmand Frog",
+      "local": "กบนักชิม",
+      "bare": false
+    },
+    {
+      "name": "Traveling Merchant",
+      "local": "พ่อค้าพเนจร",
+      "bare": false
+    },
+    {
+      "name": "Island Trader",
+      "local": "พ่อค้าบนเกาะ",
+      "bare": false
+    },
+    {
+      "name": "Bookseller",
+      "local": "คนขายหนังสือ",
+      "bare": false
+    },
+    {
+      "name": "Calico Egg Merchant",
+      "local": "พ่อค้าไข่คาลิโก",
+      "bare": false
+    },
+    {
+      "name": "Chef",
+      "local": "เชฟ",
+      "bare": false
+    },
+    {
+      "name": "Scholar",
+      "local": "นักวิชาการ",
+      "bare": false
+    },
+    {
+      "name": "Race Announcer",
+      "local": "ผู้ประกาศการแข่งขัน",
+      "bare": false
+    },
+    {
+      "name": "Shrouded Figure",
+      "local": "ชายคลุมหน้า",
+      "bare": false
+    },
+    {
+      "name": "Submarine Captain",
+      "local": "กัปตันเรือดำน้ำ",
+      "bare": false
+    },
+    {
+      "name": "Fisherman",
+      "local": "ชาวประมง",
+      "bare": false
+    },
+    {
+      "name": "Mariner",
+      "local": "กะลาสี",
+      "bare": false
+    },
+    {
+      "name": "Fishing Sisters",
+      "local": "พี่น้องนักตกปลา",
+      "bare": false
+    },
+    {
+      "name": "Angler",
+      "local": "นักตกปลา",
+      "bare": false
+    },
+    {
+      "name": "Fishing Pro",
+      "local": "เซียนตกปลา",
+      "bare": false
+    },
+    {
+      "name": "Green Shirt Fisher",
+      "local": "นักตกปลาเสื้อเขียว",
+      "bare": false
+    },
+    {
+      "name": "Squid Chef",
+      "local": "เชฟปลาหมึก",
+      "bare": false
+    },
+    {
+      "name": "Pirate",
+      "local": "โจรสลัด",
+      "bare": false
+    },
+    {
+      "name": "Bartender",
+      "local": "บาร์เทนเดอร์",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Villager",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}
