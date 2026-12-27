@@ -1,0 +1,1312 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Persona 5",
+  "members": [
+    {
+      "name": "Ren Amamiya",
+      "local": "เร็น",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Ren",
+        "Joker",
+        "Akira Kurusu",
+        "Akira",
+        "Leader"
+      ]
+    },
+    {
+      "name": "Morgana",
+      "local": "มอร์กานา",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Mona"
+      ]
+    },
+    {
+      "name": "Ryuji Sakamoto",
+      "local": "ริวจิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Ryuji",
+        "Skull",
+        "Sakamoto"
+      ]
+    },
+    {
+      "name": "Ann Takamaki",
+      "local": "อัน",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Ann",
+        "Panther",
+        "Takamaki"
+      ]
+    },
+    {
+      "name": "Yusuke Kitagawa",
+      "local": "ยูสุเกะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Yusuke",
+        "Fox",
+        "Kitagawa",
+        "Inari"
+      ]
+    },
+    {
+      "name": "Makoto Niijima",
+      "local": "มาโกโตะ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Makoto",
+        "Queen"
+      ]
+    },
+    {
+      "name": "Futaba Sakura",
+      "local": "ฟุตาบะ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Futaba",
+        "Oracle",
+        "Navi",
+        "Alibaba",
+        "Shadow Futaba"
+      ]
+    },
+    {
+      "name": "Haru Okumura",
+      "local": "ฮารุ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Haru",
+        "Noir",
+        "Beauty Thief"
+      ]
+    },
+    {
+      "name": "Goro Akechi",
+      "local": "อาเคจิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Akechi",
+        "Goro",
+        "Crow",
+        "Black Mask"
+      ]
+    },
+    {
+      "name": "Kasumi Yoshizawa",
+      "local": "คาสุมิ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Kasumi"
+      ]
+    },
+    {
+      "name": "Sumire Yoshizawa",
+      "local": "สุมิเระ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Sumire",
+        "Violet",
+        "Yoshizawa"
+      ]
+    },
+    {
+      "name": "Igor",
+      "local": "อิกอร์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Warden"
+      ]
+    },
+    {
+      "name": "Caroline",
+      "local": "แคโรไลน์",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Justine",
+      "local": "จัสทีน",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Lavenza",
+      "local": "ลาเวนซา",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Jose",
+      "local": "โฮเซ",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Sojiro Sakura",
+      "local": "โซจิโร",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sojiro",
+        "Boss"
+      ]
+    },
+    {
+      "name": "Tae Takemi",
+      "local": "ทาเคมิ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Takemi",
+        "Tae",
+        "Dr. Takemi"
+      ]
+    },
+    {
+      "name": "Munehisa Iwai",
+      "local": "อิวาอิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Iwai",
+        "Munehisa"
+      ]
+    },
+    {
+      "name": "Sadayo Kawakami",
+      "local": "คาวาคามิ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Kawakami",
+        "Ms. Kawakami",
+        "Becky",
+        "Sadayo"
+      ]
+    },
+    {
+      "name": "Ichiko Ohya",
+      "local": "โอยะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ohya",
+        "Ichiko"
+      ]
+    },
+    {
+      "name": "Chihaya Mifune",
+      "local": "จิฮายะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Chihaya",
+        "Mifune"
+      ]
+    },
+    {
+      "name": "Hifumi Togo",
+      "local": "ฮิฟุมิ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Hifumi"
+      ]
+    },
+    {
+      "name": "Shinya Oda",
+      "local": "ชินยะ",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Shinya",
+        "The King"
+      ]
+    },
+    {
+      "name": "Yuuki Mishima",
+      "local": "มิชิมะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Mishima",
+        "Yuuki",
+        "Shadow Mishima"
+      ]
+    },
+    {
+      "name": "Toranosuke Yoshida",
+      "local": "โยชิดะ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Yoshida",
+        "No-Good Tora",
+        "Tora"
+      ]
+    },
+    {
+      "name": "Sae Niijima",
+      "local": "ซาเอะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Sae",
+        "Shadow Sae",
+        "Prosecutor Niijima"
+      ]
+    },
+    {
+      "name": "Takuto Maruki",
+      "local": "มารุกิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Maruki",
+        "Dr. Maruki",
+        "Takuto",
+        "Counselor Maruki"
+      ]
+    },
+    {
+      "name": "Suguru Kamoshida",
+      "local": "คาโมชิดะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kamoshida",
+        "Shadow Kamoshida",
+        "Mr. Kamoshida"
+      ]
+    },
+    {
+      "name": "Ichiryusai Madarame",
+      "local": "มาดาราเมะ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Madarame",
+        "Shadow Madarame"
+      ]
+    },
+    {
+      "name": "Junya Kaneshiro",
+      "local": "คาเนชิโระ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kaneshiro",
+        "Shadow Kaneshiro"
+      ]
+    },
+    {
+      "name": "Kunikazu Okumura",
+      "local": "โอคุมุระ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Okumura",
+        "Shadow Okumura",
+        "President Okumura"
+      ]
+    },
+    {
+      "name": "Masayoshi Shido",
+      "local": "ชิโด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Shido",
+        "Shadow Shido",
+        "Dietman Shido"
+      ]
+    },
+    {
+      "name": "Yaldabaoth",
+      "local": "ยาลดาบอธ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Holy Grail",
+        "God of Control"
+      ]
+    },
+    {
+      "name": "SIU Director",
+      "local": "ผู้อำนวยการ SIU",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Principal Kobayakawa",
+      "local": "ผอ. โคบายาคาวะ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Kobayakawa",
+        "Principal"
+      ]
+    },
+    {
+      "name": "Mr. Inui",
+      "local": "ครูอินุอิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Inui"
+      ]
+    },
+    {
+      "name": "Mr. Hiruta",
+      "local": "ครูฮิรุตะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Hiruta"
+      ]
+    },
+    {
+      "name": "Mr. Ushimaru",
+      "local": "ครูอุชิมารุ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ushimaru"
+      ]
+    },
+    {
+      "name": "Ms. Chouno",
+      "local": "ครูโจโนะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Chouno"
+      ]
+    },
+    {
+      "name": "Ms. Usami",
+      "local": "ครูอุซามิ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Usami"
+      ]
+    },
+    {
+      "name": "Shiho Suzui",
+      "local": "ชิโฮะ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Shiho",
+        "Suzui"
+      ]
+    },
+    {
+      "name": "Wakaba Isshiki",
+      "local": "วาคาบะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Wakaba",
+        "Shadow Wakaba",
+        "Cognitive Wakaba"
+      ]
+    },
+    {
+      "name": "Mika",
+      "local": "มิกะ",
+      "gender": "Female",
+      "age": "Teen"
+    },
+    {
+      "name": "Sugimura",
+      "local": "สุงิมุระ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "President Tanaka",
+      "local": "ประธานทานากะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tanaka",
+        "Shady Commodities Tanaka"
+      ]
+    },
+    {
+      "name": "Coach Hiraguchi",
+      "local": "โค้ชฮิรางุจิ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Hiraguchi"
+      ]
+    },
+    {
+      "name": "Shinichi Yoshizawa",
+      "local": "ชินอิจิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Shinichi"
+      ]
+    },
+    {
+      "name": "Rumi",
+      "local": "รูมิ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Shibusawa",
+      "local": "ชิบุซาวะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Lala Escargot",
+      "local": "ลาลาจัง",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Lala",
+        "Lala-chan"
+      ]
+    },
+    {
+      "name": "Kaoru Iwai",
+      "local": "คาโอรุ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Kaoru"
+      ]
+    },
+    {
+      "name": "Masa",
+      "local": "มาสะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kayo Murakami",
+      "local": "คาโยะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Kayo"
+      ]
+    },
+    {
+      "name": "Miwa",
+      "local": "มิวะ",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Miwa-chan"
+      ]
+    },
+    {
+      "name": "Kana",
+      "local": "คานะ",
+      "gender": "Female",
+      "age": "Teen"
+    },
+    {
+      "name": "Akiyama",
+      "local": "อากิยามะ",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Eiko Takao",
+      "local": "เอโกะ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Eiko"
+      ]
+    },
+    {
+      "name": "Tsukasa",
+      "local": "สึคาสะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Akio Kawanabe",
+      "local": "คาวานาเบะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kawanabe"
+      ]
+    },
+    {
+      "name": "Nakaoka",
+      "local": "นาคาโอกะ",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Takeishi",
+      "local": "ทาเคอิชิ",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Ikeda",
+      "local": "อิเคดะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Yamauchi",
+      "local": "ยามาอุจิ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Takekuma",
+      "local": "ทาเคคุมะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Takakura",
+      "local": "ทากาคุระ",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Matsushita",
+      "local": "มัตสึชิตะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Kuramoto",
+      "local": "คุราโมโตะ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Mr. Kuramoto"
+      ]
+    },
+    {
+      "name": "Naoya Makigami",
+      "local": "นาโอยะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Naoya"
+      ]
+    },
+    {
+      "name": "Angel",
+      "local": "แองเจิล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Beefy Trendsetter"
+      ]
+    },
+    {
+      "name": "Julian",
+      "local": "จูเลียน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Scruffy Romantic"
+      ]
+    },
+    {
+      "name": "Nanami Shibuya",
+      "local": "นานามิ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Nanami"
+      ]
+    },
+    {
+      "name": "Megumi Hanasaki",
+      "local": "ฮานาซากิ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Hanasaki"
+      ]
+    },
+    {
+      "name": "Nagai",
+      "local": "นากาอิ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Machiko",
+      "local": "มาจิโกะ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Yasutora",
+      "local": "ยาสึโทระ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Muhen",
+      "local": "มุเฮ็น",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Trader Sakai",
+      "local": "ซาไก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sakai"
+      ]
+    },
+    {
+      "name": "Clara",
+      "local": "คลารา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Star Lilina",
+      "local": "ลิลินา",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Lily-Nyan",
+        "Lilina"
+      ]
+    },
+    {
+      "name": "Politician Ooe",
+      "local": "นักการเมืองโอเอะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ooe",
+        "Shadow Ooe"
+      ]
+    },
+    {
+      "name": "TV Studio President",
+      "local": "ประธานสถานีโทรทัศน์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "TV President",
+        "Shadow TV President"
+      ]
+    },
+    {
+      "name": "Former Noble",
+      "local": "อดีตขุนนาง",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Shadow Former Noble"
+      ]
+    },
+    {
+      "name": "IT President",
+      "local": "ประธานบริษัทไอที",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Shadow IT President"
+      ]
+    },
+    {
+      "name": "The Cleaner",
+      "local": "นักเก็บกวาด",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Yakuza Cleaner",
+        "Shadow Cleaner"
+      ]
+    },
+    {
+      "name": "Makoto Yuki",
+      "local": "มาโกโตะ ยูกิ",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Yu Narukami",
+      "local": "ยู นารุคามิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Narukami"
+      ]
+    },
+    {
+      "name": "Natsuhiko Nakanohara",
+      "local": "นากาโนฮาระ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Nakanohara",
+        "Shadow Nakanohara"
+      ]
+    },
+    {
+      "name": "Daisuke Takanashi",
+      "local": "ทาคานาชิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Takanashi",
+        "Shadow Takanashi"
+      ]
+    },
+    {
+      "name": "Yoshimori Sakoda",
+      "local": "ซาโกดะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Sakoda",
+        "Shadow Sakoda"
+      ]
+    },
+    {
+      "name": "Ryoko Aino",
+      "local": "ไอโนะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Aino",
+        "Shadow Aino"
+      ]
+    },
+    {
+      "name": "Heiji Ono",
+      "local": "โอโนะ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Ono",
+        "Shadow Ono"
+      ]
+    },
+    {
+      "name": "Kazuya Makigami",
+      "local": "มากิกามิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Makigami",
+        "Shadow Makigami"
+      ]
+    },
+    {
+      "name": "Hikari Shimizu",
+      "local": "ชิมิซุ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Shimizu",
+        "Shadow Shimizu"
+      ]
+    },
+    {
+      "name": "Nozomi Odo",
+      "local": "โอโดะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Odo",
+        "Shadow Odo"
+      ]
+    },
+    {
+      "name": "Shoichi Oyamada",
+      "local": "โอยามาดะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Oyamada",
+        "Shadow Oyamada",
+        "Dr. Oyamada"
+      ]
+    },
+    {
+      "name": "Yuya Uchimura",
+      "local": "อุจิมุระ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Uchimura",
+        "Shadow Uchimura"
+      ]
+    },
+    {
+      "name": "Toshio Takase",
+      "local": "คุณทากาเสะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mr. Takase",
+        "Shadow Mr. Takase"
+      ]
+    },
+    {
+      "name": "Hiromi Takase",
+      "local": "คุณนายทากาเสะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Mrs. Takase",
+        "Shadow Mrs. Takase"
+      ]
+    },
+    {
+      "name": "Yumeko Mogami",
+      "local": "โมกามิ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Mogami",
+        "Shadow Mogami"
+      ]
+    },
+    {
+      "name": "Kazuo Tsuboi",
+      "local": "สึโบอิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tsuboi",
+        "Shadow Tsuboi"
+      ]
+    },
+    {
+      "name": "Yuichi Fukurai",
+      "local": "ฟุคุไร",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Fukurai",
+        "Shadow Fukurai"
+      ]
+    },
+    {
+      "name": "Akimitsu Tsuda",
+      "local": "สึดะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tsuda",
+        "Shadow Tsuda"
+      ]
+    },
+    {
+      "name": "Taizo Naguri",
+      "local": "นากุริ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Naguri",
+        "Shadow Naguri"
+      ]
+    },
+    {
+      "name": "Shinsuke Kishi",
+      "local": "คิชิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kishi",
+        "Shadow Kishi"
+      ]
+    },
+    {
+      "name": "Shinpei Honjo",
+      "local": "ฮอนโจ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Honjo",
+        "Shadow Honjo"
+      ]
+    },
+    {
+      "name": "Yasuo Jochi",
+      "local": "โจจิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Jochi",
+        "Shadow Jochi"
+      ]
+    },
+    {
+      "name": "Fumio Akitsu",
+      "local": "อากิตสึ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Akitsu",
+        "Shadow Akitsu"
+      ]
+    },
+    {
+      "name": "Yoshikuni Nejima",
+      "local": "เนจิมะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Nejima",
+        "Shadow Nejima"
+      ]
+    },
+    {
+      "name": "Mitsuyo Togo",
+      "local": "คุณนายโทโก",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Mrs. Togo",
+        "Shadow Togo"
+      ]
+    },
+    {
+      "name": "Yohei Kiritani",
+      "local": "คิริทานิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Kiritani",
+        "Shadow Kiritani"
+      ]
+    },
+    {
+      "name": "Youji Isshiki",
+      "local": "อิชชิกิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Isshiki",
+        "Shadow Isshiki"
+      ]
+    },
+    {
+      "name": "Kouta Magario",
+      "local": "คุณมากาเรียว",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mr. Magario",
+        "Shadow Mr. Magario"
+      ]
+    },
+    {
+      "name": "Asami Magario",
+      "local": "คุณนายมากาเรียว",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ms. Magario",
+        "Mrs. Magario",
+        "Shadow Ms. Magario"
+      ]
+    },
+    {
+      "name": "Hanae Oda",
+      "local": "คุณนายโอดะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Mrs. Oda",
+        "Shadow Oda"
+      ]
+    },
+    {
+      "name": "Yoshihito Wakasa",
+      "local": "วากาสะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Wakasa",
+        "Shadow Wakasa"
+      ]
+    },
+    {
+      "name": "Hikaru Arihara",
+      "local": "อาริฮาระ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Arihara",
+        "Shadow Arihara"
+      ]
+    },
+    {
+      "name": "Shiro Asakura",
+      "local": "อาซาคุระ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Asakura",
+        "Shadow Asakura"
+      ]
+    },
+    {
+      "name": "Kuniko Kagami",
+      "local": "คากามิ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Kagami",
+        "Shadow Kagami"
+      ]
+    },
+    {
+      "name": "Nao Minamoto",
+      "local": "มินาโมโตะ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Minamoto",
+        "Shadow Minamoto"
+      ]
+    },
+    {
+      "name": "Anji Fuwa",
+      "local": "ฟุวะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Fuwa",
+        "Shadow Fuwa"
+      ]
+    },
+    {
+      "name": "Izuo Amasaki",
+      "local": "อามาซากิ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Amasaki",
+        "Shadow Amasaki",
+        "Al Maask"
+      ]
+    },
+    {
+      "name": "Shadow",
+      "local": "ชาโดว์",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ยามรักษาการณ์",
+      "bare": false
+    },
+    {
+      "name": "Police Officer",
+      "local": "ตำรวจ",
+      "bare": false
+    },
+    {
+      "name": "Detective",
+      "local": "นักสืบ",
+      "bare": false
+    },
+    {
+      "name": "Prosecutor",
+      "local": "อัยการ",
+      "bare": false
+    },
+    {
+      "name": "Teacher",
+      "local": "อาจารย์",
+      "bare": false
+    },
+    {
+      "name": "Student",
+      "local": "นักเรียน",
+      "bare": false
+    },
+    {
+      "name": "Male Student",
+      "local": "นักเรียนชาย",
+      "bare": false
+    },
+    {
+      "name": "Female Student",
+      "local": "นักเรียนหญิง",
+      "bare": false
+    },
+    {
+      "name": "News Anchor",
+      "local": "ผู้ประกาศข่าว",
+      "bare": false
+    },
+    {
+      "name": "Announcer",
+      "local": "ผู้ประกาศ",
+      "bare": false
+    },
+    {
+      "name": "Subway Announcer",
+      "local": "เสียงประกาศรถไฟใต้ดิน",
+      "bare": false
+    },
+    {
+      "name": "Reporter",
+      "local": "นักข่าว",
+      "bare": false
+    },
+    {
+      "name": "Interviewer",
+      "local": "ผู้สัมภาษณ์",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Clerk",
+      "local": "พนักงานร้าน",
+      "bare": false
+    },
+    {
+      "name": "Waitress",
+      "local": "พนักงานเสิร์ฟ",
+      "bare": false
+    },
+    {
+      "name": "Maid",
+      "local": "สาวเมด",
+      "bare": false
+    },
+    {
+      "name": "Bartender",
+      "local": "บาร์เทนเดอร์",
+      "bare": false
+    },
+    {
+      "name": "Doctor",
+      "local": "หมอ",
+      "bare": false
+    },
+    {
+      "name": "Nurse",
+      "local": "พยาบาล",
+      "bare": false
+    },
+    {
+      "name": "Salaryman",
+      "local": "พนักงานบริษัท",
+      "bare": false
+    },
+    {
+      "name": "Office Worker",
+      "local": "พนักงานออฟฟิศ",
+      "bare": false
+    },
+    {
+      "name": "Businessman",
+      "local": "นักธุรกิจ",
+      "bare": false
+    },
+    {
+      "name": "Customer",
+      "local": "ลูกค้า",
+      "bare": false
+    },
+    {
+      "name": "Passenger",
+      "local": "ผู้โดยสาร",
+      "bare": false
+    },
+    {
+      "name": "Station Attendant",
+      "local": "นายสถานี",
+      "bare": false
+    },
+    {
+      "name": "Homeless Man",
+      "local": "ชายไร้บ้าน",
+      "bare": false
+    },
+    {
+      "name": "Man",
+      "local": "ผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Woman",
+      "local": "ผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Old Man",
+      "local": "ชายชรา",
+      "bare": false
+    },
+    {
+      "name": "Old Woman",
+      "local": "หญิงชรา",
+      "bare": false
+    },
+    {
+      "name": "Boy",
+      "local": "เด็กชาย",
+      "bare": false
+    },
+    {
+      "name": "Girl",
+      "local": "เด็กหญิง",
+      "bare": false
+    },
+    {
+      "name": "Child",
+      "local": "เด็ก",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

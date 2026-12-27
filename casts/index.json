@@ -13,6 +13,16 @@
       "sha256": "ec8d20a55e1f354847434a1791f6db4782f40edf32d7f5cb6d7d73b1b4e1669e"
     },
     {
+      "game": "Assassin's Creed Shadows",
+      "file": "Assassin-s-Creed-Shadows.livex-cast.json",
+      "characters": 146,
+      "updated": "2026-12-27",
+      "revision": 1,
+      "gameIds": [],
+      "content": "c7e8e41e71671e71",
+      "sha256": "be8ce8d0341a30b0e90666e340c6eb18da0320c24a02688b21f18e3d3f4cdb8f"
+    },
+    {
       "game": "Call of Duty: Modern Warfare",
       "file": "Call-of-Duty-Modern-Warfare.livex-cast.json",
       "characters": 166,
@@ -71,6 +81,16 @@
       "gameIds": [],
       "content": "6ec58523c62d61b9",
       "sha256": "497b824fd6ce4910b3f633f15481df392b79e11d451d37bddd2ad4bdaf7c4af2"
+    },
+    {
+      "game": "Persona 5",
+      "file": "Persona-5.livex-cast.json",
+      "characters": 159,
+      "updated": "2026-12-27",
+      "revision": 1,
+      "gameIds": [],
+      "content": "7d1bd8c1d25a6a40",
+      "sha256": "7daec6f6831e8a279cb1c933a029faea85e56accbf806ee80cb2c569e1886d45"
     },
     {
       "game": "Ratchet & Clank: Rift Apart",
