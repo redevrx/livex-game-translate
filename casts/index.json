@@ -53,6 +53,16 @@
       "sha256": "a98c30c0a9a0b8b8ca968f5a9d9f5cb443c1b43df7668a767e8677e140c8091b"
     },
     {
+      "game": "EA SPORTS FC",
+      "file": "EA-SPORTS-FC.livex-cast.json",
+      "characters": 38,
+      "updated": "2026-12-29",
+      "revision": 1,
+      "gameIds": [],
+      "content": "057f2b5c56d84fcd",
+      "sha256": "6774beaaa7baee0ebf6c2f9b43b0f0a0c0882e762a502bf13759e6e5173fccad"
+    },
+    {
       "game": "Final Fantasy IX",
       "file": "Final-Fantasy-IX.livex-cast.json",
       "characters": 95,
@@ -111,6 +121,26 @@
       "gameIds": [],
       "content": "ac64d2af587198c2",
       "sha256": "7ae2cfa7994caee0b6cc777dfdd36a6892529286122e797eef04c2af7df31628"
+    },
+    {
+      "game": "Jurassic World Evolution 2",
+      "file": "Jurassic-World-Evolution-2.livex-cast.json",
+      "characters": 49,
+      "updated": "2026-12-29",
+      "revision": 1,
+      "gameIds": [],
+      "content": "b76625e55ddc5ea0",
+      "sha256": "4c945bf47b3b4d2d759bce5a9310133f9bb41b3bc300820e47f017b692c9ce0b"
+    },
+    {
+      "game": "Momodora: Reverie Under the Moonlight",
+      "file": "Momodora-Reverie-Under-the-Moonlight.livex-cast.json",
+      "characters": 42,
+      "updated": "2026-12-29",
+      "revision": 1,
+      "gameIds": [],
+      "content": "038e216bc7180238",
+      "sha256": "ddf2b30c410c209667d289bf46f2799889a60c7d742defe3cd96caa3d85d65fc"
     },
     {
       "game": "Persona 5",
@@ -173,6 +203,16 @@
       "sha256": "a831a7c5755c3cef06b73c1463b7e0291cf202d1eaef2ac01a47f143b4ec113b"
     },
     {
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "file": "The-Legend-of-Zelda-Ocarina-of-Time.livex-cast.json",
+      "characters": 131,
+      "updated": "2026-12-29",
+      "revision": 1,
+      "gameIds": [],
+      "content": "2446515d31b2843d",
+      "sha256": "76a5eb45153232c9cd55d56c8151eeaa55c3d906aa291d5e9d8afbf6ca9df713"
+    },
+    {
       "game": "The Witcher 3: Wild Hunt",
       "file": "The-Witcher-3-Wild-Hunt.livex-cast.json",
       "characters": 240,
@@ -181,6 +221,16 @@
       "gameIds": [],
       "content": "886b4c7d33e8a668",
       "sha256": "bd1a133023c16700a1e337937385f27ee90efcc466553db2ab5b79ff5f11b7b4"
+    },
+    {
+      "game": "Transformative Summer: Life with a TS Companion",
+      "file": "Transformative-Summer-Life-with-a-TS-Companion.livex-cast.json",
+      "characters": 26,
+      "updated": "2026-12-29",
+      "revision": 1,
+      "gameIds": [],
+      "content": "3eb5e5658a88d56a",
+      "sha256": "5a905e44b7b53cc54796c06fd1dfec150d4319daf7012b68d0f77c62ebf9d0cd"
     }
   ]
 }

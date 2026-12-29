@@ -1,0 +1,275 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Momodora: Reverie Under the Moonlight",
+  "members": [
+    {
+      "name": "Kaho Reinol",
+      "local": "คาโฮะ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Kaho"
+      ]
+    },
+    {
+      "name": "Cath",
+      "local": "แคธ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Askorn Muskell",
+      "local": "แอสคอร์น",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Askorn"
+      ]
+    },
+    {
+      "name": "Elisa Cotillard",
+      "local": "โคทิลลาร์ด",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Cotillard"
+      ]
+    },
+    {
+      "name": "Paramol",
+      "local": "พารามอล",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Eri",
+      "local": "เอริ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Princess Eri"
+      ]
+    },
+    {
+      "name": "Arthropod Demon Edea",
+      "local": "อีเดีย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Edea"
+      ]
+    },
+    {
+      "name": "Moka",
+      "local": "โมกะ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Lubella Dim",
+      "local": "ลูเบลลา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Lubella",
+        "Lubella, the Witch of Decay",
+        "Witch of Decay"
+      ]
+    },
+    {
+      "name": "Pardoner Fennel",
+      "local": "เฟนเนล",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Fennel"
+      ]
+    },
+    {
+      "name": "Heretical Arsonist",
+      "local": "นักวางเพลิงนอกรีต",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Archpriestess Choir",
+      "local": "คไวเออร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Choir"
+      ]
+    },
+    {
+      "name": "Duchess Lupiar",
+      "local": "ลูเปียร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Lupiar"
+      ]
+    },
+    {
+      "name": "Royal Huntress Magnolia",
+      "local": "แมกโนเลีย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Magnolia"
+      ]
+    },
+    {
+      "name": "The Owl",
+      "local": "มนุษย์นกฮูก",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Owl"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Accurst Queen of Karst",
+      "local": "ราชินีแห่งคาร์สต์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Queen of Karst",
+        "The Queen",
+        "Queen"
+      ]
+    },
+    {
+      "name": "Derelict Frida",
+      "local": "ฟรีดา",
+      "bare": false
+    },
+    {
+      "name": "Frida",
+      "local": "ฟรีดา",
+      "bare": false
+    },
+    {
+      "name": "Bunny Florist",
+      "local": "กระต่ายนักจัดดอกไม้",
+      "bare": false
+    },
+    {
+      "name": "Imp Girl",
+      "local": "เด็กหญิงอิมป์",
+      "bare": false
+    },
+    {
+      "name": "Bakman",
+      "local": "แบ็กแมน",
+      "bare": false
+    },
+    {
+      "name": "Priestess",
+      "local": "นักบวชหญิง",
+      "bare": false
+    },
+    {
+      "name": "Knight",
+      "local": "อัศวิน",
+      "bare": false
+    },
+    {
+      "name": "Witch",
+      "local": "แม่มด",
+      "bare": false
+    },
+    {
+      "name": "Imp",
+      "local": "อิมป์",
+      "bare": false
+    },
+    {
+      "name": "Soldier",
+      "local": "ทหาร",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Villager",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Citizen",
+      "local": "พลเมือง",
+      "bare": false
+    },
+    {
+      "name": "Spirit",
+      "local": "วิญญาณ",
+      "bare": false
+    },
+    {
+      "name": "Cat",
+      "local": "แมว",
+      "bare": false
+    },
+    {
+      "name": "Man",
+      "local": "ผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Woman",
+      "local": "ผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Old Man",
+      "local": "ชายชรา",
+      "bare": false
+    },
+    {
+      "name": "Old Woman",
+      "local": "หญิงชรา",
+      "bare": false
+    },
+    {
+      "name": "Boy",
+      "local": "เด็กชาย",
+      "bare": false
+    },
+    {
+      "name": "Girl",
+      "local": "เด็กหญิง",
+      "bare": false
+    },
+    {
+      "name": "Child",
+      "local": "เด็ก",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

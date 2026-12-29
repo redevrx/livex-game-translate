@@ -1,0 +1,149 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Transformative Summer: Life with a TS Companion",
+  "members": [
+    {
+      "name": "Akira",
+      "local": "อากิระ",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Akira-chan",
+        "Akira-kun"
+      ]
+    },
+    {
+      "name": "Protagonist",
+      "local": "ตัวเอก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "You",
+        "Player"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Doctor",
+      "local": "หมอ",
+      "bare": false
+    },
+    {
+      "name": "Nurse",
+      "local": "พยาบาล",
+      "bare": false
+    },
+    {
+      "name": "Manager",
+      "local": "ผู้จัดการร้าน",
+      "bare": false
+    },
+    {
+      "name": "Store Clerk",
+      "local": "พนักงานร้าน",
+      "bare": false
+    },
+    {
+      "name": "Clerk",
+      "local": "พนักงาน",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Maid",
+      "local": "สาวเมด",
+      "bare": false
+    },
+    {
+      "name": "Masseur",
+      "local": "หมอนวด",
+      "bare": false
+    },
+    {
+      "name": "Therapist",
+      "local": "นักบำบัด",
+      "bare": false
+    },
+    {
+      "name": "Esthetician",
+      "local": "พนักงานเสริมความงาม",
+      "bare": false
+    },
+    {
+      "name": "Customer",
+      "local": "ลูกค้า",
+      "bare": false
+    },
+    {
+      "name": "Molester",
+      "local": "คนโรคจิต",
+      "bare": false
+    },
+    {
+      "name": "Passenger",
+      "local": "ผู้โดยสาร",
+      "bare": false
+    },
+    {
+      "name": "Bathhouse Attendant",
+      "local": "พนักงานโรงอาบน้ำ",
+      "bare": false
+    },
+    {
+      "name": "Follower",
+      "local": "ผู้ติดตาม",
+      "bare": false
+    },
+    {
+      "name": "Passerby",
+      "local": "คนเดินผ่าน",
+      "bare": false
+    },
+    {
+      "name": "Man",
+      "local": "ผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Woman",
+      "local": "ผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Old Man",
+      "local": "ชายชรา",
+      "bare": false
+    },
+    {
+      "name": "Old Woman",
+      "local": "หญิงชรา",
+      "bare": false
+    },
+    {
+      "name": "Boy",
+      "local": "เด็กชาย",
+      "bare": false
+    },
+    {
+      "name": "Girl",
+      "local": "เด็กหญิง",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

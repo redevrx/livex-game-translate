@@ -1,0 +1,210 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "EA SPORTS FC",
+  "members": [
+    {
+      "name": "Derek Rae",
+      "local": "เดเร็ก เร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Stewart Robson",
+      "local": "สจ๊วต ร็อบสัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Guy Mowbray",
+      "local": "กาย โมว์เบรย์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sue Smith",
+      "local": "ซู สมิธ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Alex Scott",
+      "local": "อเล็กซ์ สก็อตต์",
+      "gender": "Female",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Fernando Palomo",
+      "local": "เฟอร์นันโด ปาโลโม",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "John Motson",
+      "local": "จอห์น มอตสัน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Motty"
+      ]
+    },
+    {
+      "name": "Fabrizio Romano",
+      "local": "ฟาบริซิโอ โรมาโน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Commentator",
+      "local": "ผู้บรรยาย",
+      "bare": false
+    },
+    {
+      "name": "Co-Commentator",
+      "local": "ผู้บรรยายร่วม",
+      "bare": false
+    },
+    {
+      "name": "Analyst",
+      "local": "นักวิเคราะห์",
+      "bare": false
+    },
+    {
+      "name": "Pundit",
+      "local": "กูรูลูกหนัง",
+      "bare": false
+    },
+    {
+      "name": "Reporter",
+      "local": "ผู้สื่อข่าว",
+      "bare": false
+    },
+    {
+      "name": "Journalist",
+      "local": "นักข่าว",
+      "bare": false
+    },
+    {
+      "name": "Interviewer",
+      "local": "ผู้สัมภาษณ์",
+      "bare": false
+    },
+    {
+      "name": "Presenter",
+      "local": "พิธีกร",
+      "bare": false
+    },
+    {
+      "name": "Announcer",
+      "local": "ผู้ประกาศ",
+      "bare": false
+    },
+    {
+      "name": "Stadium Announcer",
+      "local": "โฆษกสนาม",
+      "bare": false
+    },
+    {
+      "name": "Manager",
+      "local": "ผู้จัดการทีม",
+      "bare": false
+    },
+    {
+      "name": "Assistant Manager",
+      "local": "ผู้ช่วยผู้จัดการทีม",
+      "bare": false
+    },
+    {
+      "name": "Head Coach",
+      "local": "หัวหน้าผู้ฝึกสอน",
+      "bare": false
+    },
+    {
+      "name": "Coach",
+      "local": "โค้ช",
+      "bare": false
+    },
+    {
+      "name": "Youth Coach",
+      "local": "โค้ชเยาวชน",
+      "bare": false
+    },
+    {
+      "name": "Director of Football",
+      "local": "ผู้อำนวยการฟุตบอล",
+      "bare": false
+    },
+    {
+      "name": "Sporting Director",
+      "local": "ผู้อำนวยการกีฬา",
+      "bare": false
+    },
+    {
+      "name": "Scout",
+      "local": "แมวมอง",
+      "bare": false
+    },
+    {
+      "name": "Agent",
+      "local": "เอเยนต์",
+      "bare": false
+    },
+    {
+      "name": "Player Agent",
+      "local": "เอเยนต์นักเตะ",
+      "bare": false
+    },
+    {
+      "name": "Club Representative",
+      "local": "ตัวแทนสโมสร",
+      "bare": false
+    },
+    {
+      "name": "Chairman",
+      "local": "ประธานสโมสร",
+      "bare": false
+    },
+    {
+      "name": "Board",
+      "local": "บอร์ดบริหาร",
+      "bare": false
+    },
+    {
+      "name": "Player",
+      "local": "นักเตะ",
+      "bare": false
+    },
+    {
+      "name": "Captain",
+      "local": "กัปตันทีม",
+      "bare": false
+    },
+    {
+      "name": "Goalkeeper",
+      "local": "ผู้รักษาประตู",
+      "bare": false
+    },
+    {
+      "name": "Referee",
+      "local": "ผู้ตัดสิน",
+      "bare": false
+    },
+    {
+      "name": "Fan",
+      "local": "แฟนบอล",
+      "bare": false
+    },
+    {
+      "name": "Supporter",
+      "local": "กองเชียร์",
+      "bare": false
+    },
+    {
+      "name": "Crowd",
+      "local": "เสียงเชียร์",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

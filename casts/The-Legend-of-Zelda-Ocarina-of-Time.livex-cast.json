@@ -1,0 +1,902 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "The Legend of Zelda: Ocarina of Time",
+  "members": [
+    {
+      "name": "Link",
+      "local": "ลิงก์",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Young Link",
+        "Hero of Time"
+      ]
+    },
+    {
+      "name": "Navi",
+      "local": "นาวี",
+      "gender": "Female",
+      "age": "Teen"
+    },
+    {
+      "name": "Princess Zelda",
+      "local": "เจ้าหญิงเซลด้า",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Zelda"
+      ]
+    },
+    {
+      "name": "Sheik",
+      "local": "ชีค",
+      "gender": "Male",
+      "age": "Teen"
+    },
+    {
+      "name": "Ganondorf",
+      "local": "กานอนดอร์ฟ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ganon",
+        "King of Evil",
+        "Great King of Evil",
+        "Great Demon King",
+        "Ganondorf Dragmire"
+      ]
+    },
+    {
+      "name": "Rauru",
+      "local": "ราอูรู",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Sage of Light"
+      ]
+    },
+    {
+      "name": "Kaepora Gaebora",
+      "local": "เคโปรา เกโบรา",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Saria",
+      "local": "ซาเรีย",
+      "gender": "Female",
+      "age": "Child",
+      "aliases": [
+        "Sage of Forest",
+        "Sage of the Forest"
+      ]
+    },
+    {
+      "name": "Darunia",
+      "local": "ดารูเนีย",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Chief Darunia",
+        "Goron Chief",
+        "Sage of Fire"
+      ]
+    },
+    {
+      "name": "Princess Ruto",
+      "local": "เจ้าหญิงรูโตะ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Ruto",
+        "Sage of Water"
+      ]
+    },
+    {
+      "name": "Impa",
+      "local": "อิมปา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Sage of Shadow"
+      ]
+    },
+    {
+      "name": "Nabooru",
+      "local": "นาโบรู",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Sage of Spirit"
+      ]
+    },
+    {
+      "name": "Great Deku Tree",
+      "local": "ต้นไม้ใหญ่เดกุ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "The Great Deku Tree",
+        "Deku Tree"
+      ]
+    },
+    {
+      "name": "Deku Tree Sprout",
+      "local": "หน่อต้นไม้เดกุ",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "The Deku Tree Sprout"
+      ]
+    },
+    {
+      "name": "Mido",
+      "local": "มิโด",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Fado",
+      "local": "ฟาโด",
+      "gender": "Female",
+      "age": "Child"
+    },
+    {
+      "name": "Skull Kid",
+      "local": "สคัลคิด",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Malon",
+      "local": "มาลอน",
+      "gender": "Female",
+      "age": "Teen"
+    },
+    {
+      "name": "Talon",
+      "local": "ทาลอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ingo",
+      "local": "อินโก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "King of Hyrule",
+      "local": "ราชาแห่งไฮรูล",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Happy Mask Shopkeeper",
+      "local": "พ่อค้าหน้ากาก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Happy Mask Salesman",
+        "Mask Salesman"
+      ]
+    },
+    {
+      "name": "Bombchu Bowling Alley Attendant",
+      "local": "พนักงานโบว์ลิงบอมบ์ชู",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Bombchu Bowling Alley Operator"
+      ]
+    },
+    {
+      "name": "Bombchu Shopkeeper",
+      "local": "เจ้าของร้านบอมบ์ชู",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Bombchu Shop Owner"
+      ]
+    },
+    {
+      "name": "Bazaar Owner",
+      "local": "เจ้าของร้านตลาดนัด",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Potion Shopkeeper",
+      "local": "เจ้าของร้านยา",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Medicine Shop Owner"
+      ]
+    },
+    {
+      "name": "Treasure-Chest Shopkeeper",
+      "local": "เจ้าของร้านหีบสมบัติ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Shooting-Gallery Operator",
+      "local": "เจ้าของร้านยิงเป้า",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Shooting Gallery Owner"
+      ]
+    },
+    {
+      "name": "Pooch Lady",
+      "local": "หญิงเจ้าของสุนัข",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Dog Lady"
+      ]
+    },
+    {
+      "name": "Dampé",
+      "local": "แดมเป้",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Dampe",
+        "Gravekeeper",
+        "Gravekeeper Dampé"
+      ]
+    },
+    {
+      "name": "Graveyard Boy",
+      "local": "เด็กชายในสุสาน",
+      "gender": "Male",
+      "age": "Child"
+    },
+    {
+      "name": "Music Man",
+      "local": "คนเล่นหีบเพลง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Guru-Guru",
+        "Windmill Man",
+        "Phonogram Man"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Cucco Lady",
+      "local": "หญิงเลี้ยงไก่",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Granny",
+      "local": "คุณยายร้านยา",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Old Hag",
+        "Potion Shop Granny"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Running Man",
+      "local": "นักวิ่ง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Marathon Man"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Man on a Roof",
+      "local": "ชายบนหลังคา",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Death Mountain Trail Gatekeeper",
+      "local": "ยามเฝ้าประตูทางขึ้นภูเขาเดธ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Cursed Rich Man",
+      "local": "เศรษฐีต้องคำสาป",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Cursed Man"
+      ]
+    },
+    {
+      "name": "Poe Collector",
+      "local": "คนสะสมวิญญาณ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Poe Salesman"
+      ]
+    },
+    {
+      "name": "Master Craftsman",
+      "local": "หัวหน้าช่างไม้",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mutoh",
+        "Boss Carpenter",
+        "Carpenters' Boss"
+      ]
+    },
+    {
+      "name": "Master Craftsman's Son",
+      "local": "ลูกชายหัวหน้าช่างไม้",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Ichiro",
+      "local": "อิจิโร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Jiro",
+      "local": "จิโร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Saburo",
+      "local": "ซาบุโร",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sabooro"
+      ]
+    },
+    {
+      "name": "Shiro",
+      "local": "ชิโร",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sharp",
+      "local": "ชาร์ป",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Sharp the Elder"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Flat",
+      "local": "แฟลต",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Flat the Younger"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Link (Goron)",
+      "local": "ลิงก์ (โกรอน)",
+      "gender": "Male",
+      "age": "Child",
+      "aliases": [
+        "Darunia's Son",
+        "Goron Link"
+      ]
+    },
+    {
+      "name": "Biggoron",
+      "local": "บิ๊กโกรอน",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Medigoron",
+      "local": "เมดิโกรอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Hot Rodder Goron",
+      "local": "โกรอนนักซิ่ง",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "King Zora",
+      "local": "ราชาโซรา",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "King Zora De Bon XVI",
+        "King Zora XVI",
+        "King of the Zora"
+      ]
+    },
+    {
+      "name": "Lord Jabu-Jabu",
+      "local": "จาบู-จาบู",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Jabu-Jabu"
+      ]
+    },
+    {
+      "name": "Bean Seller",
+      "local": "คนขายถั่ววิเศษ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Magic Bean Seller"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Lake Scientist",
+      "local": "นักวิทยาศาสตร์ริมทะเลสาบ",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Lakeside Scientist"
+      ]
+    },
+    {
+      "name": "Fishing-Pond Man",
+      "local": "เจ้าของบ่อตกปลา",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Fishing Pond Owner",
+        "Fishing Hole Man",
+        "Pond Owner"
+      ]
+    },
+    {
+      "name": "Pierre",
+      "local": "ปิแอร์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Bonooru",
+      "local": "โบนูรู",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Carpet-Riding Merchant",
+      "local": "พ่อค้าพรมวิเศษ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Carpet Merchant"
+      ]
+    },
+    {
+      "name": "Nabooru's Second-in-Command",
+      "local": "รองหัวหน้าเกรูโด",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Gerudo Captain",
+        "Gerudo Leader"
+      ]
+    },
+    {
+      "name": "Horseback-Archery Attendant",
+      "local": "ผู้ดูแลสนามยิงธนูบนหลังม้า",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Proving-Grounds Attendant",
+      "local": "ผู้ดูแลลานทดสอบเกรูโด",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Din",
+      "local": "ดิน",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Goddess of Power"
+      ]
+    },
+    {
+      "name": "Nayru",
+      "local": "เนย์รู",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Goddess of Wisdom"
+      ]
+    },
+    {
+      "name": "Farore",
+      "local": "ฟาโรเร",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Goddess of Courage"
+      ]
+    },
+    {
+      "name": "Great Fairy",
+      "local": "มหาภูต",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Great Fairy of Power",
+        "Great Fairy of Wisdom",
+        "Great Fairy of Courage",
+        "Great Fairy of Magic"
+      ]
+    },
+    {
+      "name": "Koume",
+      "local": "โคอุเมะ",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "Kotake",
+      "local": "โคทาเกะ",
+      "gender": "Female",
+      "age": "Elder"
+    },
+    {
+      "name": "Twinrova",
+      "local": "ทวินโรวา",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Sorceress Sisters"
+      ]
+    },
+    {
+      "name": "Meg",
+      "local": "เม็ก",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Joelle",
+      "local": "โจเอล",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Jo"
+      ]
+    },
+    {
+      "name": "Beth",
+      "local": "เบธ",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Amy",
+      "local": "เอมี",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Queen Gohma",
+      "local": "ราชินีโกห์มา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Gohma"
+      ]
+    },
+    {
+      "name": "King Dodongo",
+      "local": "ราชาโดดองโก",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Phantom Ganon",
+      "local": "แฟนทอมกานอน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dark Link",
+      "local": "ดาร์กลิงก์",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Shadow Link"
+      ]
+    },
+    {
+      "name": "Barinade",
+      "local": "บาริเนด",
+      "bare": false
+    },
+    {
+      "name": "Volvagia",
+      "local": "วอลวาเกีย",
+      "bare": false
+    },
+    {
+      "name": "Morpha",
+      "local": "มอร์ฟา",
+      "bare": false
+    },
+    {
+      "name": "Bongo Bongo",
+      "local": "บองโก บองโก",
+      "bare": false
+    },
+    {
+      "name": "Phantom Guide",
+      "local": "ภูตนำทาง",
+      "bare": false
+    },
+    {
+      "name": "Gossip Stone",
+      "local": "ศิลากระซิบ",
+      "bare": false
+    },
+    {
+      "name": "Fairy Thought",
+      "local": "เสียงกระซิบแห่งภูต",
+      "bare": false
+    },
+    {
+      "name": "Know-It-All Brother",
+      "local": "พี่น้องรอบรู้",
+      "bare": false
+    },
+    {
+      "name": "Cursed First Son",
+      "local": "ลูกชายคนโตต้องคำสาป",
+      "bare": false
+    },
+    {
+      "name": "Cursed Second Son",
+      "local": "ลูกชายคนรองต้องคำสาป",
+      "bare": false
+    },
+    {
+      "name": "Cursed Third Son",
+      "local": "ลูกชายคนที่สามต้องคำสาป",
+      "bare": false
+    },
+    {
+      "name": "Cursed Fourth Son",
+      "local": "ลูกชายคนที่สี่ต้องคำสาป",
+      "bare": false
+    },
+    {
+      "name": "Cursed Fifth Son",
+      "local": "ลูกชายคนเล็กต้องคำสาป",
+      "bare": false
+    },
+    {
+      "name": "Dancing Couple",
+      "local": "คู่รักเต้นรำ",
+      "bare": false
+    },
+    {
+      "name": "Twin Jugglers",
+      "local": "แฝดนักโยนของ",
+      "bare": false
+    },
+    {
+      "name": "Bearded Guy",
+      "local": "ชายมีเครา",
+      "bare": false
+    },
+    {
+      "name": "Buyer",
+      "local": "ผู้ซื้อ",
+      "bare": false
+    },
+    {
+      "name": "Kokiri",
+      "local": "ชาวโคคิริ",
+      "bare": false
+    },
+    {
+      "name": "Goron",
+      "local": "ชาวโกรอน",
+      "bare": false
+    },
+    {
+      "name": "Zora",
+      "local": "ชาวโซรา",
+      "bare": false
+    },
+    {
+      "name": "Gerudo",
+      "local": "ชาวเกรูโด",
+      "bare": false
+    },
+    {
+      "name": "Gerudo Guard",
+      "local": "ทหารยามเกรูโด",
+      "bare": false
+    },
+    {
+      "name": "Gerudo Soldier",
+      "local": "ทหารเกรูโด",
+      "bare": false
+    },
+    {
+      "name": "Gerudo Warrior",
+      "local": "นักรบเกรูโด",
+      "bare": false
+    },
+    {
+      "name": "Gerudo Thief",
+      "local": "โจรเกรูโด",
+      "bare": false
+    },
+    {
+      "name": "Sheikah",
+      "local": "ชาวชีคาห์",
+      "bare": false
+    },
+    {
+      "name": "Hylian",
+      "local": "ชาวไฮเลียน",
+      "bare": false
+    },
+    {
+      "name": "Hylian Knight",
+      "local": "อัศวินไฮเลียน",
+      "bare": false
+    },
+    {
+      "name": "Royal Guard",
+      "local": "ทหารองครักษ์หลวง",
+      "bare": false
+    },
+    {
+      "name": "Castle Guard",
+      "local": "ทหารยามปราสาท",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ทหารยาม",
+      "bare": false
+    },
+    {
+      "name": "Soldier",
+      "local": "ทหาร",
+      "bare": false
+    },
+    {
+      "name": "Fairy",
+      "local": "ภูตน้อย",
+      "bare": false
+    },
+    {
+      "name": "Deku Scrub",
+      "local": "เดกุสครับ",
+      "bare": false
+    },
+    {
+      "name": "Business Scrub",
+      "local": "เดกุพ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Carpenter",
+      "local": "ช่างไม้",
+      "bare": false
+    },
+    {
+      "name": "Shop Owner",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Beggar",
+      "local": "ขอทาน",
+      "bare": false
+    },
+    {
+      "name": "Villager",
+      "local": "ชาวบ้าน",
+      "bare": false
+    },
+    {
+      "name": "Townsperson",
+      "local": "ชาวเมือง",
+      "bare": false
+    },
+    {
+      "name": "Owl",
+      "local": "นกฮูก",
+      "bare": false
+    },
+    {
+      "name": "Frog",
+      "local": "กบ",
+      "bare": false
+    },
+    {
+      "name": "Ghost",
+      "local": "วิญญาณ",
+      "bare": false
+    },
+    {
+      "name": "Man",
+      "local": "ผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Woman",
+      "local": "ผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Old Man",
+      "local": "ชายชรา",
+      "bare": false
+    },
+    {
+      "name": "Old Woman",
+      "local": "หญิงชรา",
+      "bare": false
+    },
+    {
+      "name": "Boy",
+      "local": "เด็กชาย",
+      "bare": false
+    },
+    {
+      "name": "Girl",
+      "local": "เด็กหญิง",
+      "bare": false
+    },
+    {
+      "name": "Child",
+      "local": "เด็ก",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

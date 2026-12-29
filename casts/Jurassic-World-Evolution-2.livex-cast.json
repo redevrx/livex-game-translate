@@ -1,0 +1,353 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Jurassic World Evolution 2",
+  "members": [
+    {
+      "name": "Claire Dearing",
+      "local": "แคลร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Claire",
+        "Dearing"
+      ]
+    },
+    {
+      "name": "Owen Grady",
+      "local": "โอเวน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Owen",
+        "Grady"
+      ]
+    },
+    {
+      "name": "Dr. Ian Malcolm",
+      "local": "ดร. เอียน มัลคอล์ม",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Ian Malcolm",
+        "Ian",
+        "Malcolm"
+      ]
+    },
+    {
+      "name": "Cabot Finch",
+      "local": "คาบอต ฟินช์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Cabot",
+        "Finch"
+      ]
+    },
+    {
+      "name": "Lily Halford",
+      "local": "ลิลลี่ ฮาล์ฟฟอร์ด",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Lily",
+        "Halford"
+      ]
+    },
+    {
+      "name": "Dr. Henry Wu",
+      "local": "ดร. เฮนรี วู",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Henry Wu",
+        "Wu"
+      ]
+    },
+    {
+      "name": "Dr. Kajal Dua",
+      "local": "ดร. คาจาล ดัว",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Dr. Dua",
+        "Kajal Dua",
+        "Dua"
+      ]
+    },
+    {
+      "name": "George Lambert",
+      "local": "จอร์จ แลมเบิร์ต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Lambert"
+      ]
+    },
+    {
+      "name": "Isaac Clement",
+      "local": "ไอแซก คลีเมนต์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Isaac",
+        "Clement"
+      ]
+    },
+    {
+      "name": "John Hammond",
+      "local": "จอห์น แฮมมอนด์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Hammond"
+      ]
+    },
+    {
+      "name": "Simon Masrani",
+      "local": "ไซมอน มาสรานี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Masrani",
+        "Mr. Masrani"
+      ]
+    },
+    {
+      "name": "Ron Thompson",
+      "local": "รอน ทอมป์สัน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ron",
+        "Thompson"
+      ]
+    },
+    {
+      "name": "Dr. Alan Grant",
+      "local": "ดร. อลัน แกรนต์",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Alan Grant",
+        "Alan",
+        "Grant"
+      ]
+    },
+    {
+      "name": "Dr. Ellie Sattler",
+      "local": "ดร. เอลลี แซตต์เลอร์",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ellie Sattler",
+        "Ellie",
+        "Sattler"
+      ]
+    },
+    {
+      "name": "Lewis Dodgson",
+      "local": "ลูอิส ดอดจ์สัน",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Dodgson",
+        "Dr. Lewis Dodgson"
+      ]
+    },
+    {
+      "name": "Ramsay Cole",
+      "local": "แรมซีย์ โคล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ramsay",
+        "Cole",
+        "Ramsey Cole"
+      ]
+    },
+    {
+      "name": "Kayla Watts",
+      "local": "เคย์ลา วัตต์ส",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Kayla",
+        "Watts"
+      ]
+    },
+    {
+      "name": "Soyona Santos",
+      "local": "โซโยนา ซานโตส",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Soyona",
+        "Santos"
+      ]
+    },
+    {
+      "name": "Barry Sembène",
+      "local": "แบร์รี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Barry Sembene",
+        "Barry",
+        "Sembène",
+        "Sembene"
+      ]
+    },
+    {
+      "name": "AI",
+      "local": "ระบบ AI",
+      "bare": false
+    },
+    {
+      "name": "Ranger",
+      "local": "เจ้าหน้าที่เรนเจอร์",
+      "bare": false
+    },
+    {
+      "name": "Ranger Driver",
+      "local": "คนขับรถเรนเจอร์",
+      "bare": false
+    },
+    {
+      "name": "Ranger Team",
+      "local": "ทีมเรนเจอร์",
+      "bare": false
+    },
+    {
+      "name": "Capture Team",
+      "local": "ทีมจับไดโนเสาร์",
+      "bare": false
+    },
+    {
+      "name": "Capture Team Pilot",
+      "local": "นักบินทีมจับไดโนเสาร์",
+      "bare": false
+    },
+    {
+      "name": "MVU",
+      "local": "หน่วยสัตวแพทย์เคลื่อนที่",
+      "bare": false
+    },
+    {
+      "name": "MVU Driver",
+      "local": "คนขับรถหน่วยสัตวแพทย์",
+      "bare": false
+    },
+    {
+      "name": "Transport Crane Team",
+      "local": "ทีมเครนขนย้าย",
+      "bare": false
+    },
+    {
+      "name": "Transport Crane Pilot",
+      "local": "นักบินขนย้าย",
+      "bare": false
+    },
+    {
+      "name": "Radio Presenter",
+      "local": "ผู้จัดรายการวิทยุ",
+      "bare": false
+    },
+    {
+      "name": "Tour Guide",
+      "local": "ไกด์นำเที่ยว",
+      "bare": false
+    },
+    {
+      "name": "Jurassic Park Tour Guide",
+      "local": "ไกด์นำเที่ยวจูราสสิกพาร์ก",
+      "bare": false
+    },
+    {
+      "name": "Scientist",
+      "local": "นักวิทยาศาสตร์",
+      "bare": false
+    },
+    {
+      "name": "Pilot",
+      "local": "นักบิน",
+      "bare": false
+    },
+    {
+      "name": "Helicopter Pilot",
+      "local": "นักบินเฮลิคอปเตอร์",
+      "bare": false
+    },
+    {
+      "name": "Driver",
+      "local": "คนขับรถ",
+      "bare": false
+    },
+    {
+      "name": "Security",
+      "local": "เจ้าหน้าที่รักษาความปลอดภัย",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ยามรักษาการณ์",
+      "bare": false
+    },
+    {
+      "name": "Technician",
+      "local": "ช่างเทคนิค",
+      "bare": false
+    },
+    {
+      "name": "Operator",
+      "local": "เจ้าหน้าที่สื่อสาร",
+      "bare": false
+    },
+    {
+      "name": "Dispatch",
+      "local": "ศูนย์วิทยุ",
+      "bare": false
+    },
+    {
+      "name": "Control",
+      "local": "ศูนย์ควบคุม",
+      "bare": false
+    },
+    {
+      "name": "Announcer",
+      "local": "ผู้ประกาศ",
+      "bare": false
+    },
+    {
+      "name": "PA System",
+      "local": "เสียงประกาศตามสาย",
+      "bare": false
+    },
+    {
+      "name": "Guest",
+      "local": "แขกผู้เข้าชม",
+      "bare": false
+    },
+    {
+      "name": "Visitor",
+      "local": "ผู้เข้าชม",
+      "bare": false
+    },
+    {
+      "name": "Staff",
+      "local": "เจ้าหน้าที่",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}
