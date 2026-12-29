@@ -2,39 +2,39 @@
   "packages": [
     {
       "brand": "AndroidTv",
-      "version": "1.0.5",
-      "build": 6,
-      "file": "livex-tv-1.0.5-6.apk",
-      "size": 49459486,
-      "sha256": "84e1ef42a66ddd60b0dc96dd9bd2dec4d511ee61de0ee5be8894f8bbc991fe4d",
+      "version": "1.0.9",
+      "build": 9,
+      "file": "livex-tv-1.0.9-9.apk",
+      "size": 49837040,
+      "sha256": "744bed79d9a58d9415a60a2e365410e9c1588631b3b73b3c4d138be5253b89b7",
       "appId": "com.redev.rx.livex.tv",
       "protocol": 1,
       "minProtocol": 1,
-      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.5/livex-tv-1.0.5-6.apk"
+      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.9/livex-tv-1.0.9-9.apk"
     },
     {
       "brand": "LgWebOs",
-      "version": "1.0.5",
-      "build": 6,
-      "file": "livex-tv-1.0.5-6.ipk",
-      "size": 497656,
-      "sha256": "2ff76b691765f0fb53c979a6b32c045b8fc73b12e8f9c897a9ff82d02048d8c1",
+      "version": "1.0.9",
+      "build": 9,
+      "file": "livex-tv-1.0.9-9.ipk",
+      "size": 772450,
+      "sha256": "aa7d1eda38b78aa13fd8726ff00ad615e943f9e24b00b77a90b4bc4f6892f9d1",
       "appId": "com.redev.rx.livex.tv",
       "protocol": 1,
       "minProtocol": 1,
-      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.5/livex-tv-1.0.5-6.ipk"
+      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.9/livex-tv-1.0.9-9.ipk"
     },
     {
       "brand": "SamsungTizen",
-      "version": "1.0.5",
-      "build": 6,
-      "file": "livex-tv-1.0.5-6.wgt",
-      "size": 500676,
-      "sha256": "1c366be0022dc6f250e367532b7a6299df25a259ea1d9b9a4627fe999ba28823",
+      "version": "1.0.9",
+      "build": 9,
+      "file": "livex-tv-1.0.9-9.wgt",
+      "size": 785096,
+      "sha256": "a709f47b6771cc829b28ed7066f0a4459ec0c15eed21f09e4fae79e002048461",
       "appId": "LiveXTv001.LiveX",
       "protocol": 1,
       "minProtocol": 1,
-      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.5/livex-tv-1.0.5-6.wgt"
+      "url": "https://github.com/redevrx/livex-game-translate/releases/download/v1.0.9/livex-tv-1.0.9-9.wgt"
     }
   ]
 }

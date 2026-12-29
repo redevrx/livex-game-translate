@@ -21,38 +21,38 @@
       }
     },
     "macos": {
-      "version": "1.0.5",
-      "build": 6,
+      "version": "1.0.9",
+      "build": 9,
       "minBuild": 0,
       "url": "https://redevrx.github.io/livex-game-translate/",
       "notes": {
-        "th": "LiveX Pass สมัครในแอปได้ สร้างเฟรมเพิ่ม (ทดลอง) ภาพ Remote Play และการ์ดแคปเจอร์ลื่นขึ้น",
-        "en": "LiveX Pass in the app, frame generation (experimental), steadier Remote Play and capture card picture"
+        "th": "แปลทั้งจอพร้อมเลือกพื้นหลังสีดำ สีตามเกม หรือไล่สีตามเกม และแสดงคำแปลบน TV ที่จับคู่ไว้",
+        "en": "Translate the full screen with black, sampled game colors, or gradients. Show the translations on a paired TV."
       }
     },
     "windows": {
-      "version": "1.0.5",
-      "build": 6,
+      "version": "1.0.9",
+      "build": 9,
       "minBuild": 0,
       "url": "https://redevrx.github.io/livex-game-translate/",
       "notes": {
-        "th": "ปรับการจับข้อความและจังหวะพากย์ ลดการอ่านซ้ำ ปรับขนาดซับได้เล็กถึง 50% รวมถึงบนทีวี และปรับการขยายภาพบนมือถือ",
-        "en": "Improved OCR and voice timing, reduced repeat readings, added 50% subtitle sizing including TV, and tuned mobile upscaling."
+        "th": "แปลทั้งจอพร้อมเลือกพื้นหลังสีดำ สีตามเกม หรือไล่สีตามเกม และแสดงคำแปลบน TV ที่จับคู่ไว้",
+        "en": "Translate the full screen with black, sampled game colors, or gradients. Show the translations on a paired TV."
       }
     },
     "androidtv": {
-      "version": "1.0.5",
-      "build": 6,
+      "version": "1.0.9",
+      "build": 9,
       "minBuild": 0
     },
     "webos": {
-      "version": "1.0.5",
-      "build": 6,
+      "version": "1.0.9",
+      "build": 9,
       "minBuild": 0
     },
     "tizen": {
-      "version": "1.0.5",
-      "build": 6,
+      "version": "1.0.9",
+      "build": 9,
       "minBuild": 0
     }
   }
