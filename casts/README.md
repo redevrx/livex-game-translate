@@ -26,9 +26,11 @@
 | Ratchet & Clank: Rift Apart | 54 | 1 | 2026-12-16 | [Ratchet-Clank-Rift-Apart.livex-cast.json](Ratchet-Clank-Rift-Apart.livex-cast.json) |
 | Red Dead Redemption 2 | 209 | 1 | 2026-12-07 | [Red-Dead-Redemption-2.livex-cast.json](Red-Dead-Redemption-2.livex-cast.json) |
 | Resident Evil 4 | 63 | 1 | 2026-12-27 | [Resident-Evil-4.livex-cast.json](Resident-Evil-4.livex-cast.json) |
+| Sleeping Dogs | 97 | 1 | 2027-01-02 | [Sleeping-Dogs.livex-cast.json](Sleeping-Dogs.livex-cast.json) |
 | Stardew Valley | 85 | 1 | 2026-12-27 | [Stardew-Valley.livex-cast.json](Stardew-Valley.livex-cast.json) |
 | Take Me To The Dungeon!! | 25 | 1 | 2026-12-23 | [Take-Me-To-The-Dungeon.livex-cast.json](Take-Me-To-The-Dungeon.livex-cast.json) |
 | The Legend of Zelda: Ocarina of Time | 131 | 1 | 2026-12-29 | [The-Legend-of-Zelda-Ocarina-of-Time.livex-cast.json](The-Legend-of-Zelda-Ocarina-of-Time.livex-cast.json) |
+| The Prince of Tennis Sweet School Festival ~♡-40 and more...~ | 67 | 1 | 2027-01-02 | [The-Prince-of-Tennis-Sweet-School-Festival-40-and-more.livex-cast.json](The-Prince-of-Tennis-Sweet-School-Festival-40-and-more.livex-cast.json) |
 | The Witcher 3: Wild Hunt | 240 | 1 | 2026-12-10 | [The-Witcher-3-Wild-Hunt.livex-cast.json](The-Witcher-3-Wild-Hunt.livex-cast.json) |
 | Transformative Summer: Life with a TS Companion | 26 | 1 | 2026-12-29 | [Transformative-Summer-Life-with-a-TS-Companion.livex-cast.json](Transformative-Summer-Life-with-a-TS-Companion.livex-cast.json) |
 

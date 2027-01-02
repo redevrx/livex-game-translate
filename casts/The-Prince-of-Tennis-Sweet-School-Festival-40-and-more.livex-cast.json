@@ -1,0 +1,653 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "The Prince of Tennis Sweet School Festival ~♡-40 and more...~",
+  "members": [
+    {
+      "name": "Shizuka Hirose",
+      "local": "ชิซึกะ",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Shizuka",
+        "Hirose",
+        "Hirose Shizuka",
+        "Protagonist",
+        "Heroine"
+      ]
+    },
+    {
+      "name": "Ryoma Echizen",
+      "local": "เรียวมะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Ryoma",
+        "Echizen",
+        "Echizen Ryoma"
+      ]
+    },
+    {
+      "name": "Kunimitsu Tezuka",
+      "local": "เท็ตสึกะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Tezuka",
+        "Kunimitsu",
+        "Tezuka Kunimitsu"
+      ]
+    },
+    {
+      "name": "Shuichiroh Oishi",
+      "local": "โออิชิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Shuichiro Oishi",
+        "Oishi",
+        "Shuichiroh",
+        "Shuichiro",
+        "Oishi Shuichiroh"
+      ]
+    },
+    {
+      "name": "Syusuke Fuji",
+      "local": "ฟูจิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Shusuke Fuji",
+        "Fuji",
+        "Syusuke",
+        "Shusuke",
+        "Fuji Syusuke"
+      ]
+    },
+    {
+      "name": "Eiji Kikumaru",
+      "local": "คิคุมารุ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Eiji",
+        "Kikumaru",
+        "Kikumaru Eiji"
+      ]
+    },
+    {
+      "name": "Sadaharu Inui",
+      "local": "อินุอิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Inui",
+        "Sadaharu",
+        "Inui Sadaharu"
+      ]
+    },
+    {
+      "name": "Takashi Kawamura",
+      "local": "คาวามุระ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Kawamura",
+        "Takashi",
+        "Taka",
+        "Kawamura Takashi"
+      ]
+    },
+    {
+      "name": "Takeshi Momoshiro",
+      "local": "โมโมชิโระ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Momoshiro",
+        "Momo",
+        "Takeshi",
+        "Momoshiro Takeshi"
+      ]
+    },
+    {
+      "name": "Kaoru Kaidoh",
+      "local": "ไคโด",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Kaoru Kaido",
+        "Kaidoh",
+        "Kaido",
+        "Kaoru",
+        "Kaidoh Kaoru"
+      ]
+    },
+    {
+      "name": "Keigo Atobe",
+      "local": "อาโตเบะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Atobe",
+        "Keigo",
+        "Atobe Keigo"
+      ]
+    },
+    {
+      "name": "Yushi Oshitari",
+      "local": "โอชิทาริ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Oshitari",
+        "Yushi",
+        "Yuushi",
+        "Oshitari Yushi"
+      ]
+    },
+    {
+      "name": "Gakuto Mukahi",
+      "local": "มุคาฮิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Mukahi",
+        "Gakuto",
+        "Mukahi Gakuto"
+      ]
+    },
+    {
+      "name": "Ryoh Shishido",
+      "local": "ชิชิโดะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Ryo Shishido",
+        "Shishido",
+        "Ryoh",
+        "Ryo",
+        "Shishido Ryoh"
+      ]
+    },
+    {
+      "name": "Chotaroh Otori",
+      "local": "โอโทริ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Chotaro Otori",
+        "Otori",
+        "Ohtori",
+        "Chotaroh",
+        "Chotaro"
+      ]
+    },
+    {
+      "name": "Jiroh Akutagawa",
+      "local": "จิโร่",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Jiro Akutagawa",
+        "Akutagawa",
+        "Jiroh",
+        "Jiro",
+        "Jirou"
+      ]
+    },
+    {
+      "name": "Wakashi Hiyoshi",
+      "local": "ฮิโยชิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Hiyoshi",
+        "Wakashi",
+        "Hiyoshi Wakashi"
+      ]
+    },
+    {
+      "name": "Munehiro Kabaji",
+      "local": "คาบาจิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Kabaji",
+        "Munehiro",
+        "Kabaji Munehiro"
+      ]
+    },
+    {
+      "name": "Seiichi Yukimura",
+      "local": "ยูคิมูระ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Yukimura",
+        "Seiichi",
+        "Yukimura Seiichi"
+      ]
+    },
+    {
+      "name": "Genichiroh Sanada",
+      "local": "ซานาดะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Genichiro Sanada",
+        "Sanada",
+        "Genichiroh",
+        "Genichiro",
+        "Sanada Genichiroh"
+      ]
+    },
+    {
+      "name": "Renji Yanagi",
+      "local": "ยานางิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Yanagi",
+        "Renji",
+        "Yanagi Renji"
+      ]
+    },
+    {
+      "name": "Hiroshi Yagyu",
+      "local": "ยางิว",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Yagyu",
+        "Yagyuu",
+        "Hiroshi",
+        "Yagyu Hiroshi"
+      ]
+    },
+    {
+      "name": "Masaharu Nioh",
+      "local": "นิโอ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Masaharu Niou",
+        "Nioh",
+        "Niou",
+        "Nio",
+        "Masaharu"
+      ]
+    },
+    {
+      "name": "Bunta Marui",
+      "local": "มารุอิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Marui",
+        "Bunta",
+        "Marui Bunta"
+      ]
+    },
+    {
+      "name": "Akaya Kirihara",
+      "local": "คิริฮาระ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Kirihara",
+        "Akaya",
+        "Kirihara Akaya"
+      ]
+    },
+    {
+      "name": "Jackal Kuwahara",
+      "local": "แจ็คเกิล",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Jackal",
+        "Kuwahara",
+        "Kuwahara Jackal"
+      ]
+    },
+    {
+      "name": "Kippei Tachibana",
+      "local": "ทาจิบานะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Tachibana",
+        "Kippei",
+        "Tachibana Kippei"
+      ]
+    },
+    {
+      "name": "Akira Kamio",
+      "local": "คามิโอะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Kamio",
+        "Akira",
+        "Kamio Akira"
+      ]
+    },
+    {
+      "name": "Shinji Ibu",
+      "local": "อิบุ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Ibu",
+        "Shinji",
+        "Ibu Shinji"
+      ]
+    },
+    {
+      "name": "Tetsu Ishida",
+      "local": "อิชิดะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Ishida",
+        "Tetsu",
+        "Ishida Tetsu"
+      ]
+    },
+    {
+      "name": "Yoshiroh Akazawa",
+      "local": "อากาซาวะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Yoshiro Akazawa",
+        "Akazawa",
+        "Yoshiroh",
+        "Yoshiro",
+        "Akazawa Yoshiroh"
+      ]
+    },
+    {
+      "name": "Hajime Mizuki",
+      "local": "มิซึกิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Mizuki",
+        "Hajime",
+        "Mizuki Hajime"
+      ]
+    },
+    {
+      "name": "Yuta Fuji",
+      "local": "ยูตะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Yuta",
+        "Yuuta",
+        "Fuji Yuta"
+      ]
+    },
+    {
+      "name": "Shinya Yanagisawa",
+      "local": "ยานางิซาวะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Yanagisawa",
+        "Shinya",
+        "Yanagisawa Shinya"
+      ]
+    },
+    {
+      "name": "Jin Akutsu",
+      "local": "อาคุตสึ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Akutsu",
+        "Jin",
+        "Akutsu Jin"
+      ]
+    },
+    {
+      "name": "Kiyosumi Sengoku",
+      "local": "เซ็นโกคุ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Sengoku",
+        "Kiyosumi",
+        "Sengoku Kiyosumi"
+      ]
+    },
+    {
+      "name": "Taichi Dan",
+      "local": "ดัน ไทจิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Taichi",
+        "Dan Taichi"
+      ]
+    },
+    {
+      "name": "Kentaro Minami",
+      "local": "มินามิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Minami",
+        "Minami Kentaro"
+      ]
+    },
+    {
+      "name": "Hikaru Amane",
+      "local": "อามาเนะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Amane",
+        "Hikaru",
+        "Amane Hikaru",
+        "Davi",
+        "David"
+      ]
+    },
+    {
+      "name": "Kojiroh Saeki",
+      "local": "ซาเอกิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Kojiro Saeki",
+        "Saeki",
+        "Kojiroh",
+        "Kojiro",
+        "Saeki Kojiroh"
+      ]
+    },
+    {
+      "name": "Harukaze Kurobane",
+      "local": "คุโรบาเนะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Kurobane",
+        "Harukaze",
+        "Bane",
+        "Kurobane Harukaze"
+      ]
+    },
+    {
+      "name": "Kentaro Aoi",
+      "local": "อาโออิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Aoi",
+        "Aoi Kentaro"
+      ]
+    },
+    {
+      "name": "Marehiko Itsuki",
+      "local": "อิตสึกิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Itsuki",
+        "Marehiko",
+        "Itsuki Marehiko"
+      ]
+    },
+    {
+      "name": "Kuranosuke Shiraishi",
+      "local": "ชิราอิชิ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Shiraishi",
+        "Kuranosuke",
+        "Shiraishi Kuranosuke"
+      ]
+    },
+    {
+      "name": "Kintaroh Toyama",
+      "local": "คินทาโร่",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Kintaro Toyama",
+        "Toyama",
+        "Kintaroh",
+        "Kintaro",
+        "Kin-chan",
+        "Toyama Kintaroh"
+      ]
+    },
+    {
+      "name": "Senri Chitose",
+      "local": "จิโตเสะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Chitose",
+        "Senri",
+        "Chitose Senri"
+      ]
+    },
+    {
+      "name": "Ryoga Echizen",
+      "local": "เรียวกะ",
+      "gender": "Male",
+      "age": "Teen",
+      "aliases": [
+        "Ryoga",
+        "Echizen Ryoga"
+      ]
+    },
+    {
+      "name": "Student",
+      "local": "นักเรียน",
+      "bare": false
+    },
+    {
+      "name": "Male Student",
+      "local": "นักเรียนชาย",
+      "bare": false
+    },
+    {
+      "name": "Female Student",
+      "local": "นักเรียนหญิง",
+      "bare": false
+    },
+    {
+      "name": "Committee Member",
+      "local": "กรรมการจัดงาน",
+      "bare": false
+    },
+    {
+      "name": "Chairperson",
+      "local": "ประธานกรรมการ",
+      "bare": false
+    },
+    {
+      "name": "Teacher",
+      "local": "อาจารย์",
+      "bare": false
+    },
+    {
+      "name": "Advisor",
+      "local": "อาจารย์ที่ปรึกษา",
+      "bare": false
+    },
+    {
+      "name": "Coach",
+      "local": "โค้ช",
+      "bare": false
+    },
+    {
+      "name": "Announcer",
+      "local": "ผู้ประกาศ",
+      "bare": false
+    },
+    {
+      "name": "Staff",
+      "local": "เจ้าหน้าที่",
+      "bare": false
+    },
+    {
+      "name": "Clerk",
+      "local": "พนักงานร้าน",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Customer",
+      "local": "ลูกค้า",
+      "bare": false
+    },
+    {
+      "name": "Visitor",
+      "local": "ผู้เข้าชมงาน",
+      "bare": false
+    },
+    {
+      "name": "Girl",
+      "local": "เด็กผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Boy",
+      "local": "เด็กผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Man",
+      "local": "ผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Woman",
+      "local": "ผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

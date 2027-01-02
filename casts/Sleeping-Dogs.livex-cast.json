@@ -1,0 +1,693 @@
+{
+  "format": "livex-cast",
+  "version": 1,
+  "game": "Sleeping Dogs",
+  "members": [
+    {
+      "name": "Wei Shen",
+      "local": "เหว่ย เฉิน",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Wei",
+        "Shen"
+      ]
+    },
+    {
+      "name": "Raymond Mak",
+      "local": "เรย์มอนด์ มัก",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Raymond",
+        "Inspector Mak",
+        "Mak"
+      ]
+    },
+    {
+      "name": "Thomas Pendrew",
+      "local": "โธมัส เพนดรูว์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pendrew",
+        "Superintendent Pendrew",
+        "Thomas"
+      ]
+    },
+    {
+      "name": "Jane Teng",
+      "local": "เจน เติ้ง",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Inspector Teng",
+        "Teng",
+        "Jane"
+      ]
+    },
+    {
+      "name": "Charles Ho",
+      "local": "ชาร์ลส์ โฮ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Uncle Po",
+      "local": "ลุงโป",
+      "gender": "Male",
+      "age": "Elder"
+    },
+    {
+      "name": "Big Smile Lee",
+      "local": "บิ๊กสไมล์ ลี",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Henry Lee",
+        "Henry \"Big Smile\" Lee",
+        "Mr. Lee"
+      ]
+    },
+    {
+      "name": "Broken Nose Jiang",
+      "local": "เจียงจมูกหัก",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Jiang",
+        "Auntie Jiang"
+      ]
+    },
+    {
+      "name": "Sonny Wo",
+      "local": "ซันนี่ โหว",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sonny"
+      ]
+    },
+    {
+      "name": "Two Chin Tsao",
+      "local": "เฉาสองคาง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tsao",
+        "Two Chin"
+      ]
+    },
+    {
+      "name": "Pockmark Cheuk",
+      "local": "ช็อคหน้าปรุ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Pockmark",
+        "Cheuk"
+      ]
+    },
+    {
+      "name": "Jackie Ma",
+      "local": "แจ็กกี้ หม่า",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Jackie"
+      ]
+    },
+    {
+      "name": "Jiu Mei",
+      "local": "จิ่วเหมย",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Jumei"
+      ]
+    },
+    {
+      "name": "Winston Chu",
+      "local": "วินสตัน ชู",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Winston"
+      ]
+    },
+    {
+      "name": "Mrs. Chu",
+      "local": "คุณนายชู",
+      "gender": "Female",
+      "age": "Elder",
+      "aliases": [
+        "Mama Chu"
+      ]
+    },
+    {
+      "name": "Peggy Li",
+      "local": "เพ็กกี้ ลี่",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Peggy"
+      ]
+    },
+    {
+      "name": "Conroy Wu",
+      "local": "คอนรอย อู๋",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Conroy"
+      ]
+    },
+    {
+      "name": "Duke",
+      "local": "ดุ๊ก",
+      "gender": "Male",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Vincent",
+      "local": "วินเซนต์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Calvin",
+      "local": "คาลวิน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Dirty Ming",
+      "local": "หมิง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ming"
+      ]
+    },
+    {
+      "name": "Dogeyes",
+      "local": "ด็อกอายส์",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Sam Lin",
+        "Dogeyes Lin",
+        "Sam \"Dog Eyes\" Lin",
+        "Dog Eyes"
+      ]
+    },
+    {
+      "name": "Ricky Wong",
+      "local": "ริกกี้ หว่อง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ricky"
+      ]
+    },
+    {
+      "name": "Ponytail",
+      "local": "โพนี่เทล",
+      "gender": "Male",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Liu Shen Tong",
+      "local": "มิสเตอร์ตง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Mr. Tong",
+        "Tong"
+      ]
+    },
+    {
+      "name": "Old Salty Crab",
+      "local": "ปูเค็มเฒ่า",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Salty Crab"
+      ]
+    },
+    {
+      "name": "Johnny Ratface",
+      "local": "จอห์นนี่ แรตเฟซ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Ratface"
+      ]
+    },
+    {
+      "name": "Siu Wah",
+      "local": "ซิวหว่า",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Charlie Pang",
+      "local": "ชาร์ลี ปัง",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Big Eddie Kwong",
+      "local": "บิ๊กเอ็ดดี้ กวง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Big Eddie"
+      ]
+    },
+    {
+      "name": "Dr. Tang",
+      "local": "ดร. ถัง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tang"
+      ]
+    },
+    {
+      "name": "Roland Ho",
+      "local": "โรแลนด์ โฮ",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Roland"
+      ]
+    },
+    {
+      "name": "Tran",
+      "local": "ตรัน",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Four Finger Wu",
+      "local": "อู๋สี่นิ้ว",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Zi Wai",
+      "local": "จื่อเหว่ย",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Horseface",
+      "local": "หน้าม้า",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Newshoes",
+      "local": "นิวชูส์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Naz",
+      "local": "แนซ",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Popstar",
+      "local": "ป๊อปสตาร์",
+      "gender": "Male",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Hotshot",
+      "local": "ฮอตช็อต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Oliver Cheng"
+      ],
+      "bare": false
+    },
+    {
+      "name": "Ace",
+      "local": "เอซ",
+      "gender": "Male",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Doctor Tsang",
+      "local": "หมอเจิง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Dr. Tsang",
+        "Tsang"
+      ]
+    },
+    {
+      "name": "Yar Kwai Lai",
+      "local": "ยา กุ้ย ไหล",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Fisherman Lai"
+      ]
+    },
+    {
+      "name": "Amanda Cartwright",
+      "local": "อะแมนดา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Amanda"
+      ]
+    },
+    {
+      "name": "Tiffany Kim",
+      "local": "ทิฟฟานี",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Tiffany"
+      ]
+    },
+    {
+      "name": "Not Ping",
+      "local": "น็อตปิง",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Ping"
+      ]
+    },
+    {
+      "name": "Sandra",
+      "local": "แซนดรา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Ilyana",
+      "local": "อิลยานา",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Illyana"
+      ]
+    },
+    {
+      "name": "Katushka",
+      "local": "คาทุชกา",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Vivienne Lu",
+      "local": "วิเวียน ลู",
+      "gender": "Female",
+      "age": "Adult",
+      "aliases": [
+        "Vivienne"
+      ]
+    },
+    {
+      "name": "King",
+      "local": "คิง",
+      "gender": "Male",
+      "age": "Adult",
+      "bare": false
+    },
+    {
+      "name": "Alex",
+      "local": "อเล็กซ์",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Sifu Kwok",
+      "local": "ซือฟู่กัว",
+      "gender": "Male",
+      "age": "Elder",
+      "aliases": [
+        "Sifu",
+        "Kwok"
+      ]
+    },
+    {
+      "name": "Mimi Shen",
+      "local": "มิมี่ เฉิน",
+      "gender": "Female",
+      "age": "Teen",
+      "aliases": [
+        "Mimi"
+      ]
+    },
+    {
+      "name": "Samson Gao",
+      "local": "แซมซัน เกา",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Norbert Yang",
+      "local": "นอร์เบิร์ต หยาง",
+      "gender": "Male",
+      "age": "Adult"
+    },
+    {
+      "name": "Patsy Wang",
+      "local": "แพ็ตซี หวัง",
+      "gender": "Female",
+      "age": "Adult"
+    },
+    {
+      "name": "Tommy Wu",
+      "local": "ทอมมี่ อู๋",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Tommy Lee Wu"
+      ]
+    },
+    {
+      "name": "Big Scar Wu",
+      "local": "สไมลีย์แคต",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Smiley Cat"
+      ]
+    },
+    {
+      "name": "Dr. Zhang",
+      "local": "ดร. จาง",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "Zhang",
+        "Tournament Master"
+      ]
+    },
+    {
+      "name": "Master Chu",
+      "local": "อาจารย์ชู",
+      "gender": "Male",
+      "age": "Adult",
+      "aliases": [
+        "The Master"
+      ]
+    },
+    {
+      "name": "Jiang Shi",
+      "local": "ผีดิบเจียงซือ",
+      "bare": false
+    },
+    {
+      "name": "Yaoguai",
+      "local": "ปีศาจเยาไกว",
+      "bare": false
+    },
+    {
+      "name": "Cultist",
+      "local": "สาวกลัทธิ",
+      "bare": false
+    },
+    {
+      "name": "Bomber",
+      "local": "มือระเบิด",
+      "bare": false
+    },
+    {
+      "name": "Fighter",
+      "local": "นักสู้",
+      "bare": false
+    },
+    {
+      "name": "Radio",
+      "local": "วิทยุ",
+      "bare": false
+    },
+    {
+      "name": "Police Officer",
+      "local": "ตำรวจ",
+      "bare": false
+    },
+    {
+      "name": "Cop",
+      "local": "ตำรวจ",
+      "bare": false
+    },
+    {
+      "name": "Detective",
+      "local": "นักสืบ",
+      "bare": false
+    },
+    {
+      "name": "SWAT",
+      "local": "หน่วยสวาท",
+      "bare": false
+    },
+    {
+      "name": "Triad",
+      "local": "สมาชิกแก๊งอั้งยี่",
+      "bare": false
+    },
+    {
+      "name": "Thug",
+      "local": "อันธพาล",
+      "bare": false
+    },
+    {
+      "name": "Guard",
+      "local": "ยามรักษาการณ์",
+      "bare": false
+    },
+    {
+      "name": "Bouncer",
+      "local": "การ์ดคุมผับ",
+      "bare": false
+    },
+    {
+      "name": "Driver",
+      "local": "คนขับรถ",
+      "bare": false
+    },
+    {
+      "name": "Vendor",
+      "local": "พ่อค้าแม่ค้า",
+      "bare": false
+    },
+    {
+      "name": "Shopkeeper",
+      "local": "เจ้าของร้าน",
+      "bare": false
+    },
+    {
+      "name": "Clerk",
+      "local": "พนักงานร้าน",
+      "bare": false
+    },
+    {
+      "name": "Merchant",
+      "local": "พ่อค้า",
+      "bare": false
+    },
+    {
+      "name": "Bartender",
+      "local": "บาร์เทนเดอร์",
+      "bare": false
+    },
+    {
+      "name": "Hostess",
+      "local": "โฮสเตส",
+      "bare": false
+    },
+    {
+      "name": "Doctor",
+      "local": "หมอ",
+      "bare": false
+    },
+    {
+      "name": "Nurse",
+      "local": "พยาบาล",
+      "bare": false
+    },
+    {
+      "name": "Reporter",
+      "local": "นักข่าว",
+      "bare": false
+    },
+    {
+      "name": "Announcer",
+      "local": "ผู้ประกาศ",
+      "bare": false
+    },
+    {
+      "name": "DJ",
+      "local": "ดีเจ",
+      "bare": false
+    },
+    {
+      "name": "Pedestrian",
+      "local": "คนเดินถนน",
+      "bare": false
+    },
+    {
+      "name": "Civilian",
+      "local": "พลเรือน",
+      "bare": false
+    },
+    {
+      "name": "Man",
+      "local": "ผู้ชาย",
+      "bare": false
+    },
+    {
+      "name": "Woman",
+      "local": "ผู้หญิง",
+      "bare": false
+    },
+    {
+      "name": "Old Man",
+      "local": "ชายชรา",
+      "bare": false
+    },
+    {
+      "name": "Old Woman",
+      "local": "หญิงชรา",
+      "bare": false
+    },
+    {
+      "name": "Boy",
+      "local": "เด็กชาย",
+      "bare": false
+    },
+    {
+      "name": "Girl",
+      "local": "เด็กหญิง",
+      "bare": false
+    },
+    {
+      "name": "Voice",
+      "local": "เสียงปริศนา",
+      "bare": false
+    },
+    {
+      "name": "Stranger",
+      "local": "คนแปลกหน้า",
+      "bare": false
+    }
+  ],
+  "revision": 1
+}

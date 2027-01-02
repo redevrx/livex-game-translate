@@ -183,6 +183,16 @@
       "sha256": "a34f686eaaf614a8ed1c8ef3fde4944374b3e0b94fbf5a3ab00fde38be4ae239"
     },
     {
+      "game": "Sleeping Dogs",
+      "file": "Sleeping-Dogs.livex-cast.json",
+      "characters": 97,
+      "updated": "2027-01-02",
+      "revision": 1,
+      "gameIds": [],
+      "content": "3ac6b7ef4a6f4fbf",
+      "sha256": "5cd1d071b1b1fe17c126309e411ea2e75921c869094cff2123845747b9122e14"
+    },
+    {
       "game": "Stardew Valley",
       "file": "Stardew-Valley.livex-cast.json",
       "characters": 85,
@@ -211,6 +221,16 @@
       "gameIds": [],
       "content": "2446515d31b2843d",
       "sha256": "76a5eb45153232c9cd55d56c8151eeaa55c3d906aa291d5e9d8afbf6ca9df713"
+    },
+    {
+      "game": "The Prince of Tennis Sweet School Festival ~♡-40 and more...~",
+      "file": "The-Prince-of-Tennis-Sweet-School-Festival-40-and-more.livex-cast.json",
+      "characters": 67,
+      "updated": "2027-01-02",
+      "revision": 1,
+      "gameIds": [],
+      "content": "c2be8bc7416bed2a",
+      "sha256": "aff47cdfc5a407bc19b9b79e9af1eb37f768cbdaa1c0821f418788e1614fd6c5"
     },
     {
       "game": "The Witcher 3: Wild Hunt",
